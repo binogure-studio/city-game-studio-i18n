@@ -121,8 +121,16 @@ pt:
   BUTTON_STUDIO_DIRECTOR_NO_SEQUEL: Sem sequelas
   BUTTON_STUDIO_DIRECTOR_SEQUEL_ALL_GAMES: Criar sequelas para todos os jogos
   BUTTON_STUDIO_DIRECTOR_SEQUEL_SELF_GAMES: Criar sequelas para os seus próprios jogos
+  BUTTON_VIEW_PREVIOUS: Jogo anterior
 
   # Labels, descriptive
+  TOOLTIP_GAME_OF_THE_YEAR_NOT_ENOUGH_COMPETITOR: |
+    Os prémios Jogo do Ano [b]%s[/b] foram [b]cancelados[/b].
+
+    Para haver competição, é preciso haver concorrentes. Caso contrário, seria eleito automaticamente Jogo do Ano, o que tiraria todo o interesse a este prémio.
+
+    São necessários no [b]mínimo %d concorrentes[/b] além da sua empresa para que o evento se realize.
+  LABEL_GAME_DLC_NB: Número de DLC
   LABEL_FRANCHISE_HEALTH: Saúde da franquia
   LABEL_FRANCHISE_FATIGUE_LOW: Baixa
   LABEL_FRANCHISE_FATIGUE_MID: Média

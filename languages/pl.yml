@@ -121,8 +121,16 @@ pl:
   BUTTON_STUDIO_DIRECTOR_NO_SEQUEL: Bez kontynuacji
   BUTTON_STUDIO_DIRECTOR_SEQUEL_ALL_GAMES: Twórz kontynuacje dla wszystkich gier
   BUTTON_STUDIO_DIRECTOR_SEQUEL_SELF_GAMES: Twórz kontynuacje dla własnych gier
+  BUTTON_VIEW_PREVIOUS: Poprzednia gra
 
   # Labels, descriptive
+  TOOLTIP_GAME_OF_THE_YEAR_NOT_ENOUGH_COMPETITOR: |
+    Nagrody Gra Roku [b]%s[/b] zostały [b]odwołane[/b].
+
+    Aby doszło do rywalizacji, muszą istnieć konkurenci. W przeciwnym razie zostałbyś automatycznie wybrany Grą Roku, co odebrałoby tej nagrodzie wszelką wartość.
+
+    Aby wydarzenie się odbyło, potrzeba [b]co najmniej %d konkurentów[/b] oprócz twojej firmy.
+  LABEL_GAME_DLC_NB: Liczba DLC
   LABEL_FRANCHISE_HEALTH: Kondycja franczyzy
   LABEL_FRANCHISE_FATIGUE_LOW: Niskie
   LABEL_FRANCHISE_FATIGUE_MID: Średnie

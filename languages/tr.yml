@@ -121,8 +121,16 @@ tr:
   BUTTON_STUDIO_DIRECTOR_NO_SEQUEL: Devam oyunu yok
   BUTTON_STUDIO_DIRECTOR_SEQUEL_ALL_GAMES: Tüm oyunlar için devam oyunu oluştur
   BUTTON_STUDIO_DIRECTOR_SEQUEL_SELF_GAMES: Kendi oyunları için devam oyunu oluştur
+  BUTTON_VIEW_PREVIOUS: Önceki oyun
 
   # Labels, descriptive
+  TOOLTIP_GAME_OF_THE_YEAR_NOT_ENOUGH_COMPETITOR: |
+    [b]%s[/b] Yılın Oyunu ödülleri [b]iptal edildi[/b].
+
+    Bir yarışmanın olması için rakiplerin olması gerekir. Aksi takdirde otomatik olarak Yılın Oyunu seçilirsiniz ve bu da ödülün tüm değerini ortadan kaldırır.
+
+    Etkinliğin gerçekleşmesi için şirketinize ek olarak [b]en az %d rakip[/b] gerekir.
+  LABEL_GAME_DLC_NB: DLC sayısı
   LABEL_FRANCHISE_HEALTH: Franchise sağlığı
   LABEL_FRANCHISE_FATIGUE_LOW: Düşük
   LABEL_FRANCHISE_FATIGUE_MID: Orta

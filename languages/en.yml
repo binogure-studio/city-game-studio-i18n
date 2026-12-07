@@ -121,8 +121,16 @@ en:
   BUTTON_STUDIO_DIRECTOR_NO_SEQUEL: No sequel
   BUTTON_STUDIO_DIRECTOR_SEQUEL_ALL_GAMES: Create sequel for all games
   BUTTON_STUDIO_DIRECTOR_SEQUEL_SELF_GAMES: Create sequel for own games
+  BUTTON_VIEW_PREVIOUS: Previous game
 
   # Labels, descriptive
+  TOOLTIP_GAME_OF_THE_YEAR_NOT_ENOUGH_COMPETITOR: |
+    The [b]%s[/b] Game of the Year awards have been [b]cancelled[/b].
+
+    For there to be a competition, there must be competitors. Otherwise you would automatically be elected Game of the Year, which would take away all the value of this award.
+
+    There must be at least [b]%d competitors[/b] besides your company for the event to take place.
+  LABEL_GAME_DLC_NB: Number of DLC
   LABEL_FRANCHISE_HEALTH: Franchise Health
   LABEL_FRANCHISE_FATIGUE_LOW: Low
   LABEL_FRANCHISE_FATIGUE_MID: Mid

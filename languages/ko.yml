@@ -121,8 +121,16 @@ ko:
   BUTTON_STUDIO_DIRECTOR_NO_SEQUEL: 속편 없음
   BUTTON_STUDIO_DIRECTOR_SEQUEL_ALL_GAMES: 모든 게임의 속편 만들기
   BUTTON_STUDIO_DIRECTOR_SEQUEL_SELF_GAMES: 자신의 게임 속편 만들기
+  BUTTON_VIEW_PREVIOUS: 이전 게임
 
   # Labels, descriptive
+  TOOLTIP_GAME_OF_THE_YEAR_NOT_ENOUGH_COMPETITOR: |
+    [b]%s[/b]년 올해의 게임이 [b]취소[/b]되었습니다.
+
+    경쟁이 성립하려면 경쟁자가 있어야 합니다. 그렇지 않으면 자동으로 올해의 게임에 선정되어 이 상의 의미가 사라집니다.
+
+    이벤트가 열리려면 귀사 외에 [b]최소 %d개의 경쟁사[/b]가 필요합니다.
+  LABEL_GAME_DLC_NB: DLC 수
   LABEL_FRANCHISE_HEALTH: 프랜차이즈 상태
   LABEL_FRANCHISE_FATIGUE_LOW: 낮음
   LABEL_FRANCHISE_FATIGUE_MID: 보통

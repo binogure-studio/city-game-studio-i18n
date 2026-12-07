@@ -119,10 +119,18 @@ es:
   BUTTON_STUDIO_DIRECTOR_ONLY_UPDATE_ALL_GAMES: Solo hacer actualizaciones
   BUTTON_SAVEGAME_OVERWRITE_CONFIRM: ¿Sobrescribir la partida?
   BUTTON_STUDIO_DIRECTOR_NO_SEQUEL: Sin secuelas
-  BUTTON_STUDIO_DIRECTOR_SEQUEL_ALL_GAMES: Crear secuelas para todos los juegos
   BUTTON_STUDIO_DIRECTOR_SEQUEL_SELF_GAMES: Crear secuelas para sus propios juegos
+  BUTTON_STUDIO_DIRECTOR_SEQUEL_ALL_GAMES: Crear secuelas para todos los juegos
+  BUTTON_VIEW_PREVIOUS: Juego anterior
 
   # Labels, descriptive
+  TOOLTIP_GAME_OF_THE_YEAR_NOT_ENOUGH_COMPETITOR: |
+    Los premios Juego del Año [b]%s[/b] han sido [b]cancelados[/b].
+
+    Para que haya competición, tiene que haber competidores. De lo contrario, serías elegido automáticamente Juego del Año, lo que le quitaría todo el interés a este premio.
+
+    Se necesitan al menos [b]%d competidores[/b] además de tu empresa para que el evento tenga lugar.
+  LABEL_GAME_DLC_NB: Número de DLC
   LABEL_FRANCHISE_HEALTH: Salud de la franquicia
   LABEL_FRANCHISE_FATIGUE_LOW: Baja
   LABEL_FRANCHISE_FATIGUE_MID: Media

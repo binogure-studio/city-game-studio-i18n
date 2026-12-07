@@ -121,8 +121,16 @@ cs:
   BUTTON_STUDIO_DIRECTOR_NO_SEQUEL: Žádné pokračování
   BUTTON_STUDIO_DIRECTOR_SEQUEL_ALL_GAMES: Vytvořit pokračování pro všechny hry
   BUTTON_STUDIO_DIRECTOR_SEQUEL_SELF_GAMES: Vytvořit pokračování pro vlastní hry
+  BUTTON_VIEW_PREVIOUS: Předchozí hra
 
   # Labels, descriptive
+  TOOLTIP_GAME_OF_THE_YEAR_NOT_ENOUGH_COMPETITOR: |
+    Ocenění Hra roku [b]%s[/b] bylo [b]zrušeno[/b].
+
+    Aby existovala soutěž, musí existovat soutěžící. Jinak byste byli automaticky zvoleni hrou roku, což by této ceně vzalo veškerý smysl.
+
+    Aby se událost konala, je zapotřebí [b]minimálně %d konkurentů[/b] kromě vaší společnosti.
+  LABEL_GAME_DLC_NB: Počet DLC
   LABEL_FRANCHISE_HEALTH: Zdraví franšízy
   LABEL_FRANCHISE_FATIGUE_LOW: Nízká
   LABEL_FRANCHISE_FATIGUE_MID: Střední

@@ -121,8 +121,16 @@ th:
   BUTTON_STUDIO_DIRECTOR_NO_SEQUEL: ไม่มีภาคต่อ
   BUTTON_STUDIO_DIRECTOR_SEQUEL_ALL_GAMES: สร้างภาคต่อสำหรับเกมทั้งหมด
   BUTTON_STUDIO_DIRECTOR_SEQUEL_SELF_GAMES: สร้างภาคต่อสำหรับเกมของตัวเอง
+  BUTTON_VIEW_PREVIOUS: เกมก่อนหน้า
 
   # Labels, descriptive
+  TOOLTIP_GAME_OF_THE_YEAR_NOT_ENOUGH_COMPETITOR: |
+    รางวัลเกมแห่งปี [b]%s[/b] ถูก[b]ยกเลิก[/b]
+
+    การจะมีการแข่งขันได้ ต้องมีคู่แข่ง มิฉะนั้นคุณจะได้รับเลือกเป็นเกมแห่งปีโดยอัตโนมัติ ซึ่งจะทำให้รางวัลนี้หมดความหมาย
+
+    ต้องมี[b]คู่แข่งอย่างน้อย %d ราย[/b] นอกเหนือจากบริษัทของคุณ งานนี้จึงจะจัดขึ้นได้
+  LABEL_GAME_DLC_NB: จำนวน DLC
   LABEL_FRANCHISE_HEALTH: สุขภาพแฟรนไชส์
   LABEL_FRANCHISE_FATIGUE_LOW: ต่ำ
   LABEL_FRANCHISE_FATIGUE_MID: ปานกลาง
