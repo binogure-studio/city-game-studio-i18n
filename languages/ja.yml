@@ -11,7 +11,7 @@ ja:
   BUTTON_NEW_GAME: ニューゲーム
   BUTTON_HIRE: 雇う
   BUTTON_APPLY: 適用
-  BUTTON_BACK: 戻る
+  BUTTON_BACK: 前へ
   BUTTON_BUILD_MODE: 建築モード
   BUTTON_BUILDING_RENT: 借りる
   BUTTON_CANCEL: キャンセル
@@ -48,7 +48,7 @@ ja:
   BUTTON_RENT: 借りる
   BUTTON_CONFIRM: 確認
   BUTTON_BANKRUPTCY: 倒産
-  BUTTON_RESTORE: リストア
+  BUTTON_RESTORE: 復元
   BUTTON_DELETE: 削除
   BUTTON_DELETE_ALL: 全て削除
   BUTTON_SPAM: スパムとしてマーク
@@ -130,7 +130,7 @@ ja:
     競争が成立するには、競合他社が必要です。そうでなければ、自動的にゲーム・オブ・ザ・イヤーに選ばれてしまい、この賞の価値がなくなってしまいます。
 
     イベントを開催するには、あなたの会社に加えて[b]最低%d社の競合他社[/b]が必要です。
-  LABEL_GAME_DLC_NB: Numero di DLC
+  LABEL_GAME_DLC_NB: DLC数
   LABEL_FRANCHISE_HEALTH: フランチャイズの健全度
   LABEL_FRANCHISE_FATIGUE_LOW: 低
   LABEL_FRANCHISE_FATIGUE_MID: 中
@@ -240,7 +240,7 @@ ja:
     公式開発キットへのアクセスが必要です。
 
     70年代後半または80年代初頭にコンソールをリリースする場合、
-    コピープロテクションを追加することで1983年のクラッシュを回避できます。
+    コピープロテクションを追加することで1983年の市場崩壊を回避できます。
   TOOLTIP_GOTY_PUBLICATION: |
     元のゲームのサイズに関係なく、ゲーム・オブ・ザ・イヤー版は常に通常サイズです。
     これは、ゲーム・オブ・ザ・イヤー版がベースゲームに主に見た目の小さな変更を加えたものだからです。
@@ -368,10 +368,10 @@ ja:
     自動設定を無効にすることで、ゲーム制作のあらゆる側面を構成できます。
 
     デフォルトでは、スタジオディレクターは全体的な戦略を考慮せず、最良の決定を下します。
-    彼は会社の財務健全性よりもゲームの品質を優先します。
+    会社の財務健全性よりもゲームの品質を優先します。
 
     デフォルトでは、スタジオディレクターはゲームを発表したり、更新したりしませんが、これを依頼することができます。
-    しかし、彼はゲームレポートを自動で生成します。
+    ただし、ゲームレポートは自動で作成します。
 
   TOOLTIP_STUDIODIRECTOR_ACTIVATION: |
     スタジオディレクターを有効にするには、スタジオを割り当ててください。
@@ -410,7 +410,7 @@ ja:
   LABEL_STUDIO_DIRECTOR_CUT: スタジオディレクターの取り分
   TOOLTIP_STUDIO_DIRECTOR: |
     スタジオディレクターは、ゲームを開発し、
-    自律的に更新を行うことができます。彼に好きなだけ多くのスタジオを割り当てて、
+    自律的に更新を行うことができます。好きなだけスタジオを割り当てて、
     ゲームを作成し、アップデートを行わせましょう。スタジオディレクターは、開発者、プロデューサー、
     ネットワーク管理者、会計士、マーケティング担当者を含む、スタジオ内のすべての従業員を活用します。
   LABEL_AUTO_PAUSE: 公開時の自動一時停止
@@ -425,7 +425,7 @@ ja:
     相手の従業員、スタジオ、ゲームを買収するかどうかも選択できます。
     あるいは、それらを手放すこともできます。
   LABEL_GET_ALL_STUDIO: すべてのスタジオを買収する
-  LABEL_HIRE_ALL: すべての従業員を引き取る
+  LABEL_HIRE_ALL: すべての従業員を引き継ぐ
   LABEL_GET_ALL_GAME: すべてのゲームを獲得する
   LABEL_GET_ALL_PLATFORM: すべてのプラットフォームを獲得する
   LABEL_UPCOMING_GAME: 今すぐウィッシュリストに追加！
@@ -613,7 +613,7 @@ ja:
   LABEL_HAIR_COLOR: 髪の色
   LABEL_HAIR_STYLE: ヘアスタイル
   LABEL_SHIRT_COLOR: シャツの色
-  LABEL_PANT_COLOR: パンツの色
+  LABEL_PANT_COLOR: ズボンの色
   LABEL_SHOES_COLOR: 靴の色
   LABEL_PUBLISHED_SAME_COMBO_TOO_FAST: |
     [b]%s-%s[/b]のゲームを、[b]%s[/b]ヶ月も経たないうちにすでに発売しています。
@@ -640,7 +640,7 @@ ja:
   LABEL_TRANS_BACK: バック
   LABEL_TRANS_CIRC: サーキュラー
   TOOLTIP_MAXIMUM_MORTGAGE_AVAILABLE: |
-    最大%s$まで借りられます。
+    最大$%sまで借りられます。
   LABEL_FURNITURES: 家具
   LABEL_UI_DESIGNER: UIデザイナー
   TOOLTIP_AUTOFURNISH_MODE: |
@@ -770,7 +770,7 @@ ja:
 
     [center][img]res://texture/platforms/512x261/grantendo-gamestation.tex[/img][/center]
   LABEL_GRANTENDO_DENY_PROTOTYPE_CANCELATION:  |
-    [b]Deny[/b]が[b]Grantendo[/b]社と電子ゲーム機の製造に関する契約を発表した翌日、[b]Grantendo[/b]社は[b]Deny[/b]の主要なライバルの1つである[b]Moris[/b]社と契約を結んだと発表した。 [b]Grantendo[/b]社は、一部の専門家が[b]Deny[/b]社と不利な契約を結んだ後、47億ドルのビデオゲーム市場の支配を維持しようと、オランダの電子機器大手[b]Moris[/b]社に目をつけたことは明らかである。
+    [b]Deny[/b]が[b]Grantendo[/b]社と電子ゲーム機の製造に関する契約を発表した翌日、[b]Grantendo[/b]社は[b]Deny[/b]の主要なライバルの1つである[b]Moris[/b]社と契約を結んだと発表した。 [b]Grantendo[/b]社は、一部の専門家が不利だと評する契約を[b]Deny[/b]社と結んだ後、47億ドルのビデオゲーム市場の支配を維持しようと、オランダの電子機器大手[b]Moris[/b]社に目をつけたことは明らかである。
 
     その結果、来年ゲーム機が市場に出回るとき、消費者はまたしても混乱した選択を迫られることになる。[b]Deny[/b]は[b]GameStation[/b]用にコンパクトディスクで独自のゲームをリリースする予定です。 この[b]Moris[/b]社の発表と、それに伴う[b]Grantendo[/b]社と[b]Deny[/b]社の関係の混乱は、[b]Grantendo[/b]社が長い間計画していた、より高性能なビデオゲームシステムの導入に影響を及ぼした。 
     [center][img]res://texture/platforms/512x261/grantendo-gamestation.tex[/img][/center]

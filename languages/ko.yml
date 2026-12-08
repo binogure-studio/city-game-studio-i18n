@@ -499,9 +499,9 @@ ko:
     가격이 높으면 판매량이 줄어듭니다.
     가격을 낮추면 판매량은 늘어나지만 비용이 매우 많이 듭니다.
   LABEL_CONVENTION_LIST_NONE_ATTENDED: >
-    현재 어떤 전시회에도 참석하지 않고 있으며, 참석할 수 있는 발표된 전시회이 없습니다.
+    현재 어떤 전시회에도 참석하지 않고 있으며, 참석할 수 있는 발표된 전시회가 없습니다.
   LABEL_CONVENTION_LIST_NONE_AVAILABLE: >
-    참석할 수 있는 공지된 전시회이 있으며 위의 버튼을 클릭하면 해당 전시회으로 이동합니다. 하지만 현재 어떤 전시회에도 참석하지 않고 있습니다.
+    참석할 수 있는 공지된 전시회가 있으며 위의 버튼을 클릭하면 해당 전시회로 이동합니다. 하지만 현재 어떤 전시회에도 참석하지 않고 있습니다.
   LABEL_CUSTOM_PLATFORM_MATCH_PREVIEW: >
     향후 콘솔에 대한 게임 장르와 그 적합도 목록입니다.
   TOOLTIP_CUSTOM_PLATFORM_GENRE_MATCH: "%s/%s 중 무작위로 선택"
@@ -1223,7 +1223,7 @@ ko:
     전 세계적으로 엄청난 양의 판매량을 기록할 수 있을 것입니다. 그대신 이 게임은 저희([b]%s[/b]) 플랫폼의 독점작으로
     발매해야합니다.
      [i]([b]%s[/b]의 플랫폼이 아닌 경우 이식이 불가능합니다.)[/i]
-    별도로 계약금으로 [b]%s$[/b]도 지불할 계획인데, 계약을 진행하시겠습니까?
+    별도로 계약금으로 [b]$%s[/b]도 지불할 계획인데, 계약을 진행하시겠습니까?
   LABEL_CLOUDS: 지도에 구름 표시
   LABEL_AUTOSAVE: 자동 저장
   LABEL_CONCURRENT_GAME_USING_ENGINE_TITLE: |
@@ -1390,7 +1390,7 @@ ko:
   LABEL_REPAIR_ALL: 모두 수리
   LABEL_UNIQUE: 고유
   LABEL_DS_NO_PLATFORM_SUPPORTED: |
-    디지털 스토어을 활성화하려면,
+    디지털 스토어를 활성화하려면,
     한 개 이상의 플랫폼을 지원해야 합니다.
   LABEL_NOT_AVAILABLE: 사용 불가함
   LABEL_REQUIRED: 필수
@@ -1545,7 +1545,7 @@ ko:
   LABEL_ENABLED: 활성화
   LABEL_DISABLED: 비활성화
   LABEL_TOTAL_UNIT_SOLD: 총 판매량
-  LABEL_DS_PLATFORM_NOT_COMPATIBLE: 디지털 스토어이 지원하지 않는 플랫폼입니다.
+  LABEL_DS_PLATFORM_NOT_COMPATIBLE: 디지털 스토어가 지원하지 않는 플랫폼입니다.
   LABEL_DISCONTINUE_PLATFORM_TITLE: 플랫폼 지원 중단
   LABEL_DISCONTINUE_PLATFORM_CONFIRMATION: |
     디지털 스토어에서 아직 '%s'용 게임을 한 개 이상 판매하고 있습니다.
@@ -1875,7 +1875,7 @@ ko:
 
     귀사와 본사가 계약을 체결한 사항이지만, 일방적으로 [b]%s[/b] 개발을 중단한 행위에 대해 본사는 매우 실망하고 있습니다.
 
-    따라서 계약서 453쪽에 핑크색으로 강조된 72조 W항에 따라, 위약금 [b]%s$[/b]가 발생한 사실을 알려드립니다.
+    따라서 계약서 453쪽에 핑크색으로 강조된 72조 W항에 따라, 위약금 [b]$%s[/b]가 발생한 사실을 알려드립니다.
 
     발신
     [b]%s[/b]의 법률대리인
@@ -1886,7 +1886,7 @@ ko:
 
     [b]%s[/b] 개발 결과가 계약서에 명시된 요구 사항을 충족하지 못한 점에 대해 본사는 매우 실망하고 있습니다.
 
-    따라서 계약서 5863쪽에 오동나무색으로 강조된 99조 z항에 따라, 위약금 [b]%s$[/b]가 발생한 사실을 알려드립니다.
+    따라서 계약서 5863쪽에 오동나무색으로 강조된 99조 z항에 따라, 위약금 [b]$%s[/b]가 발생한 사실을 알려드립니다.
 
     발신
     [b]%s[/b] 부실영업부
@@ -2184,7 +2184,7 @@ ko:
   LABEL_UPCOMING_PLATFORM_DISCONTINUED_DESCRIPTION: |
     [b]%s[/b]이(가) 잘 알려진 [b]%s[/b]의 단종을 발표했습니다.
   LABEL_PLATFORM_UNLOCKED_DESCRIPTION: |
-    [b]%s[/b]의 라이선스를 [b]%s$[/b]에 구매했습니다.
+    [b]%s[/b]의 라이선스를 [b]$%s[/b]에 구매했습니다.
   LABEL_PLATFORM_RELEASED_TITLE: 플랫폼 발매
   LABEL_PLATFORM_DISCONTINUED_TITLE: 플랫폼 단종
   LABEL_UPCOMING_PLATFORM_RELEASED_TITLE: 플랫폼 발매 예정
@@ -2303,7 +2303,7 @@ ko:
   LABEL_MATCH_POOR: 나쁨
   LABEL_POSTMORTEM_TITLE: 사후분석 보고서 (%s)
   LABEL_POSTMORTEM_DESCRIPTION_EMPTY: "[b]%s[/b]은(는) 별도로 분석할 내용이 없습니다."
-  LABEL_POSTMORTEM_DESCRIPTION_LIST: "[b]%s[/b]의 사후분석 보고서 입니다.%s"
+  LABEL_POSTMORTEM_DESCRIPTION_LIST: "[b]%s[/b]의 사후분석 보고서입니다.%s"
   LABEL_POSTMORTEM_MATCH: "[ul]- [i]%s[/i]와 [i]%s[/i]의 조합은 [b]%s[/b][/ul]."
   LABEL_POSTMORTEM_CAPACITY: "[ul]- [b]%s[/b]은(는) [b]%s[/b]이며, 향후 [b]%s[/b] 장르의 게임을 개발할 때 이 점을 참고해야 합니다[/ul]."
   LABEL_POSTMORTEM_MARGINAL: 중요하지 않은 요소
@@ -2352,7 +2352,7 @@ ko:
   LABEL_VIRUS_UNLEASHED_DESCRIPTION: >
     게임 개발사를 표적으로 한 미상의 바이러스에 감염되었습니다.
     주요 감염 증상으로 매우 느린 마우스 속도, 갑작스러운 재부팅 등이 있으며,
-    직원의 생산성의 악영향을 미치고 있습니다.
+    직원의 생산성에 악영향을 미치고 있습니다.
     현재 [b]%s[/b] 스튜디오만 감염된 것으로 알려졌습니다.
   LABEL_VIRUS_UNLEASHED_TITLE: 바이러스 감염
   LABEL_VLOGGER_PUBLISH_A_VIDEO_ABOUT_YOUR_GAME_DESCRIPTION: |
@@ -2372,7 +2372,7 @@ ko:
     새로운 서버를 구매하는 것이 좋습니다.
   LABEL_SMOKING_SERVER_TITLE: 서버 용량 경고
   LABEL_PAYLOAN_TITLE: 대출 상환
-  LABEL_PAYLOAN_DESCRIPTION: "대출의 변제기일이 종료되어, [b]%s$[/b]를 상환해야 합니다."
+  LABEL_PAYLOAN_DESCRIPTION: "대출의 변제기일이 종료되어, [b]$%s[/b]를 상환해야 합니다."
   LABEL_SELL_STUDIO_TITLE: 스튜디오 매각
   LABEL_SELL_STUDIO_DESCRIPTION: "정말로 [b]%s[/b] 스튜디오를 매각하시겠습니까?"
   LABEL_CANT_SELL_STUDIO_DESCRIPTION: |
@@ -2534,7 +2534,7 @@ ko:
     스팸이라고 불리는 이 마케팅 활동은 유행처럼 퍼져나가고 있으며, 우리의 게임을 홍보하는데 활용할 수도 있습니다.
   LABEL_GAMEPORT_FEATURE: >
     꿈같은 일이 벌어졌습니다!
-    이제 다른 플랫폼으로 게임을 이식을 할 수 있습니다.
+    이제 다른 플랫폼으로 게임을 이식할 수 있습니다.
   LABEL_GAME_CREATION: "업무량 계기판의 바늘을 확인하면서, 슬라이더를 조절하십시오."
   LABEL_GAMEEDITION_RECEIVE_DESCRIPTION_0: >
     게임 유통사가 제안한 퍼블리싱 계약을 확인할 수 있으며,
@@ -2602,7 +2602,7 @@ ko:
   LABEL_GAME_ONLINE_DESCRIPTION_0: >
     매달 정액제 요금을 지불해야 하는 온라인 게임을 만들 수 있습니다.
   LABEL_DIGITAL_STORE_DESCRIPTION_0: >
-    디지털 스토어을 개발할 수 있습니다.
+    디지털 스토어를 개발할 수 있습니다.
   LABEL_GAMEEDITION_SUBMIT_DESCRIPTION_0: >
     다양한 게임을 유통하기 위해,
     다른 회사에 개발을 위탁할 수 있습니다.
@@ -2638,7 +2638,7 @@ ko:
     이제 게임을 발매할 때 생성되는 장르 점수를 모아,
     새로운 장르를 개발할 수 있습니다.
   LABEL_UNLOCK_GAMEGENRE_DESCRIPTION_1: >
-    다른 회사의 게임을 하청 받아 개발 할 수 있으며,
+    다른 회사의 게임을 하청 받아 개발할 수 있으며,
     이에 대한 보상으로 수익과 장르 점수 등을 얻을 수 있습니다.
   LABEL_RELATIONSHIP: 관계
   LABEL_RELATIONSHIP_FRIENDLY: 우호적
@@ -2685,7 +2685,7 @@ ko:
   TOOLTIP_RANDOM_SLIDER: |
     게임 생성 시 설계, 개발, 마감 단계에서 게이지의 기대값은 랜덤이 됩니다.
   TOOLTIP_REQUIRE_GAME: |
-    이 항목을 잠금 해제하려면 %s을 소유해야 합니다.
+    이 항목을 잠금 해제하려면 %s을(를) 소유해야 합니다.
   TOOLTIP_RELATIONSHIP: |
     좋은 관계를 유지하면 더 좋은 제안을 받을 수 있습니다.
     반면에 열악한 관계는 협상을 더 어렵게 만듭니다.
@@ -2886,7 +2886,7 @@ ko:
     개발업무
     (게임 개발, 게임 이식, 엔진 개발, 보고서 확인, 계약 등)
   TOOLTIP_MENU_CREATE_CONSOLE: |
-    디지털 스토어이나
+    디지털 스토어나
     콘솔을 개발할 수 있습니다.
   TOOLTIP_GAME_CREATION_BALANCING: |
     개발 단계별 직원들의 업무량을 나타내는 계기판입니다.
