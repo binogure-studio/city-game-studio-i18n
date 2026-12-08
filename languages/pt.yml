@@ -11,23 +11,23 @@ pt:
   BUTTON_NEW_GAME: Novo jogo
   BUTTON_HIRE: Contratar
   BUTTON_APPLY: Aplicar
-  BUTTON_BACK: Voltar
-  BUTTON_BUILD_MODE: Construir
-  BUTTON_BUILDING_RENT: Aluguel
+  BUTTON_BACK: Anterior
+  BUTTON_BUILD_MODE: Modo de construção
+  BUTTON_BUILDING_RENT: Renda
   BUTTON_CANCEL: Cancelar
   BUTTON_CANCEL_ALL: Cancelar tudo
   BUTTON_CLOSE: Fechar
   BUTTON_CREDITS: Créditos
   BUTTON_EXIT: Sair
   BUTTON_FIRE: Demitir
-  BUTTON_LOAD: Carga
+  BUTTON_LOAD: Carregar
   BUTTON_LOAD_GAME: Carregar jogo
   BUTTON_MAIN_MENU: Menu principal
   BUTTON_NEXT: Próximo
   BUTTON_OK: OK
   BUTTON_OPTIONS: Opções
-  BUTTON_RESET: Resetar
-  BUTTON_SKIP: Pular
+  BUTTON_RESET: Repor
+  BUTTON_SKIP: Saltar
   BUTTON_START: Começar
   BUTTON_NEED_STUDIO: Nenhum estúdio disponível
   BUTTON_CLEAR_EVENTS: Limpar
@@ -37,15 +37,15 @@ pt:
   BUTTON_ABANDON: Abandonar
   BUTTON_ASSIGN_EMPLOYEE: Atribuir
   BUTTON_WITHDRAW_SPECIALISTS: Retirar todos os especialistas
-  BUTTON_KEEP_PLAYING: Continue jogando
-  BUTTON_LEADERBOARD: Entre os melhores
+  BUTTON_KEEP_PLAYING: Continuar a jogar
+  BUTTON_LEADERBOARD: Classificação
   BUTTON_GIVEUP: Desistir
   BUTTON_LOAN: Empréstimo
   BUTTON_REPAY: Pagar
   BUTTON_ZOOM: Zoom
   BUTTON_BUY: Comprar
   BUTTON_SELL: Vender
-  BUTTON_RENT: Aluguel
+  BUTTON_RENT: Arrendar
   BUTTON_CONFIRM: Confirmar
   BUTTON_BANKRUPTCY: Falência
   BUTTON_RESTORE: Restaurar
@@ -53,46 +53,46 @@ pt:
   BUTTON_DELETE_ALL: Eliminar tudo
   BUTTON_SPAM: Marcar como spam
   BUTTON_UNSPAM: Não é spam
-  BUTTON_HOLIDAY: Enviar o estúdio ás ferias
-  BUTTON_HOLIDAY_SOLO: Enviar em férias
+  BUTTON_HOLIDAY: Mandar o estúdio de férias
+  BUTTON_HOLIDAY_SOLO: Mandar de férias
   BUTTON_MODS: Mods
   BUTTON_BUGREPORT: Relatório de erros
   BUTTON_FEEDBACK: Feedback
   DROPDOWN_LANGUAGE: Idiomas
   BUTTON_CRACK_GAME: Crackear jogo
   BUTTON_FORCE_STUDIO_SELL: Forçar venda de estúdio
-  BUTTON_SPY: Espie um concorrente
-  BUTTON_HIRE_THEIR_EMPLOYE: Contratar o seu empregado
-  BUTTON_SELECT: Selecione
+  BUTTON_SPY: Espiar um concorrente
+  BUTTON_HIRE_THEIR_EMPLOYE: Contratar funcionário de um concorrente
+  BUTTON_SELECT: Selecionar
   BUTTON_SAVEGAME: Guardar jogo
   BUTTON_SELL_ITEMS: Vender móveis
   BUTTON_CONTINUE: Continuar
   BUTTON_DETAILS: Detalhes
   BUTTON_CHARTS: Gráficos
-  BUTTON_CREATE: Crio
+  BUTTON_CREATE: Criar
   BUTTON_GRID: Mostrar grelha
   BUTTON_EDIT_LOGO: Editar logótipo
   BUTTON_BUILD: Construir
-  BUTTON_PAY: Pagamento
+  BUTTON_PAY: Pagar
   BUTTON_UPDATE: Atualizar
   BUTTON_EDIT: Editar
-  BUTTON_CONFINE_MOUSE: Confinar o mouse
+  BUTTON_CONFINE_MOUSE: Confinar o cursor do rato
   BUTTON_SHOW_STUDIO: Mostrar estúdio
   BUTTON_CANCEL_GAME: Cancelar jogo
   BUTTON_VIEW_SEQUEL: Ver sequência
-  BUTTON_COPY: Cópia
-  BUTTON_HIRE_ALL: Contrate todos
-  BUTTON_HIRE_AND_ASSIGN: Alugue e atribua
+  BUTTON_COPY: Copiar
+  BUTTON_HIRE_ALL: Contratar todos
+  BUTTON_HIRE_AND_ASSIGN: Contratar e atribuir
   BUTTON_TRAINING_START: Começar a formação
   BUTTON_TRAINING_STOP: Parar a formação
   BUTTON_CANCEL_CONTRACT: Cancelar o contrato
-  BUTTON_CANCEL_GAMEPORT: Cancelar a porta de jogo
+  BUTTON_CANCEL_GAMEPORT: Cancelar a conversão do jogo
   BUTTON_CANCEL_FEATURE: Cancelar funcionalidade
-  BUTTON_CANCEL_GAMEENGINE: Cancelar o motor do jogo
-  BUTTON_CANCEL_GAMEUPDATE: Cancelar actualização gratuita
-  BUTTON_CANCEL_DLC: Cancelar actualização paga
+  BUTTON_CANCEL_GAMEENGINE: Cancelar o motor de jogo
+  BUTTON_CANCEL_GAMEUPDATE: Cancelar atualização gratuita
+  BUTTON_CANCEL_DLC: Cancelar atualização paga
   BUTTON_UNASSIGN: Retirar
-  BUTTON_UNASSIGN_ALL_EMPLOYEE: Retirar todos os empregados
+  BUTTON_UNASSIGN_ALL_EMPLOYEE: Retirar todos os funcionários
   BUTTON_REMAKE_CREATE: Criar remake
   BUTTON_VIEW_REMAKE: Ver o remake
   BUTTON_VIEW_ORIGINAL_GAME: Ver o jogo original
@@ -116,7 +116,7 @@ pt:
   BUTTON_STUDIO_DIRECTOR_NO_UPDATE: Sem atualizações
   BUTTON_STUDIO_DIRECTOR_UPDATE_ALL_GAMES: Atualizar todos os jogos
   BUTTON_STUDIO_DIRECTOR_UPDATE_SELF_GAMES: Atualizar próprios jogos
-  BUTTON_STUDIO_DIRECTOR_ONLY_UPDATE_ALL_GAMES: Atualizar apenas todos os jogos
+  BUTTON_STUDIO_DIRECTOR_ONLY_UPDATE_ALL_GAMES: Apenas atualizações
   BUTTON_SAVEGAME_OVERWRITE_CONFIRM: Substituir a gravação?
   BUTTON_STUDIO_DIRECTOR_NO_SEQUEL: Sem sequelas
   BUTTON_STUDIO_DIRECTOR_SEQUEL_ALL_GAMES: Criar sequelas para todos os jogos
@@ -173,8 +173,8 @@ pt:
     Uma vez concluído, o diretor retoma o desenvolvimento de novos projetos.
   LABEL_CONVENTION_UPDATE_ALL_GAME: Alterar todos os jogos de todas as convenções.
   LABEL_STUDIO_IDLE_FIRST: Estúdios inativos primeiro
-  LABEL_ANNUAL_REPORT_YEAR_HEADER: Relatório Anual — Ano Fiscal %s
-  LABEL_ANNUAL_REPORT_INTERNAL_HEADER: Confidencial — Apenas uso interno
+  LABEL_ANNUAL_REPORT_YEAR_HEADER: Relatório Anual · Ano Fiscal %s
+  LABEL_ANNUAL_REPORT_INTERNAL_HEADER: Confidencial · Apenas uso interno
   LABEL_ANNUAL_REPORT_FINANCIAL_OVERVIEW: Panorama financeiro
   LABEL_ANNUAL_REPORT_TOTAL_REVENUE: Receita total
   LABEL_ANNUAL_REPORT_TOTAL_EXPENSE: Despesas totais
@@ -256,21 +256,21 @@ pt:
   TOOLTIP_STUDIODIRECTOR_PORT_GAME: |
     Permite ao diretor de estúdio portar jogos.
   LABEL_PLATFORM_COMPATIBILITY_MIN: Compatibilidade mínima da plataforma para portar o jogo
-  LABEL_STUDIODIRECTOR_GAMEPORT: Portar jogos para outros consoles
+  LABEL_STUDIODIRECTOR_GAMEPORT: Converter jogos para outras consolas
   LABEL_STUDIODIRECTOR_GAMEPORT_TYPE: Jogos a portar
   LABEL_STUDIODIRECTOR_GAMEPORT_TYPE_PORT_SELF_GAMES: Jogos produzidos por este diretor de estúdio
   LABEL_STUDIODIRECTOR_GAMEPORT_TYPE_PORT_ALL_GAMES: Todos os jogos que podem ser portados
   TOOLTIP_STUDIODIRECTOR_GAMEPORT_MARKETSHARE: |
-    Baseado na quota de mercado da consola para portar um jogo.
-    Se a quota de mercado for inferior ao valor, então o jogo não será portado para a consola.
-    Mas se a quota de mercado da consola for maior ou igual, então o jogo será portado para a consola.
+    Usa a quota de mercado da consola para decidir se um jogo é convertido.
+    Se a quota de mercado da consola for inferior a este valor, o jogo não será convertido para ela.
+    Se for igual ou superior a este valor, o jogo será convertido para ela.
 
-    Definir o indicador para 0 significa portar todos os jogos para todas as plataformas disponíveis.
+    Definir o indicador para 0 significa converter todos os jogos para todas as plataformas disponíveis.
   LABEL_PLATFORM_MARKETSHARE_MIN: Quota de mercado mínima
   TOOLTIP_STUDIODIRECTOR_GAMEPORT_COMPATIBILITY: |
     Cada plataforma tem uma taxa de compatibilidade com outra plataforma.
-    Quanto maior a compatibilidade, mais bem-sucedida será a portagem.
-    Pelo contrário, quanto menor a compatibilidade, menor será a classificação da portagem.
+    Quanto maior a compatibilidade, mais bem-sucedida será a conversão.
+    Pelo contrário, quanto menor a compatibilidade, menor será a classificação da conversão.
   TOOLTIP_CANNOT_PILOT_TRADE_PUBLISHED_GAME: |
     Este jogo foi publicado com a ajuda de outra empresa que trata de todo o marketing.
 
@@ -311,12 +311,12 @@ pt:
     Já publicou a edição Jogo do Ano deste jogo.
   TOOLTIP_NOT_UNLOCKED_YET: Ainda não desbloqueado
   LABEL_REMOVE_GAME_FROM_SHELVES: >
-    O seu jogo %s foi retirado do mercado. Um jogo permanece lá no mínimo 6 meses e depois é automaticamente removido se gerar menos de 1.000 $ por mês durante um período de 6 meses.
-  LABEL_WINDOWED: Janela
+    O seu jogo %s foi retirado do mercado. Um jogo permanece lá no mínimo 6 meses e depois é automaticamente removido se gerar menos de $1.000 por mês durante um período de 6 meses.
+  LABEL_WINDOWED: Em janela
   LABEL_WINDOWED_BORDERLESS: Janela sem bordas
   LABEL_FULLSCREEN_BORDERLESS: Ecrã completo sem bordas
   TOOLTIP_STUDIO_DIRECTOR_UPDATE_GAME: |
-    Escolhe a estratégia de atualização do diretor:
+    Escolha a estratégia de atualização do diretor:
 
     • Sem atualizações: concentra-se exclusivamente na criação de novos jogos
     • Apenas jogos próprios: atualiza só os jogos que desenvolveu
@@ -324,12 +324,12 @@ pt:
 
     Após completar as atualizações, o diretor retoma o desenvolvimento de novos projetos.
   TOOLTIP_STUDIO_DIRECTOR_MAXIMUM_VALUE: |
-    Podes recrutar até %s diretores de estúdio.
+    Pode recrutar até %s diretores de estúdio.
   
     Para preservar o equilíbrio do jogo, este limite encoraja uma gestão estratégica.
 
     Conselho:
-    Recruta diretores experientes capazes de supervisionar vários estúdios
+    Recrute diretores experientes capazes de supervisionar vários estúdios
     simultaneamente para desenvolver projetos mais ambiciosos!
   TOOLTIP_HISTORICAL_MODE: |
     Modo histórico:
@@ -351,14 +351,14 @@ pt:
   LABEL_AMOUNT_OF_GAMEPORT: Conversões de jogos
   LABEL_AMOUNT_OF_GAMES: Jogos lançados
   LABEL_AMOUNT_OF_STUDIOS: Estúdios
-  LABEL_AMOUNT_OF_CONVENTIONS: Convenções participadas
+  LABEL_AMOUNT_OF_CONVENTIONS: Convenções frequentadas
   TOOLTIP_STAFF_SCHEDULE_AUTO: |
     Atribui funcionários automaticamente.
 
     Designers serão atribuídos a tarefas de design, programadores a tarefas de desenvolvimento
     e testadores a tarefas de acabamento.
 
-    Tentando equilibrar os estúdios.
+    Tudo isto procurando equilibrar os estúdios.
   TOOLTIP_STAFF_SCHEDULE_RESET: |
     Repõe as atribuições de funcionários.
   TOOLTIP_STAFF_SCHEDULE_CANNOT_AUTO_TOO_SMALL: |
@@ -367,19 +367,19 @@ pt:
     A área do estúdio é menor que a do estúdio original.
     Portanto, não é possível copiar a disposição do mobiliário do estúdio alvo.
   TOOLTIP_STUDIODIRECTOR_DESCRIPTION: |
-    Você pode configurar todos os aspectos da criação de jogos desativando as configurações automáticas.
+    Pode configurar todos os aspetos da criação de jogos desativando as definições automáticas.
 
-    Por padrão, o diretor de estúdio tomará as melhores decisões sem considerar sua estratégia global.
-    Ele priorizará a qualidade dos jogos em vez da saúde financeira da empresa.
+    Por predefinição, o diretor de estúdio tomará as melhores decisões sem ter em conta a sua estratégia global.
+    Dará prioridade à qualidade dos jogos em vez da saúde financeira da empresa.
 
-    Por padrão, o diretor de estúdio não anuncia os jogos nem os atualiza, mas você pode pedir para ele fazer isso.
-    No entanto, ele gerará automaticamente os relatórios de jogos.
+    Por predefinição, o diretor de estúdio não anuncia os jogos nem os atualiza, mas pode pedir-lhe que o faça.
+    No entanto, gerará automaticamente os relatórios dos jogos.
 
   TOOLTIP_STUDIODIRECTOR_ACTIVATION: |
-    Para ativar um diretor de estúdio, atribua estúdios a ele.
-    Para desativá-lo, remova todos os estúdios atribuídos a ele.
+    Para ativar um diretor de estúdio, atribua-lhe estúdios.
+    Para o desativar, retire todos os estúdios que lhe estão atribuídos.
 
-    Jogos e atualizações em desenvolvimento serão automaticamente cancelados.
+    Os jogos e atualizações em desenvolvimento serão automaticamente cancelados.
 
   LABEL_STUDIODIRECTOR_SPECIALIST_TO_USE: >
     Autorizar o diretor do estúdio a utilizar especialistas.
@@ -387,11 +387,11 @@ pt:
     Assim, se um diretor de estúdio estiver autorizado a utilizar contabilistas, atribui-los-á aos seus jogos desde que existam contabilistas disponíveis.
   LABEL_HIDE_STUDIO_NOT_AVAILABLE: Ocultar estúdios indisponíveis
   LABEL_IF_POSSIBLE: "(se possível)"
-  LABEL_PREFER_MANUAL_SELECTION: Escolha você mesmo
+  LABEL_PREFER_MANUAL_SELECTION: Escolher manualmente
   LABEL_PREFER_NEW_TYPE: Género de jogo não dominado
   LABEL_PREFER_MASTERED_TYPE: Género de jogo dominado
   LABEL_PREFER_PRODUCER_TYPE: Género de jogo do produtor
-  LABEL_PREFER_THE_MOST_FEATURES: Mais caraterísticas
+  LABEL_PREFER_THE_MOST_FEATURES: Mais funcionalidades
   LABEL_PREFER_THE_CHEAPEST: O mais barato
   LABEL_PREFER_MOST_POWERFUL: Mais potente
   LABEL_PREFER_HOME_MADE: Interno
@@ -402,36 +402,36 @@ pt:
   LABEL_BONUS_PROFIT_SHARE: Participação nos Lucros
   TOOLTIP_BONUS_PROFIT_SHARE: |
     O diretor de estúdio recebe uma percentagem fixa dos lucros gerados pelos jogos que produziu.
-    Este bônus garante uma recompensa estável, incentivando-o a continuar a produzir jogos de alta qualidade e a manter um desempenho ótimo.
+    Este bónus garante uma recompensa estável, incentivando-o a continuar a produzir jogos de alta qualidade e a manter um desempenho ótimo.
   LABEL_PUBLISH_ALL_GAMES: Publicar todos os jogos
   TOOLTIP_PUBLISH_ALL_GAMES: |
     Pode optar por publicar todos os jogos produzidos pelo diretor do estúdio.
     Ou pode publicar apenas jogos de certa qualidade.
     Os outros jogos serão automaticamente descartados.
-  LABEL_STUDIO_DIRECTOR_REVIEW: Ver críticas da imprensa dos jogos dos diretores
+  LABEL_STUDIO_DIRECTOR_REVIEW: Ver críticas da imprensa dos jogos do diretor
   LABEL_STUDIO_DIRECTOR: Diretor de Estúdio
   LABEL_STUDIO_DIRECTOR_CUT: Participação nos lucros dos diretores de estúdio
   TOOLTIP_STUDIO_DIRECTOR: |
     Um diretor de estúdio pode desenvolver jogos e atualizá-los autonomamente.
-    Atribua quantos estúdios quiser para que ele possa criar jogos e gerenciar atualizações.
-    O diretor de estúdio utilizará todos os funcionários desses estúdios: desenvolvedores,
-    produtores, administradores de rede, contadores e gerentes de marketing.
+    Atribua quantos estúdios quiser para que ele possa criar jogos e gerir atualizações.
+    O diretor de estúdio utilizará todos os funcionários desses estúdios: programadores,
+    produtores, administradores de rede, contabilistas e gestores de marketing.
   LABEL_AUTO_PAUSE: Pausa automática ao publicar
   TOOLTIP_AUTO_PAUSE_GAME: |
-    O jogo será pausado automaticamente quando você publicar um videogame.
+    O jogo será pausado automaticamente quando publicar um videojogo.
   LABEL_COMPETITION_FANBASE_ACQUISITION: >
     Fãs ganhos pela aquisição do concorrente
   LABEL_ACQUIRE_COMPANY_DESCRIPTION: |
     Está prestes a adquirir um concorrente.
 
-    Esta aquisição irá aumentar a base de fãs da tua empresa.
-    Também podes escolher se queres adquirir os seus empregados, estúdios e jogos.
-    Ou se queres livrar-te deles.
+    Esta aquisição irá aumentar a base de fãs da sua empresa.
+    Também pode escolher se quer adquirir os funcionários, estúdios e jogos dele.
+    Ou se quer livrar-se deles.
   LABEL_GET_ALL_STUDIO: Adquirir todos os estúdios
   LABEL_HIRE_ALL: Adquirir todos os funcionários
   LABEL_GET_ALL_GAME: Adquirir todos os jogos
   LABEL_GET_ALL_PLATFORM: Adquirir todas as plataformas
-  LABEL_UPCOMING_GAME: Para a lista de desejos de hoje!
+  LABEL_UPCOMING_GAME: Adicione à sua lista de desejos!
   LABEL_BANKER_GOODBYE_MESSAGE: Obrigado pelo seu tempo e consideração. Prosseguiremos com base na sua decisão final. Se precisar de mais assistência, por favor, avise-nos.
   LABEL_BANKER_SELL_ALL_YOUR_SHARE: >
     Vender todas as ações que possui de todos os concorrentes
@@ -450,20 +450,20 @@ pt:
   LABEL_BANKER_STATE_LOAN_CANCEL: >
     Cancelar. Este imposto adicional vai matar a nossa receita a longo prazo.
   LABEL_BANKER_SELL_GAME_ENGINE_MESSAGE: Tem a certeza de que pretende vender o motor de jogo que desenvolveu nos últimos meses? Isso poderá prejudicar os seus projetos futuros.
-  LABEL_BANKER_SELL_GAME_ENGINE_CONFIRM: Confirmação. Não temos outra escolha. Precisamos reduzir a nossa dívida imediatamente.
-  LABEL_BANKER_SELL_GAME_ENGINE_CANCEL: Cancelamento. Precisamos considerar outras opções antes de vender um ativo tão valioso.
+  LABEL_BANKER_SELL_GAME_ENGINE_CONFIRM: Confirmação. Não temos outra escolha. Precisamos de reduzir a nossa dívida imediatamente.
+  LABEL_BANKER_SELL_GAME_ENGINE_CANCEL: Cancelamento. Precisamos de considerar outras opções antes de vender um ativo tão valioso.
   LABEL_BANKER_SELL_CUSTOM_PLATFORM_MESSAGE: Tem a certeza de que pretende vender a consola recém-concluída? Isso poderá afetar as suas relações com parceiros e clientes.
   LABEL_BANKER_SELL_CUSTOM_PLATFORM_CONFIRM: Confirmação. A situação é crítica e esta venda é necessária para reduzir a nossa dívida.
-  LABEL_BANKER_SELL_CUSTOM_PLATFORM_CANCEL: Cancelamento. A consola representa o futuro da nossa empresa. Precisamos explorar outras soluções antes de considerar esta venda.
-  LABEL_BANKER_SELL_STUDIO_MESSAGE: Tem a certeza de que pretende vender um estúdio completo com todos os seus empregados? Isso teria repercussões significativas na sua equipa e na produção.
+  LABEL_BANKER_SELL_CUSTOM_PLATFORM_CANCEL: Cancelamento. A consola representa o futuro da nossa empresa. Precisamos de explorar outras soluções antes de considerar esta venda.
+  LABEL_BANKER_SELL_STUDIO_MESSAGE: Tem a certeza de que pretende vender um estúdio completo com todos os seus funcionários? Isso teria repercussões significativas na sua equipa e na produção.
   LABEL_BANKER_SELL_STUDIO_CONFIRM: Confirmação. Apesar das consequências difíceis, esta opção é a mais rápida para aliviar a nossa dívida.
-  LABEL_BANKER_SELL_STUDIO_CANCEL: Cancelamento. Perder a equipa seria catastrófico. Precisamos tentar outras alternativas antes de tomar esta decisão.
+  LABEL_BANKER_SELL_STUDIO_CANCEL: Cancelamento. Perder a equipa seria catastrófico. Precisamos de tentar outras alternativas antes de tomar esta decisão.
   LABEL_BANKER_GO_BANKRUPT_MESSAGE: Tem a certeza de que pretende declarar falência imediatamente? Isso acabará com todas as suas atividades e terá efeitos duradouros no seu crédito.
   LABEL_BANKER_GO_BANKRUPT_CONFIRM: Confirmação. Esgotámos todas as outras opções e a falência parece ser o único caminho restante.
   LABEL_BANKER_GO_BANKRUPT_CANCEL: Cancelamento. Prefiro explorar todas as outras opções possíveis antes de tomar uma decisão tão drástica.
   LABEL_BANKER_SELL_GAME_ENGINE: Vender o motor de jogo desenvolvido nos últimos meses.
   LABEL_BANKER_SELL_CUSTOM_PLATFORM: Vender a consola recém-concluída.
-  LABEL_BANKER_SELL_STUDIO: Vender um estúdio completo com todos os seus empregados.
+  LABEL_BANKER_SELL_STUDIO: Vender um estúdio completo com todos os seus funcionários.
   LABEL_BANKER_GO_BANKRUPT: Declarar imediatamente falência.
   LABEL_BANKER_WELCOME: |
     Caro Sr. [b]%s[/b],
@@ -484,7 +484,7 @@ pt:
     Reescrever o motor de jogo.
     Reescrever o motor de jogo elimina a penalização do código antigo, embora custe um pouco mais do que um motor de jogo totalmente novo.
   TOOLTIP_TWITCH_BUTTON: |
-    Iniciar uma sondagem no twitch.
+    Iniciar uma sondagem no Twitch.
 
     Os espectadores poderão sugerir nomes através do chat.
   LABEL_SECONDS: segundos
@@ -496,7 +496,7 @@ pt:
   LABEL_TWITCH_CONNECTED: Ligado ao Twitch!
   LABEL_TWITCH_AUTHENTICATION_FAILED: A autenticação falhou!
   TOOLTIP_CUSTOM_PLATFORM_PRICING: |
-    Não é fácil determinar o preço certo para uma consola, embora isso tenda a levar à falência.
+    Não é fácil determinar o preço certo para uma consola, e um erro pode levar à falência.
 
     O preço da consola influencia as vendas.
     Os preços elevados fazem baixar as vendas.
@@ -506,16 +506,16 @@ pt:
   LABEL_CONVENTION_LIST_NONE_AVAILABLE: >
     Há convenções anunciadas em que pode participar, e o botão acima leva-o até elas. Mas, de momento, não está a participar em nenhuma convenção.
   LABEL_CUSTOM_PLATFORM_MATCH_PREVIEW: >
-    Lista de géneros de jogos e respectiva correspondência para a sua futura consola.
+    Lista de géneros de jogos e respetiva correspondência para a sua futura consola.
   TOOLTIP_CUSTOM_PLATFORM_GENRE_MATCH: Seleção aleatória entre %s / %s
   TOOLTIP_CUSTOM_PLATFORM_CATALOG_GAME_LIST: |
-    Esta secção enumera os jogos publicados na sua consola por si e pelos seus concorrentes directos.
+    Esta secção enumera os jogos publicados na sua consola por si e pelos seus concorrentes diretos.
     Não contém todos os jogos publicados na sua consola.
   LABEL_CUSTOM_PLATFORM_SUGGESTED_PRICE: Preço de retalho sugerido.
   TOOLTIP_CUSTOM_PLATFORM_SUGGESTED_PRICE: |
     Inclui custos de fabrico, interpolação de custos para reembolsos de consolas.
   LABEL_CUSTOM_PLATFORM_FEEDBACK_TITLE_00_19: >
-    Já viste o tempo?
+    Já viu o tempo?
   LABEL_CUSTOM_PLATFORM_FEEDBACK_TITLE_20_39: >
     Esta consola está a ser lançada com 10 anos de atraso
   LABEL_CUSTOM_PLATFORM_FEEDBACK_TITLE_40_59: >
@@ -533,8 +533,8 @@ pt:
     A [b]%s[/b] está a fazer um esforço, mas ainda há um longo caminho a percorrer.
 
     A [b]%s[/b] é lançada com alguns anos de atraso.
-    Do ponto de vista tecnológico, esta consola terá dificuldade em jogar os jogos mais recentes.
-    É pouco provável que a quota de mercado desta consola ultrapasse os amendoins.
+    Do ponto de vista tecnológico, esta consola terá dificuldade em correr os jogos mais recentes.
+    É pouco provável que a quota de mercado desta consola passe de uma migalha.
   LABEL_CUSTOM_PLATFORM_FEEDBACK_DESCRIPTION_40_59: |
     A [b]%s[/b] oferece uma escolha - não a melhor, certamente, mas está lá.
 
@@ -547,11 +547,11 @@ pt:
     A [b]%s[/b] oferece um desempenho interessante.
     Não é exatamente a melhor do mercado, mas com o preço certo e um catálogo de jogos decente, esta consola poderá atingir uma quota de mercado decente.
   LABEL_CUSTOM_PLATFORM_FEEDBACK_DESCRIPTION_80_100: |
-    A [b]%s[/b] criou uma pepita para nós.
+    A [b]%s[/b] criou uma joia para nós.
 
     A [b]%s[/b] é uma consola de última geração.
     Não só corre os jogos mais recentes, como tem um futuro brilhante à sua frente.
-    Com o preço certo e um catálogo de jogos decente, esta consola pode tornar-se um culto.
+    Com o preço certo e um catálogo de jogos decente, esta consola pode tornar-se um clássico de culto.
   LABEL_CUSTOM_PLATFORM_PERFECT_GPU: >
     De cortar a respiração, uma consola com capacidades gráficas incríveis.
   LABEL_CUSTOM_PLATFORM_GOOD_GPU: >
@@ -563,26 +563,26 @@ pt:
   LABEL_CUSTOM_PLATFORM_GOOD_CPU: >
     O poder de processamento desta consola é médio, o que não é mau.
   LABEL_CUSTOM_PLATFORM_BAD_CPU: >
-    Falta de potência informática
+    Falta de poder de processamento
   LABEL_CUSTOM_PLATFORM_PERFECT_ONLINE: >
     Poder jogar na Internet com amigos do outro lado do mundo é uma experiência incrível e excecional.
   LABEL_CUSTOM_PLATFORM_GOOD_ONLINE: >
-    Esta é uma consola com ligação à Internet, o que é o mínimo que se pode fazer hoje em dia.
+    Esta é uma consola com ligação à Internet, o que é o mínimo que se pode esperar hoje em dia.
   LABEL_CUSTOM_PLATFORM_BAD_ONLINE: >
-    A conetividade à Internet está a tornar-se cada vez mais importante. As vendas serão afectadas.
-  TOOLTIP_CUSTOM_PLATFORM_INVALID_MANUFACTURER: Selecionar um fabricante de consolas
+    A conetividade à Internet está a tornar-se cada vez mais importante. As vendas serão afetadas.
+  TOOLTIP_CUSTOM_PLATFORM_INVALID_MANUFACTURER: Selecione um fabricante de consolas
   LABEL_CUSTOMPLATFORM_DATA: Informações sobre a consola
   LABEL_PREVIEW_CONSOLE: Visão geral da consola
-  LABEL_NOT_YET_IMPLEMENTED: Ainda não implementada
+  LABEL_NOT_YET_IMPLEMENTED: Ainda não implementado
   LABEL_DEMOLISH_BUILDING_CONFIRM_DIALOG: |
     Está prestes a demolir o edifício [b]%s[/b].
-    Queres continuar?
+    Quer continuar?
   LABEL_CANCEL_GAME_AND_PORT_CONFIRM_DIALOG: |
-    Estás prestes a cancelar o jogo chamado [b]%s[/b], bem como todos os ports que foram feitos.
-    Queres mesmo continuar?
+    Está prestes a cancelar o jogo chamado [b]%s[/b], bem como todas as conversões que foram feitas.
+    Quer mesmo continuar?
   LABEL_CANCEL_GAMEPORT_CONFIRM_DIALOG: |
-    Está prestes a cancelar a portabilidade de [b]%s[/b] para a consola [b]%s[/b].
-    Queres mesmo continuar?
+    Está prestes a cancelar a conversão de [b]%s[/b] para a consola [b]%s[/b].
+    Quer mesmo continuar?
   LABEL_CANCEL_FREE_UPDATE_CONFIRM_DIALOG: |
     Está prestes a cancelar uma atualização gratuita de [b]%s[/b].
     Deseja continuar?
@@ -590,20 +590,20 @@ pt:
     Está prestes a cancelar [b]%s[/b].
     Quer continuar?
   LABEL_PUBLISHER_DONT_GET_TIPS_OR_FANS: >
-    Como editor, não recebe dicas de relatórios de jogos e não ganha fãs.
+    Como editora, não recebe dicas de relatórios de jogos e não ganha fãs.
     Mas também não perde nenhum fã.  
   LABEL_CANNOT_HIRE_AND_ASSIGN: |
-    É necessário um escritório disponível para contratar e afetar um empregado.
+    É necessária uma secretária disponível para contratar e atribuir um funcionário.
   LABEL_DEMOLISH_STUDIO_DESCRIPTION: |
-    Está prestes a demolir o escritório [b]%s[/b].
-    Queres continuar?
+    Está prestes a demolir o estúdio [b]%s[/b].
+    Quer continuar?
   LABEL_CURRENT: atualmente
   LABEL_MAXIMUM: máximo
   LABEL_PLATFORM_GENERATION: Geração
-  LABEL_MODS_NOT_LOADED: Alguns mods não são carregados
-  LABEL_MOD_LOADING: Carregando mods... (%s / %s)
-  LABEL_MOD_LOADED: Mods carregados. (%s / %s)
-  LABEL_IN_GAME_ACHIEVEMENT: Desactivar conquistas
+  LABEL_MODS_NOT_LOADED: Alguns mods não foram carregados
+  LABEL_MOD_LOADING: A carregar mods... (%s / %s)
+  LABEL_MOD_LOADED: Mods carregados (%s / %s)
+  LABEL_IN_GAME_ACHIEVEMENT: Desativar conquistas
   LABEL_REACH_YEAR: "Chegar ao ano de %s"
   LABEL_NUMBER_SERVER: Número de servidores
   LABEL_GAME_NAME_EMPTY: O nome do jogo está vazio
@@ -616,106 +616,106 @@ pt:
   LABEL_HAIR_COLOR: Cor do cabelo
   LABEL_HAIR_STYLE: Estilo de cabelo
   LABEL_SHIRT_COLOR: Cor da camisa
-  LABEL_PANT_COLOR: Cor da calça
+  LABEL_PANT_COLOR: Cor das calças
   LABEL_SHOES_COLOR: Cor dos sapatos
   LABEL_PUBLISHED_SAME_COMBO_TOO_FAST: |
     Já publicou um jogo [b]%s-%s[/b] em menos de [b]%s[/b] meses.
     Se fizer jogos idênticos, arrisca-se a irritar os críticos que já estão à espera de algo novo e fresco o mais frequentemente possível.
   TOOLTIP_GAME_GENRE_EAGER_NEW_GENRE: |
-    Os empregados deste estúdio já não querem fazer jogos do género: "%s".
+    Os funcionários deste estúdio já não querem fazer jogos do género: "%s".
     Em vez disso, querem trabalhar num novo género de jogos.
 
     Ao fazer um jogo do género "%s", vão ficar aborrecidos.
     Por conseguinte, significa que vão ser menos produtivos e ir de férias com mais frequência.
   TOOLTIP_GAME_GENRE_EAGER_SAME_GENRE: |
-    Os empregados deste estúdio estão felizes por trabalhar num jogo do género: "%s".
-  LABEL_GENRE_INTEREST: Interesse no género de jogo seleccionado
+    Os funcionários deste estúdio estão felizes por trabalhar num jogo do género: "%s".
+  LABEL_GENRE_INTEREST: Interesse no género de jogo selecionado
   LABEL_POPUP_ANIMATION: Animações de popups
   LABEL_TRANS_SINE: Sine
   LABEL_TRANS_EXPO: Expo
   LABEL_TRANS_CUBIC: Cubic
   LABEL_TRANS_QUAD: Quad
-  LABEL_TRANS_BOUNCE: Saltar
+  LABEL_TRANS_BOUNCE: Bounce
   LABEL_TRANS_QUINT: Quint
-  LABEL_TRANS_QUART: Quartzo
+  LABEL_TRANS_QUART: Quart
   LABEL_TRANS_LINEAR: Linear
   LABEL_TRANS_ELASTIC: Elástico
-  LABEL_TRANS_BACK: Voltar
+  LABEL_TRANS_BACK: Back
   LABEL_TRANS_CIRC: Circ
   TOOLTIP_MAXIMUM_MORTGAGE_AVAILABLE: |
-    Pode pedir emprestado até %s$
+    Pode pedir emprestado até $%s
   LABEL_FURNITURES: Mobiliário
   LABEL_UI_DESIGNER: UI Designer
   TOOLTIP_AUTOFURNISH_MODE: |
-    Seleccione entre fornecer automaticamente um escritório e colocar manualmente as despesas de mobiliário.
+    Escolha entre mobilar um escritório automaticamente ou colocar os móveis manualmente.
   LABEL_GAUGE_GOOD: |
-    Atribuiu a carga de trabalho certa para este gabarito
+    Atribuiu a carga de trabalho certa para este indicador
   LABEL_GAUGE_OK: |
-    A carga de trabalho para este gabarito poderia ser melhorada
+    A carga de trabalho para este indicador poderia ser melhorada
   LABEL_GAUGE_POOR: |
-    Estimativa errada da carga de trabalho necessária para este gabarito
-  LABEL_BACKWARD_COMPATIBILITY: Compatibilidade com o passado
+    Estimativa errada da carga de trabalho necessária para este indicador
+  LABEL_BACKWARD_COMPATIBILITY: Retrocompatibilidade
   TOOLTIP_BACKWARD_COMPATIBILITY: |
-    A fim de fazer uma consola compatível com o passado, é necessário que já tenha feito uma consola do mesmo tipo.
+    A fim de fazer uma consola retrocompatível, é necessário que já tenha feito uma consola do mesmo tipo.
     Ou seja, se fizer uma consola portátil, e quiser torná-la retrocompatível,
     então precisa de uma consola portátil que já tenha feito antes.
     É retrocompatível com a última consola do mesmo tipo que já concebeu.
 
-    Ser retrocompatível torna mais rápida e melhor a portabilidade dos jogos da consola antecessora.
-    Por outro lado, requer muitos pontos de desenvolvimento para alcançar a consola actual.
+    Ser retrocompatível torna mais rápida e melhor a conversão dos jogos da consola antecessora.
+    Por outro lado, requer muitos pontos de desenvolvimento para alcançar a consola atual.
 
-    Não é possível tornar uma consola compatível de trás para a frente se não tiver lançado uma consola do mesmo género antes.
-  LABEL_EVENT_GAME_NEEDS_UPDATE_ASK_TITLE: Por favor, actualizem!
+    Não é possível tornar uma consola retrocompatível se não tiver lançado uma consola do mesmo género antes.
+  LABEL_EVENT_GAME_NEEDS_UPDATE_ASK_TITLE: Por favor, atualizem!
   LABEL_EVENT_GAME_NEEDS_UPDATE_ASK_DESCRIPTION: |
     Olá [b]%s[/b],
 
     Temos uma pequena comunidade construída em torno de [b]%s[/b].
     Partilham dicas e seguem as notícias da sua empresa, aguardando ansiosamente notícias de [b]%s[/b].
 
-    Se publicar uma actualização nos próximos [b]%d meses[/b], eles ficarão satisfeitos!
-  LABEL_EVENT_GAME_NEEDS_UPDATE_DONE_TITLE: Grande actualização!
+    Se publicar uma atualização nos próximos [b]%d meses[/b], eles ficarão satisfeitos!
+  LABEL_EVENT_GAME_NEEDS_UPDATE_DONE_TITLE: Grande atualização!
   LABEL_EVENT_GAME_NEEDS_UPDATE_DONE_DESCRIPTION: |
-    Kudos para si por estar à altura das expectativas dos seus fãs.
+    Parabéns por estar à altura das expectativas dos seus fãs.
 
-    Os seus fãs estão entusiasmados com esta actualização!
-    Espalharam a palavra à sua volta, ampliando o entusiasmo em torno de [b]%s[/b], o que vai ter impacto nas vendas.
+    Os seus fãs estão entusiasmados com esta atualização!
+    Espalham a notícia à sua volta, ampliando o entusiasmo em torno de [b]%s[/b], o que vai ter impacto nas vendas.
 
     Um trabalho fantástico, pode estar orgulhoso de si próprio.
   LABEL_EVENT_GAME_NEEDS_UPDATE_CANCEL_TITLE: É demasiado tarde...
   LABEL_EVENT_GAME_NEEDS_UPDATE_CANCEL_DESCRIPTION: |
     O [b]%s[/b] foi lançado há vários meses.
-    O momento em torno do jogo diminuiu, outros jogos semelhantes foram entretanto lançados.
+    O entusiasmo em torno do jogo diminuiu e outros jogos semelhantes foram entretanto lançados.
 
-    Perdeu esta oportunidade, não perca o próximo.
+    Perdeu esta oportunidade, não perca a próxima.
   LABEL_EVENT_GAME_SEQUEL_ASK_TITLE: Quando é a sequela?
   LABEL_EVENT_GAME_SEQUEL_ASK_DESCRIPTION: |
     Sr. [b]%s[/b],
 
     Com os meus amigos adoramos jogar [b]%s[/b]!
-    Já o tocamos há mais de [b]%s[/b] anos, e gostaríamos que vocês fizessem uma sequela!
+    Jogamo-lo há mais de [b]%s[/b] anos, e gostaríamos que vocês fizessem uma sequela!
 
-    Adoramos absolutamente este jogo, e vamos jogá-lo nos próximos anos!
+    Adoramos mesmo este jogo e vamos jogá-lo nos próximos anos!
     Mas se fizerem uma sequela agora, compramo-la e contamos aos nossos amigos sobre ela!
         
     Portanto, por favor, façam uma sequela!
-    És tão talentoso, que não podemos ficar desapontados!
+    São tão talentosos que não podemos ficar desapontados!
 
-    O Jogador da Adega
+    O Jogador da Cave
   LABEL_EVENT_GAME_SEQUEL_GET_SAD_TITLE: Uma sequela?!
   LABEL_EVENT_GAME_SEQUEL_GET_SAD_DESCRIPTION: |
     Sinto-me desapontado, literalmente. Todos os meus amigos e eu jogámos [b]%s[/b] e não é nada como o original!
 
-    Bem, ainda o comprámos, e ainda o terminámos, mas teríamos gostado de um jogo de melhor qualidade
+    Bem, ainda o comprámos, e ainda o terminámos, mas teríamos gostado de um jogo de melhor qualidade.
 
-    O Jogador de Adega
+    O Jogador da Cave
   LABEL_EVENT_GAME_SEQUEL_GET_OK_TITLE: "%s é fantástica!"
   LABEL_EVENT_GAME_SEQUEL_GET_OK_DESCRIPTION: |
-    Exactamente o que sempre quisemos! É uma sequela fantástica!
-    Estávamos a falar dela com os meus amigos, e sinto que a vamos tocar muito.
+    Exatamente o que sempre quisemos! É uma sequela fantástica!
+    Estávamos a falar dela com os meus amigos, e sinto que a vamos jogar muito.
 
     [b]%s[/b] corresponde às nossas expectativas, e francamente, muito obrigado!
 
-    O Jogador da Adega
+    O Jogador da Cave
   LABEL_EVENT_GAME_SEQUEL_GET_HAPPY_TITLE: INCRÍVEL!!
   LABEL_EVENT_GAME_SEQUEL_GET_HAPPY_DESCRIPTION: |
     [b]%s[/b] é de cortar a respiração!
@@ -728,88 +728,88 @@ pt:
     Vocês são os melhores!
     Muito obrigado!
 
-    O Jogador da Adega
+    O Jogador da Cave
   LABEL_EVENT_GAME_THEME_TRENDING_TITLE: "%s está na moda"
   LABEL_EVENT_GAME_THEME_TRENDING_DESCRIPTION: |
     Olá [b]%s[/b],
 
-    O lançamento de [b]%s[/b] é um verdadeiro avanço nas tendências actuais.
+    O lançamento de [b]%s[/b] é um verdadeiro avanço nas tendências atuais.
     Eles querem mais, mais e mais. Eles querem desesperadamente jogos de "[b]%s[/b]".
 
     É a nova tendência, e não vai durar muito tempo, é melhor usá-la em seu benefício rapidamente.
-  LABEL_PLATFORM_NEWS: Notícias de consoles
+  LABEL_PLATFORM_NEWS: Notícias de consolas
   LABEL_SERVER_LOAD_FROM_ONLINE_GAMES_ONLY: Carga devido aos jogos online
-  LABEL_SERVER_LOAD_FROM_DIGITAL_STORE_ONLY: Carga devido à loja desmaterializada
+  LABEL_SERVER_LOAD_FROM_DIGITAL_STORE_ONLY: Carga devido à loja digital
   TOOLTIP_SERVER_LOAD_FROM_ONLINE_GAMES_ONLY: |
-    Inclui apenas a carga do servidor gerada pelos jogos que não são publicados na
-    loja desmaterializada.
+    Inclui apenas a carga do servidor gerada pelos jogos que não estão publicados na sua
+    loja digital.
 
-    Assim, as cargas de jogos online que são publicadas na loja online não estão
-    incluídas aqui mas directamente na carga da loja desmaterializada.
+    Assim, as cargas dos jogos online publicados na sua loja digital não estão
+    incluídas aqui, mas diretamente na carga da loja digital.
   LABEL_PAID_UPDATE_SALES: Vendas de DLCs
-  LABEL_CUSTOMPLATFORM_EDIT_CONSOLE_CASE: Cor da consola de edição
+  LABEL_CUSTOMPLATFORM_EDIT_CONSOLE_CASE: Editar a cor da consola
   LABEL_EVENT_LAST_YEAR_INVITATION_TITLE: Gala de final de ano
   LABEL_EVENT_LAST_YEAR_INVITATION_DESCRIPTION: |
-    Cara [b]%s[/b],
+    Caro [b]%s[/b],
 
-    A irmandade dos criadores independentes de jogos tem o prazer de o convidar para a sua gala de fim de ano. Iremos avaliar a sua empresa [b]%s[/b] e a sua pontuação será determinada e carregada para um quadro de líderes mundiais.
+    A irmandade dos criadores independentes de jogos tem o prazer de o convidar para a sua gala de fim de ano. Iremos avaliar a sua empresa [b]%s[/b] e a sua pontuação será determinada e enviada para uma classificação mundial.
     Volte a visitar-nos em breve.
 
     PS:
-    O jogo termina no final deste ano. Poderá continuar a jogar para além dessa data, no entanto, não haverá mais consolas novas ou novos componentes
+    O jogo termina no final deste ano. Poderá continuar a jogar para além dessa data, no entanto, não haverá novas consolas nem novos componentes.
   LABEL_PINBALL_CITY_GAME_STUDIO: Pinball City Game Studio
   LABEL_PINBALL_SNEAK_IN: Pinball Sneak In
-  LABEL_SUBMIT_TO_ALL_COMPETITORS: Contactar todos os restantes concorrentes.
+  LABEL_SUBMIT_TO_ALL_COMPETITORS: Contactar todos os concorrentes restantes
   LABEL_COVID_EVENT: |
-    Surgiu um vírus estranho. As pessoas infectadas sofrem de tosse e febres violentas entre cerca de cinquenta sintomas diversos.
-    Propaga-se a uma velocidade vertiginosa. Perante este novo vírus, os governos de todo o mundo estão a tomar medidas drásticas e a convidar os seus cidadãos a ficarem em casa.
+    Surgiu um vírus estranho. As pessoas infectadas sofrem de tosse e febre alta entre cerca de cinquenta sintomas diversos.
+    Propaga-se a uma velocidade vertiginosa. Perante este novo vírus, os governos de todo o mundo estão a tomar medidas drásticas e a pedir aos seus cidadãos que fiquem em casa.
 
     Assim confinadas, as pessoas voltam-se para os seus computadores e consolas de jogos.
     Isto tem um efeito positivo nas vendas de todos os seus jogos. É esperado um [b]aumento das vendas[/b] durante os [b]próximos 24 meses[/b].
   LABEL_COVID_EVENT_ANNOUNCEMENT: Aumento de vendas em perspetiva
   LABEL_GRANTENDO_DENY_PARTNERSHIP: Parceria Grantendo/Deny
   LABEL_GRANTENDO_DENY_PROTOTYPE_ANNOUNCEMENT: |
-    A palavra está dentro, e essa palavra é CD-ROM para o [b]Super Grantendo[/b]!
+    A notícia chegou, e a palavra é CD-ROM para o [b]Super Grantendo[/b]!
 
-    [b]Grantendo[/b] anunciou que uma unidade de CD-ROM para uso com o [b]Super Grantendo[/b] seria introduzida em Janeiro de 1993. Pouco tempo depois, os desenvolvedores de licenças de terceiros da [b]Grantendo[/b] receberam especificações técnicas para a nova unidade e foram convidados para uma conferência dedicada a explicar em pormenor o novo hardware. Aí aprenderão sobre as excelentes capacidades da unidade de CD-ROM [b]Super Grantendo[/b], incluindo ecrã inteiro, vídeo em movimento total, compatibilidade com XA e os 8 megas de RAM da unidade.
+    [b]Grantendo[/b] anunciou que uma unidade de CD-ROM para uso com o [b]Super Grantendo[/b] seria introduzida em Janeiro de 1993. Pouco tempo depois, os estúdios externos licenciados da [b]Grantendo[/b] receberam especificações técnicas para a nova unidade e foram convidados para uma conferência dedicada a explicar em pormenor o novo hardware. Aí, conhecerão as excelentes capacidades da unidade de CD-ROM [b]Super Grantendo[/b], incluindo ecrã inteiro, vídeo full-motion, compatibilidade com XA e os 8 megas de RAM da unidade.
 
     A menos que seja engenheiro, contudo, muito desse jargão técnico pode não significar muito.
     [center][img]res://texture/platforms/512x261/grantendo-gamestation.tex[/img][/center]
   LABEL_GRANTENDO_DENY_PROTOTYPE_CANCELATION: |
-    Um dia depois da [b]Deny[/b] ter anunciado um acordo com a [b]Grantendo[/b], para fazer consolas de jogos electrónicas, a [b]Grantendo[/b] anunciou que tinha feito um acordo com [b]Moris[/b], um dos principais rivais da [b]Deny[/b].
+    Um dia depois da [b]Deny[/b] ter anunciado um acordo com a [b]Grantendo[/b], para fazer consolas de jogos eletrónicas, a [b]Grantendo[/b] anunciou que tinha feito um acordo com [b]Moris[/b], um dos principais rivais da [b]Deny[/b].
 
-    A empresa [b]Grantendo[/b] recorreu evidentemente à [b]Moris[/b], o gigante holandês da electrónica, para tentar manter o seu domínio do mercado de jogos de vídeo de 4,7 mil milhões de dólares após assinar o que alguns especialistas dizem ser um acordo desfavorável com a [b]Deny[/b] Corporation. Para os consumidores, o resultado é outra escolha confusa quando as consolas de jogos chegarem ao mercado no próximo ano.
+    A empresa [b]Grantendo[/b] recorreu evidentemente à [b]Moris[/b], o gigante holandês da eletrónica, para tentar manter o seu domínio do mercado de videojogos de 4,7 mil milhões de dólares após assinar o que alguns especialistas dizem ser um acordo desfavorável com a [b]Deny[/b] Corporation. Para os consumidores, o resultado é outra escolha confusa quando as consolas de jogos chegarem ao mercado no próximo ano.
 
-    A [b]Deny[/b] planeia lançar os seus próprios jogos em discos compactos para o [b]Gamestation[/b]. Os anúncios de [b]Moris[/b] e a consequente confusão sobre a relação da [b]Grantendo[/b] com a [b]Deny[/b], fizeram com que a [b]Grantendo[/b] aumentasse a introdução há muito planeada de uma versão mais poderosa do seu popular sistema de videojogos.
+    A [b]Deny[/b] planeia lançar os seus próprios jogos em discos compactos para o [b]GameStation[/b]. Os anúncios de [b]Moris[/b] e a consequente confusão sobre a relação da [b]Grantendo[/b] com a [b]Deny[/b] ofuscaram a introdução, há muito planeada pela [b]Grantendo[/b], de uma versão mais poderosa do seu popular sistema de videojogos.
     [center][img]res://texture/platforms/512x261/grantendo-gamestation.tex[/img][/center]
-  LABEL_SAGA_PROTYPE_VR: Saga lança a sua primeira consola VR
+  LABEL_SAGA_PROTYPE_VR: A Saga anuncia a primeira consola VR
   LABEL_SAGA_RV_ANNOUNCEMENT: |
     Realidade virtual.
 
-    Começando com o conceito de ficção científica de operadores de computador imersos num ambiente artificial, o termo realidade virtual (ou VR) foi adoptado pela comunidade de marketing e aplicado em vários graus de relevância desde os centros de jogos de virtualidade até ao mais recente jogo de perspectiva em primeira pessoa. Os puristas argumentam que deve pelo menos proporcionar um ambiente audiovisual 3D que pareça rodear o jogador e com o qual ele ou ela possa interagir.
+    Começando com o conceito de ficção científica de operadores de computador imersos num ambiente artificial, o termo realidade virtual (ou VR) foi adotado pela comunidade de marketing e aplicado em vários graus de relevância desde os centros de jogos Virtuality até ao mais recente jogo de perspetiva em primeira pessoa. Os puristas argumentam que deve pelo menos proporcionar um ambiente audiovisual 3D que pareça rodear o jogador e com o qual ele ou ela possa interagir.
 
     [center][img]res://texture/platforms/512x261/saga-rv.tex[/img][/center]
 
-    A [b]Saga[/b] anunciou um capacete VR nas obras, para utilização com o seu sistema de consola. O seu lançamento está actualmente previsto para a Primavera de 1993. Há sistemas muito mais elaborados (e caros) em desenvolvimento, envolvendo sensores de movimento e gauntlets, câmaras com vídeo envolvente e som multi-fonte. Por enquanto, a comunidade de jogos pode ter de se contentar com óculos de protecção e auriculares em casa.
+    A [b]Saga[/b] anunciou um capacete VR em desenvolvimento, para utilização com o seu sistema de consola. O seu lançamento está atualmente previsto para a [b]Primavera de 1993[/b]. Há sistemas muito mais elaborados (e caros) em desenvolvimento, envolvendo sensores de movimento e luvas, salas com vídeo envolvente e som de múltiplas fontes. Por enquanto, a comunidade de jogos pode ter de se contentar com óculos de proteção e auriculares em casa.
   LABEL_SAGA_RV_VANISHES: |
-    Após ter sido apresentado em várias revistas, bem como em numerosas feiras comerciais, o auricular fez a sua aparição final em 1993. Foi mostrado à porta fechada a um público completamente desiludido, com um jornalista a descrever o jogo que jogava como um jogo desfocado que rapidamente perdeu todo e qualquer apelo. Todo o projecto nunca progrediu para além da fase de protótipo e a [b]Saga[/b] afirmou oficialmente que foi interrompido devido ao facto de os utilizadores se terem magoado ao moverem-se enquanto usavam os auscultadores.
+    Após ter sido apresentado em várias revistas, bem como em numerosas feiras comerciais, o capacete fez a sua última aparição em 1993. Foi mostrado à porta fechada a um público completamente desiludido, com um jornalista a descrever o jogo que jogava como uma imagem desfocada e sem resposta que rapidamente perdeu todo e qualquer apelo. Todo o projeto nunca progrediu para além da fase de protótipo e a [b]Saga[/b] afirmou oficialmente que foi interrompido devido ao facto de os utilizadores se terem magoado ao moverem-se enquanto usavam o capacete.
 
-    Afirmaram que a sensação de imersão era tão realista que podia potencialmente causar lesões a crianças que o jogassem. No entanto, qualquer pessoa que tenha tocado a sua consola durante mais de dez minutos sabe que isso é impossível, dadas as limitações do hardware. O cenário mais provável teve provavelmente a ver com a incapacidade da unidade de produzir um efeito satisfatório. Houve relatos de testadores a ficarem enjoados enquanto jogavam e até 40%% dos utilizadores durante o desenvolvimento ficaram "cibernéticos".
+    Afirmaram que a sensação de imersão era tão realista que podia potencialmente causar lesões a crianças que o jogassem. No entanto, qualquer pessoa que tenha jogado na consola deles durante mais de dez minutos sabe que isso é impossível, dadas as limitações do hardware. O cenário mais provável teve provavelmente a ver com a incapacidade da unidade de produzir um efeito satisfatório. Houve relatos de testadores a ficarem enjoados enquanto jogavam e até 40%% dos utilizadores durante o desenvolvimento sofreram de "ciberenjoo".
 
-    Nenhum dos quatro jogos anunciados foi alguma vez mostrado ao público e nenhum outro título foi anunciado. Incapazes de criar a verdadeira e real sensação de imersão que tinham prometido, [b]Saga[/b] sabiamente puxou a ficha em 1994 e [b]Saga VR[/b] desvaneceu-se silenciosamente na obscuridade.
+    Nenhum dos quatro jogos anunciados foi alguma vez mostrado ao público e nenhum outro título foi anunciado. Incapazes de criar a verdadeira e real sensação de imersão que tinham prometido, a [b]Saga[/b] sabiamente pôs fim ao projeto em 1994 e o [b]Saga VR[/b] caiu silenciosamente no esquecimento.
   
     [center][img]res://texture/platforms/512x261/saga-rv.tex[/img][/center]
   LABEL_MINI_GAMES_FX: Efeitos visuais do minijogo
   LABEL_RESTART_REQUIRED: Reinicialização necessária
-  LABEL_DARK_MODE: Tema negro
+  LABEL_DARK_MODE: Tema escuro
   LABEL_LAST_12_MONTHS: Últimos 12 meses
-  LABEL_GOTY_PROBABILITY: Possibilidades de ganhar o Jogo do Ano
+  LABEL_GOTY_PROBABILITY: Probabilidades de ganhar o Jogo do Ano
   LABEL_EVENT_STOCK_YEARLY_TITLE: Pagamento anual de dividendos
   LABEL_EVENT_STOCK_YEARLY_DESCRIPTION: |
     Caro [b]%s[/b],
 
     Como fazemos todos os anos nesta altura do ano,
-    é com grande prazer que pagamos dividendos aos accionistas.
+    é com grande prazer que pagamos dividendos aos acionistas.
 
     %s
 
@@ -820,24 +820,24 @@ pt:
     Tenha um bom dia.
     Binogure
   LABEL_EVENT_STOCK_YEARLY_DESCRIPTION_ITEM: |
-    ‣ [b]%s[/b]: Como accionista, possui [b]%s[/b] acções, o que lhe rende [b]%s[/b] dólares.
+    ‣ [b]%s[/b]: Como acionista, possui [b]%s[/b] ações, o que lhe rende $[b]%s[/b].
   LABEL_EVENT_STOCK_CONCURRENT_BUY_DESCRIPTION_EXTEND: |
-    [i]Possui [b]%s[/b] acções de [b]%s[/b], pelo que recebe $[b]%s[/b],[/i]
-    [i]o que representa $[b]%s[/b] por acção.[/i]
+    [i]Possui [b]%s[/b] ações de [b]%s[/b], pelo que recebe $[b]%s[/b],[/i]
+    [i]o que representa $[b]%s[/b] por ação.[/i]
   LABEL_EVENT_STOCK_CONCURRENT_BUY_TITLE: "%s quer comprar %s!"
   LABEL_EVENT_STOCK_CONCURRENT_BUY_DESCRIPTION: |
     Caro [b]%s[/b],
 
     Estamos interessados em comprar [b]%s[/b].
-    No entanto, detém actualmente mais de 50%% das acções da empresa.
+    No entanto, detém atualmente mais de 50%% das ações da empresa.
     Será impossível para nós adquiri-las sem o seu acordo prévio.
 
     Saiba que estamos a oferecer-lhe um acordo generoso.
-    Hoje, as suas acções valem $[b]%s[/b], e nós estamos dispostos a dar-lhe $[b]%s[/b] pelas acções.
+    Hoje, as suas ações valem $[b]%s[/b], e nós estamos dispostos a dar-lhe $[b]%s[/b] pelas ações.
     Ganharia muito dinheiro e tudo o que teríamos de fazer seria gerir [b]%s[/b].
 
     Olhando para o lado positivo,
-    significa que tem um concorrente a menos com quem negociar.
+    significa que tem um concorrente a menos com quem se preocupar.
 
     No caso improvável de não estar disposto a vender,
     estamos dispostos a ir a tribunal.
@@ -846,55 +846,55 @@ pt:
     [i]Ainda tem $[b]%s[/b] no banco[/i]
   BUTTON_ORDER_SENT: Ordem enviada
   LABEL_STOCK_MARKET: Bolsa de Valores
-  LABEL_CONCURRENT_BUY_STOCK: Comprar acções de concorrentes
+  LABEL_CONCURRENT_BUY_STOCK: Comprar ações de concorrentes
   LABEL_TRADING_PANEL: Painel de negociação
-  LABEL_STOCKS_QUANTITY_TO_BUY: Quantidade de acções a comprar
-  LABEL_STOCKS_QUANTITY_TO_SELL: Quantidade de acções a vender
-  LABEL_STOCKS_COSTS: Custo de uma acção
-  LABEL_STOCKS_OWNED: Número de acções detidas
-  LABEL_STOCKS_VALUE: Valor das acções
-  LABEL_STOCKS_QUANTITY: Quantidade de acções
-  LABEL_STOCKS_BUY_PRICE: Custo de uma acção para comprar
-  LABEL_STOCKS_SELL_PRICE: Custo de uma acção para vender
+  LABEL_STOCKS_QUANTITY_TO_BUY: Quantidade de ações a comprar
+  LABEL_STOCKS_QUANTITY_TO_SELL: Quantidade de ações a vender
+  LABEL_STOCKS_COSTS: Custo de uma ação
+  LABEL_STOCKS_OWNED: Número de ações detidas
+  LABEL_STOCKS_VALUE: Valor das ações
+  LABEL_STOCKS_QUANTITY: Quantidade de ações
+  LABEL_STOCKS_BUY_PRICE: Custo de uma ação para comprar
+  LABEL_STOCKS_SELL_PRICE: Custo de uma ação para vender
   LABEL_TRADE_HELP: Ajuda
-  LABEL_DEVKITS: Kits Dev
+  LABEL_DEVKITS: Kits de desenvolvimento
   LABEL_NO_CONCURRENT_REMAINING: Nenhum outro concorrente
-  LABEL_END_OF_EXCLUSIVITY: Termo de exclusividade
+  LABEL_END_OF_EXCLUSIVITY: Fim da exclusividade
   LABEL_AMOUNT_EDITED_GAME_ESTIMATION: Número estimado de jogos
-  LABEL_NUMBER_OF_DEVKITS: Número de Dev Kits
+  LABEL_NUMBER_OF_DEVKITS: Número de kits de desenvolvimento
   LABEL_NUMBER_OF_DEVKITS_REMAINING: Número de kits de desenvolvimento restantes
   LABEL_DEVKIT_TOOLTIP_DESCRIPTION: |
     Garanta jogos exclusivos enviando kits de desenvolvimento e negociando acordos de exclusividade com estúdios rivais.
     Um catálogo de jogos robusto impulsiona diretamente o sucesso da sua consola - quanto mais diversa e extensa for a sua biblioteca, mais fortes serão as suas vendas.
-  LABEL_EXCLUSIVITY_DURATION: Duração exclusiva
+  LABEL_EXCLUSIVITY_DURATION: Duração da exclusividade
   LABEL_FILTER_NONE: Nenhum
   LABEL_FILTER_ONLY_NO_CONTRACTS: Sem contrato
-  LABEL_FILTER_ONLY_CONTRACTS: Contratado
+  LABEL_FILTER_ONLY_CONTRACTS: Com contrato
   TOOLTIP_ENTER_COMPANY_NAME: Introduza o nome da sua empresa
   TOOLTIP_ENTER_PLAYER_NAME: Introduza o seu nome
   TOOLTIP_SELECT_DIFFICULTY: |
-    Por favor seleccione um nível de dificuldade
+    Por favor selecione um nível de dificuldade
   LABEL_EASY: Fácil
   LABEL_HARD: Desafiante
   LABEL_REMAKE_ENGINE_BAD: >
     Não há nada de novo neste remake. Parece ser o mesmo jogo.
   LABEL_REMAKE_ENGINE_OK: >
-    Eles sabem como explorar as mais recentes tecnologias, e tem bom aspecto.
+    Eles sabem como explorar as mais recentes tecnologias, e tem bom aspeto.
   LABEL_REMAKE_ENGINE_GOOD: >
-    Exploraram perfeitamente as mais recentes tecnologias, e parece fantástico!
+    Exploraram perfeitamente as mais recentes tecnologias, e parece fantástico.
   LABEL_REMAKE_ORIGINAL_GAME_CONSOLE_CAPACITIES: Exploração das capacidades da consola pelo jogo original.
   LABEL_REMAKE_CPU_USAGE: Utilização do CPU do jogo original
   LABEL_REMAKE_GPU_USAGE: Utilização da GPU do jogo original
   LABEL_REMAKE_TOOLTIP: |
-    Escolha quais as características do motor de jogo que deseja adicionar ao remake.
+    Escolha quais as funcionalidades do motor de jogo que deseja adicionar ao remake.
     Para um grande remake, utilize funcionalidades que sejam mais recentes do que o jogo original.
-  LABEL_REMAKE_REVIEW: Análises no geral
-  LABEL_DEVELOPPER_NAME: Developer
+  LABEL_REMAKE_REVIEW: Análises gerais
+  LABEL_DEVELOPPER_NAME: Programador
   LABEL_REMAKE_REVIEW_OVERWHELMINGLY_POSITIVE: Extremamente positivas
   LABEL_REMAKE_REVIEW_VERY_POSITIVE: Muito positivas
-  LABEL_REMAKE_REVIEW_MOSTLY_POSITIVE: Praticamente positivas
+  LABEL_REMAKE_REVIEW_MOSTLY_POSITIVE: Maioritariamente positivas
   LABEL_REMAKE_REVIEW_MIXED: Neutras
-  LABEL_REMAKE_REVIEW_MOSTLY_NEGATIVE: Praticamente negativas
+  LABEL_REMAKE_REVIEW_MOSTLY_NEGATIVE: Maioritariamente negativas
   LABEL_REMAKE_REVIEW_VERY_NEGATIVE: Muito negativas
   LABEL_REMAKE_REVIEW_OVERWHELMINGLY_NEGATIVE: Extremamente negativas
   LABEL_REMAKE: Remake
@@ -903,26 +903,26 @@ pt:
     Que tal refazê-los?
   LABEL_REMAKE_DESCRIPTION_1: |
     Pode refazer os seus títulos antigos agora.
-    Para fazer um remake bem sucedido, tem de utilizar as últimas características do seu motor de jogo.
+    Para fazer um remake bem-sucedido, tem de utilizar as funcionalidades mais recentes do seu motor de jogo.
   LABEL_TRAINING_REQUIRE_UNIVERSITY: |
-    O pessoal de formação necessitava de uma universidade.
+    A formação de funcionários requer uma universidade.
 
     Não há nenhuma universidade disponível, é necessário construir uma.
   LABEL_TRAINING_REQUIRE_EMPLOYEE: |
-    Pelo menos um empregado deve ser seleccionado.
+    Pelo menos um funcionário deve ser selecionado.
   LABEL_TRAINING_REQUIRE_CAPACITIES: |
-    Pelo menos uma capacidade tem de ser seleccionada.
+    Pelo menos uma capacidade tem de ser selecionada.
 
-    (Concepção/Desenvolvimento ou Polimento)
+    (Design/Desenvolvimento ou Polimento)
   LABEL_NEW_COMPETITOR_TITLE: Chega um novo concorrente
   LABEL_NEW_COMPETITOR_DESCRIPTION: |
     [center][img]%s[/img][/center]
 
-    Foi anunciado esta manhã que o fundador da [b]%s[/b], agora com um valor de milhões, decidiu mudar-se para a grande cidade do City Game Studio.
+    Foi anunciado esta manhã que o fundador da [b]%s[/b], agora com um valor de milhões, decidiu mudar-se para a grande cidade de City Game Studio.
     O presidente da Câmara Municipal de City Game Studio está encantado:
     [code]Um novo investidor aqui em casa! Isto prova que estamos a fazer bem o nosso trabalho. Atrair grandes empresas não é fácil...[/code]
 
-    O impacto que isto terá nas empresas de jogos de vídeo já presentes no City Game Studio ainda está para ser visto.
+    O impacto que isto terá nas empresas de videojogos já presentes em City Game Studio ainda está para ser visto.
   LABEL_MINIGAME_DEFEND_ANNOUNCE: |
     Chefe, [b]%s[/b] está a ser pirateado.
     Temos de fazer algo para o impedir antes que seja demasiado tarde!
@@ -930,46 +930,46 @@ pt:
   LABEL_MINIGAME_DEFEND_START: |
     Vamos!
   LABEL_MINIGAME_DEFEND_GIVEUP: |
-    Deixem-no acontecer!
+    Deixe acontecer!
   LABEL_MINIGAME_DEFEND_PAY: |
     Pagar [b]%s[/b] para parar este ataque e bloquear todos os ataques futuros
   LABEL_MINIGAME_LOSE: |
     O seu jogo está disponível gratuitamente no mercado.
     As vendas serão atingidas.
   LABEL_MINIGAME_DEFEND_WIN: |
-    Parabéns, portou-se bem!
+    Parabéns, saiu-se bem!
   BUTTON_CLICK_ME: Clique em mim
-  LABEL_FIREWALL_SIMULATOR_TITLE: Simulador de contra pirataria informática
+  LABEL_FIREWALL_SIMULATOR_TITLE: Simulador de contrapirataria
   LABEL_FIREWALL_SIMULATOR_DESCRIPTION: |
-    O seu objectivo, proteger o seu jogo, caso contrário é invadido.
-    Para atingir esse objectivo, clique nos botões azuis para que cheguem a 0 para proteger a rede.
+    O seu objetivo: proteger o seu jogo, senão será pirateado.
+    Para atingir esse objetivo, clique nos botões azuis até que cheguem a 0 para proteger a rede.
 
     É simples, mas tem de ser rápido!
-  LABEL_GAME_UPDATE_NB: Número de actualizações
-  LABEL_GAME_UPDATE_LAST: Última vez que o jogo foi actualizado
+  LABEL_GAME_UPDATE_NB: Número de atualizações
+  LABEL_GAME_UPDATE_LAST: Última vez que o jogo foi atualizado
   LABEL_SELLING_PRICE: Preço de venda
-  LABEL_EMPLOYEE: Empregado
-  LABEL_MARKET_RESEARCH_NEW: Novos estudos de mercado
+  LABEL_EMPLOYEE: Funcionário
+  LABEL_MARKET_RESEARCH_NEW: Novo estudo de mercado
   TOOLTIP_REQUIRE_MARKETING_MANAGER: |
     É necessário um gestor de marketing.
     Quanto melhor for o gestor de marketing, mais rápido será o estudo de mercado.
-  LABEL_MARKET_RESEARCH: Estudos de mercado
-  LABEL_MARKET_RESEARCH_TYPE: Tipo de pesquisa de mercado
+  LABEL_MARKET_RESEARCH: Estudo de mercado
+  LABEL_MARKET_RESEARCH_TYPE: Tipo de estudo de mercado
   LABEL_GAME_TYPE_LIST: Lista de géneros de jogos
   LABEL_MARKET_RESEARCH_TARGET_AUDIENCE: Analisar audiências-alvo
-  LABEL_MARKET_RESEARCH_NONE: Nenhum estudo de mercado activo
-  LABEL_UNIVERSITY_TRAINING_ENDED_TITLE: Uma sala de aula torna-se disponível.
+  LABEL_MARKET_RESEARCH_NONE: Nenhum estudo de mercado ativo
+  LABEL_UNIVERSITY_TRAINING_ENDED_TITLE: Uma sala de aula ficou disponível.
   LABEL_UNIVERSITY_TRAINING_ENDED_DESCRIPTION: |
     Parabéns, uma sessão de formação acaba de terminar.
-    Tem pelo menos uma sala de aula gratuita se quiser organizar uma nova sessão de formação.
+    Tem pelo menos uma sala de aula livre se quiser organizar uma nova sessão de formação.
   LABEL_UNIVERSITY_TRAINING: Formação
-  LABEL_UNIVERSITY_LECTURE_HALL_NAME: Sala de formação
+  LABEL_UNIVERSITY_LECTURE_HALL_NAME: Auditório
   LABEL_UNIVERSITY_SIT: Número de lugares
   LABEL_UNIVERSITY: Universidade
   LABEL_UNIVERSITY_MANAGE_TRAINING: Gerir formações
   LABEL_UNIVERSITY_TRAINING_TYPE: Tipo de formação
-  LABEL_UNIVERSITY_LECTURE_HALL: Número de salas de conferências
-  LABEL_UNIVERSITY_AUTOTRAINING: Auto-formação
+  LABEL_UNIVERSITY_LECTURE_HALL: Número de auditórios
+  LABEL_UNIVERSITY_AUTOTRAINING: Autoformação
   LABEL_UNIVERSITY_ABANDON: Abandonar o edifício
   LABEL_UNIVERSITY_DESTROY: Destruir o edifício
   LABEL_UNIVERSITY_GLOBAL_TRAINING: Formação geral
@@ -978,47 +978,47 @@ pt:
   LABEL_UNIVERSITY_TRAINING_NO_TRAINING: Sem formação
   LABEL_SOFA: Sofá
   LABEL_MISC: Diversos
-  LABEL_MINUTES: acta
-  LABEL_VIEW_MORE: Veja mais...
+  LABEL_MINUTES: minutos
+  LABEL_VIEW_MORE: Ver mais...
   LABEL_GAME_INDUSTRY_NEWS: Notícias da indústria dos jogos
-  LABEL_COMPETITOR_BUY_COMPETITOR_TITLE: "%s para adquirir a %s por %s"
+  LABEL_COMPETITOR_BUY_COMPETITOR_TITLE: "%s vai adquirir %s por %s"
   LABEL_COMPETITOR_BUY_COMPETITOR_DESCRIPTION: |
-    O criador e editor de jogos de vídeo por detrás da [b]%s[/b] foi adquirido pela [b]%s[/b] por uma oferta avaliada em [b]%s[/b].
+    A produtora e editora de videojogos por detrás de [b]%s[/b] foi adquirida pela [b]%s[/b] por uma oferta avaliada em [b]%s[/b].
 
-    A [b]%s[/b] publicou uma declaração afirmando que pagará [b]%s[/b] por acção da empresa e que o negócio deverá ser fechado no primeiro trimestre do ano.
+    A [b]%s[/b] publicou uma declaração afirmando que pagará [b]%s[/b] por ação da empresa e que o negócio deverá ser fechado no primeiro trimestre do ano.
     A compra irá aumentar o catálogo de jogos sob a bandeira da [b]%s[/b].
-    O CEO da [b]%s[/b], comentou sobre a aquisição, dizendo:
-    [indent]A nossa indústria está a crescer, e juntos estaremos posicionados para liderar uma nova era de entretenimento[/indent]
+    O CEO da [b]%s[/b] comentou a aquisição, dizendo:
+    [indent]A nossa indústria está a crescer, e juntos estaremos posicionados para liderar uma nova era de entretenimento.[/indent]
   LABEL_GAMEENGINE_NOT_ENOUGH: >
-    Este jogo não tem tirado o máximo partido das capacidades da consola.
+    Este jogo não tirou o máximo partido das capacidades da consola.
   LABEL_MARKETSHARE_KRASHING: >
     Esta consola sofre de uma reputação terrível que leva a vendas baixas. Recomenda-se que se mantenha afastado dela a partir de agora.
   LABEL_LOSING_MONEY_DESCRIPTION: |
     Aqui estão os seus resultados financeiros. Mostra todas as suas despesas e receitas operacionais.
   LABEL_LOSING_MONEY_DESCRIPTION_RENT: |
-    Os custos de aluguer são uma despesa significativa. Pode comprar os edifícios ou alugar os mais pequenos e fechar aqueles que mais lhe custam.
+    Os custos de aluguer são uma despesa significativa. Pode comprar os edifícios ou arrendar edifícios mais pequenos e fechar aqueles que mais lhe custam.
   LABEL_LOSING_MONEY_DESCRIPTION_SALARY: |
-    A folha de pagamento é uma despesa importante. Deve considerar despedir pessoal.
+    A massa salarial é uma despesa importante. Deve considerar despedir pessoal.
   LABEL_LOSING_MONEY_DESCRIPTION_MAINTENANCE: |
-    Tem muitas máquinas de café/máquinas de venda automática, e isto é uma tensão no seu orçamento.
+    Tem muitas máquinas de café/máquinas de venda automática, e isso pesa no seu orçamento.
   LABEL_LOSING_MONEY_DESCRIPTION_SERVER: |
     Os servidores são caros. Se tiver servidores não utilizados, deve vendê-los.
   LABEL_LOSING_MONEY_DESCRIPTION_MARKETING: |
-    Gasta-se muito em campanhas de marketing. Talvez devesse parar algumas campanhas ou convenções de marketing.
+    Gasta muito em campanhas de marketing. Talvez devesse parar algumas campanhas de marketing ou convenções.
   LABEL_LOSING_MONEY_DESCRIPTION_MORTGAGE: |
-    Parece que as suas hipotecas são dispendiosas. Se puder, pague-as com uma hipoteca maior e a longo prazo.
+    Parece que as suas hipotecas são dispendiosas. Se puder, liquide-as com uma hipoteca maior e a longo prazo.
   LABEL_LOSING_MONEY_HARD: >
-    Gasta-se mais do que se ganha. Se quiser descobrir qual é o que mais lhe custa, consulte os seus dados financeiros.
-  LABEL_SUBSCRIPTION: Assinatura
+    Gasta mais do que ganha. Se quiser descobrir o que mais lhe custa, consulte os seus dados financeiros.
+  LABEL_SUBSCRIPTION: Subscrição
   LABEL_PLATFORM_NOT_POWERFULL: >
     Esta plataforma não é suficientemente poderosa
   BUTTON_RELEASE_ALL: Publicar tudo
   TOOLTIP_RELEASE_ALL_BUTTON: |
-    Publicar todos os jogos, contratos e consolas
+    Publica todos os jogos, contratos e consolas
     que estejam prontos a ser publicados.    
-  LABEL_PLATFORM_LIST_GAME: Listar jogos de vídeo
+  LABEL_PLATFORM_LIST_GAME: Listar videojogos
   LABEL_PLATFORM_COMPONENT_ANNOUNCE_UPCOMING_TITLE: Próximos componentes
-  LABEL_PLATFORM_COMPONENT_ANNOUNCE_TITLE: Notícias sobre a indústria transformadora
+  LABEL_PLATFORM_COMPONENT_ANNOUNCE_TITLE: Notícias de fabrico
   LABEL_PLATFORM_COMPONENT_ANNOUNCE_DESCRIPTION: |
     Olá %s,
 
@@ -1033,8 +1033,8 @@ pt:
   LABEL_PLATFORM_COST_REDUCTION_DESCRIPTION: |
     Olá %s,
 
-    Outro e-mail para preencher a sua caixa de correio. Mas é por uma boa causa.
-    Estou aqui para vos falar de uma redução nos custos de fabrico.
+    Outro e-mail para encher a sua caixa de correio. Mas é por uma boa causa.
+    Estou aqui para lhe falar de uma redução nos custos de fabrico.
 
     %s
 
@@ -1046,10 +1046,10 @@ pt:
   LABEL_PLATFORM_NOT_RELEASED: |
     A %s ainda não está disponível
   LABEL_PLATFORM_NO_COMPONENT: |
-    Nenhum componente seleccionado
+    Nenhum componente selecionado
   LABEL_PLATFORM_MAKINGCOSTS_REDUCTION: Redução dos custos de fabrico
-  LABEL_FILTER_PLATFORM_RELEASED: Plataformas publicadas
-  LABEL_FILTER_PLATFORM_DISCONTINUED: Plataformas paradas
+  LABEL_FILTER_PLATFORM_RELEASED: Plataformas lançadas
+  LABEL_FILTER_PLATFORM_DISCONTINUED: Plataformas descontinuadas
   LABEL_PLATFORM_QUALITY_TOOLTIP: |
     Ajusta a qualidade da consola.
     
@@ -1060,98 +1060,98 @@ pt:
   LABEL_PLATFORM_CHANGE_PRICE: Modificar o preço
   LABEL_PLATFORM_UNIT_RETURNED: Unidades devolvidas
   LABEL_PLATFORM_COST_RATIO: Razão de custos
-  LABEL_PLATFORM_COMPONENT_CONTROLLER: Controlador
+  LABEL_PLATFORM_COMPONENT_CONTROLLER: Comando
   LABEL_PLATFORM_COMPONENT_CPU: Processador
   LABEL_PLATFORM_COMPONENT_CARTRIDGE: Cartucho
   LABEL_PLATFORM_COMPONENT_MEMORY: Memória
   LABEL_PLATFORM_COMPONENT_GPU: Placa gráfica
-  LABEL_PLATFORM_COMPONENT_SCREEN: Tela
-  LABEL_PLATFORM_COMPONENT_BOX: Estojo de console
+  LABEL_PLATFORM_COMPONENT_SCREEN: Ecrã
+  LABEL_PLATFORM_COMPONENT_BOX: Caixa da consola
   LABEL_PLATFORM_COMPONENT_HARDDRIVE: Disco rígido
-  LABEL_PLATFORM_MAKING_COSTS: Custos de produção
-  LABEL_PLATFORM_UNLOCK_COSTS: Desbloquear custos
-  LABEL_PLATFORM_DEVELOPMENT_POINTS: Custos do desenvolvimento
+  LABEL_PLATFORM_MAKING_COSTS: Custos de fabrico
+  LABEL_PLATFORM_UNLOCK_COSTS: Custos de desbloqueio
+  LABEL_PLATFORM_DEVELOPMENT_POINTS: Custos de desenvolvimento
   LABEL_PLATFORM_QUALITY: Qualidade
-  LABEL_PLATFORM_COMPUTED_MAKING_COSTS: Custos de fabricação estimados
+  LABEL_PLATFORM_COMPUTED_MAKING_COSTS: Custos de fabrico estimados
   LABEL_PLATFORM_UNIT_PROFIT: Lucro por unidade
   LABEL_PLATFORM_NAME: Nome da plataforma
   LABEL_TRADE_PUBLISH_TOOLTIP: |
-    Esta oferta editorial é apoiada por uma subvenção de %s dólares.
-    Aplica-se uma penalidade de %s$ se não se atingir uma pontuação mínima de %d%%.
+    Esta oferta de publicação é apoiada por um subsídio de $%s.
+    Aplica-se uma penalização de $%s se não atingir uma pontuação mínima de %d%%.
   LABEL_CANNOT_HIRE_NO_DESK: |
     Deve ter uma secretária disponível para contratar um especialista.
   LABEL_CUSTOM_CONSOLE: Desenvolvimento de consolas
   LABEL_PLATFORM_MAKE_DESCRIPTION_0: |
-    Crie a sua própria consola de jogos de vídeo.
+    Crie a sua própria consola de videojogos.
   LABEL_PLATFORM_MAKE_DESCRIPTION_1: |
     Escolha as peças, monte a consola e prepare-se para a campanha de marketing!
     Para maximizar o benefício, considere contratar um gestor de marketing e um contabilista.
   LABEL_INCOMPATIBLE_VERSION: >
-    Não pode abrir guardar porque foi criado com uma versão mais recente do jogo
+    Não é possível abrir a gravação porque foi criada com uma versão mais recente do jogo
   LABEL_GAME_CANCELED: Jogo cancelado
-  LABEL_EMPLOYEE_FIRED: Empregado despedido
-  LABEL_ASSIGN_SPECIALIST: Designar especialistas.
+  LABEL_EMPLOYEE_FIRED: Funcionário despedido
+  LABEL_ASSIGN_SPECIALIST: Atribuir especialistas.
   LABEL_ACCOUNTANT_TOOLTIP: |
-    Designar um contabilista para reduzir a dívida fiscal.
+    Atribuir um contabilista para reduzir a carga fiscal.
   LABEL_MARKETING_MANAGER_TOOLTIP: |
-    Designar um gestor de marketing para aumentar a
+    Atribuir um gestor de marketing para aumentar a
     popularidade de um jogo.
   LABEL_PRODUCER_ASSIGN_TOOLTIP: |
-    Atribuir a um produtor a tarefa de descobrir o número de pontos necessários
+    Atribuir um produtor para descobrir o número de pontos necessários
   LABEL_PRODUCER_TOOLTIP: |
     Os produtores criam jogos grandes/AAA e aumentam a produtividade dos programadores.
-    Especializam-se num determinado género, o que optimiza as áreas azuis dos indicadores e
+    Especializam-se num determinado género, o que otimiza as áreas azuis dos indicadores e
     duplica o aumento de produtividade se o jogo que está a criar corresponder à sua especialidade.
   LABEL_PRODUCER_PERFECTER_GAUGE_TOOLTIP: |
-    Designou o produtor certo para fazer o seu jogo.
-    E isso dá-te ainda mais dicas do que o normal.
+    Atribuiu o produtor certo para fazer o seu jogo.
+    E isso dá-lhe ainda mais dicas do que o normal.
   LABEL_NETWORK_ADMIN_TOOLTIP: |
-    Atribuir um administrador de rede para optimizar a
+    Atribuir um administrador de rede para otimizar a
     carga do servidor necessária por jogador.
   LABEL_INTERVIEW_INDIE: |
-    Hi,
-    Eu sou Bruno Trigger. Todas as quartas-feiras, eu apresento o espectáculo [i]3615 Dorian[/i] sobre jogos de vídeo independentes. 
+    Olá,
+    Eu sou Bruno Trigger. Todas as quartas-feiras, apresento o programa [i]3615 Dorian[/i] sobre videojogos independentes. 
     Como grande fã do [b]%s[/b] gostaria de lhe fazer algumas perguntas para a nossa grande noite de jogos do [b]%s[/b].
     Tem 5 minutos?
   LABEL_INTERVIEW_INDIE_QUESTION: |
     Sonho em embarcar na aventura do desenvolvimento de jogos independentes! Ser o meu próprio chefe e responder a uma comunidade amorosa e carinhosa, que sonho!
-    Sendo a nossa pequena comunidade fãs dos jogos [b]%s[/b], em que acha que nos devemos concentrar se quisermos fazer um jogo?
+    Como a nossa pequena comunidade é fã dos jogos [b]%s[/b], em que acha que nos devemos concentrar se quisermos fazer um jogo?
   LABEL_INTERVIEW_INDIE_RIGHT: |
-    O nosso especialista Dorian concorda, assim como a comunidade [i]3615 Dorian[/i]. [b]%s[/b] é a pepita de que todos temos estado à espera!
+    O nosso especialista Dorian concorda, assim como a comunidade [i]3615 Dorian[/i]. [b]%s[/b] é a joia de que todos temos estado à espera!
   LABEL_INTERVIEW_BIG: |
     Olá,
-    Gio Tard, trabalho para a [i]Rock Paper Pistol[/i]. A [b]%s[/b] parece promissora, gostaria de lhe fazer algumas perguntas para um artigo.
+    Sou o Gio Tard e trabalho para a [i]Rock Paper Pistol[/i]. [b]%s[/b] parece promissor e gostaria de lhe fazer algumas perguntas para um artigo.
     Tem 5 minutos para me dar?
   LABEL_INTERVIEW_BIG_QUESTION: |
-    Após [b]%d[/b] anos de existência, publica o seu primeiro AAA. Com a [b]%s[/b], entra na grande liga da indústria.
-    Gostaríamos de saber, será o [b]%s[/b] nomeado Jogo do Ano de [b]%d[/b]?
+    Após [b]%d[/b] anos de existência, publica o seu primeiro AAA. Com [b]%s[/b], entra na grande liga da indústria.
+    Gostaríamos de saber, será [b]%s[/b] eleito Jogo do Ano de [b]%d[/b]?
   LABEL_INTERVIEW_BIG_ANSWER_RIGHT: |
-    A [b]%s[/b] tem de ter uma bola de cristal! Prever em antecipação quem será nomeado Jogo do Ano não é fácil!
+    A [b]%s[/b] tem de ter uma bola de cristal! Prever quem será nomeado Jogo do Ano não é fácil!
     Para serem tão clarividentes, eles têm de conhecer o funcionamento interno da indústria!
   LABEL_INTERVIEW_BIG_ANSWER_WRONG: |
-    Qualquer um pode estar errado, você, eu, todos. Uma coisa é certa, contudo, [b]%s[/b] não tem sido capaz de prever o futuro!
+    Qualquer um se pode enganar: eu, o leitor, toda a gente. Uma coisa é certa, contudo, [b]%s[/b] não conseguiu prever o futuro!
     As pessoas aprendem mais com os seus erros do que com os seus sucessos. Em todo o caso, isto é algo que provavelmente ouvimos muito na [b]%s[/b].
   LABEL_INTERVIEW_BIG_YES: |
     Bem, depois de muito trabalho árduo, é certo.
   LABEL_INTERVIEW_BIG_NO: |
-    Seríamos os primeiros surpreendidos se fosse este o caso!
+    Seríamos os primeiros a ficar surpreendidos!
   LABEL_INTERVIEW_REFUSAL: |
-    Lamentamos ter-vos feito perder tempo.
+    Lamentamos tê-lo feito perder tempo.
   LABEL_INTERVIEW_ACCEPT: |
     Claro que sim.
   LABEL_ADVANCED_START_TOOLTIP: |
     É melhor deixar esta caixa desmarcada se este for o seu primeiro jogo.
 
-    O início avançado desbloqueia todas as características desde o início do jogo.
+    O início avançado desbloqueia todas as funcionalidades desde o início do jogo.
   LABEL_NUMBER_OF_PRODUCED_POINTS: Número de pontos produzidos
   LABEL_REQUIRE_FANBASE: Requer %s fãs para aumentar as vendas
   LABEL_MAINTENANCE: Manutenção
   LABEL_PLATFORM_COMPATIBILITY: Compatibilidade
-  LABEL_DETAILS_MAIN: Detalhes dos jogos
+  LABEL_DETAILS_MAIN: Detalhes do jogo
   LABEL_DETAILS_SHOWN: Mostrar todos os gráficos e detalhes
   LABEL_DETAILS_HIDDEN: Ocultar todos os gráficos e detalhes
   LABEL_AUTO_ADJUST: Ajuste automático
-  LABEL_MISC_SETTINGS: Outros ajustes
+  LABEL_MISC_SETTINGS: Outras definições
   TOOLTIP_MOD_BAD_QUALITY: |
     Adiciona conteúdo que desequilibra o City Game Studio.
     Isto pode vir de eventos, consolas ou componentes de consolas que são adicionados por este mod.
@@ -1167,15 +1167,15 @@ pt:
     Adiciona novos elementos ao jogo como eventos, consolas...
   LABEL_MOD_FILTER_SUBSCRIBED_ONLY: Mostrar apenas os mods que subscreveu
   LABEL_MOD_UNSUBSCRIBE: Cancelar a subscrição
-  LABEL_MOD_BRANCH: Ramos Steam
+  LABEL_MOD_BRANCH: Branches do Steam
   LABEL_MOD_BRANCH_TOOLTIP: |
-    Marque esta caixa se você deseja gerenciar vários ramos do Steam.
-    Você precisará criar uma pasta por branch Steam (default, unstable ou oldstable)
+    Marque esta caixa se pretende gerir várias branches do Steam.
+    Terá de criar uma pasta por branch do Steam (default, unstable ou oldstable)
   LABEL_MOD_MISSING: >
-    Mods em falta, o savegame não pode ser carregado
-  LABEL_MOD_BANNED: O Mod é banido
+    Mods em falta, a gravação não pode ser carregada
+  LABEL_MOD_BANNED: Mod banido
   LABEL_MOD_AGREEMENT: |
-    Ao enviar o item, você estará aceitando os [url="https://steamcommunity.com/sharedfiles/workshoplegalagreement"]Termos de Serviço da Oficina[/url]
+    Ao enviar o item, está a aceitar os [url="https://steamcommunity.com/sharedfiles/workshoplegalagreement"]Termos de Serviço da Oficina[/url]
   LABEL_MOD_VERSION: Versão
   LABEL_MOD_CREATE: Criar um mod
   LABEL_MOD_LIST: Lista de mods
@@ -1185,28 +1185,28 @@ pt:
   LABEL_MOD_VISIBILITY: Visibilidade
   LABEL_MOD_VISIBILITY_PUBLIC: Público
   LABEL_MOD_VISIBILITY_FRIENDS: Apenas amigos
-  LABEL_MOD_VISIBILITY_PRIVATE: Particular
+  LABEL_MOD_VISIBILITY_PRIVATE: Privado
   LABEL_MOD_VISIBILITY_UNLISTED: Não listado
-  LABEL_MOD_IMAGE_PREVIEW: Pré-visualizar imagem
-  LABEL_MOD_VIDEO_PREVIEW: Pré-visualização do vídeo
+  LABEL_MOD_IMAGE_PREVIEW: Imagem de pré-visualização
+  LABEL_MOD_VIDEO_PREVIEW: Vídeo de pré-visualização
   LABEL_MOD_PATH: Caminho absoluto
   LABEL_MOD_PUBLISHED_DATE: Data de publicação
-  LABEL_MOD_UPDATE: Actualização
+  LABEL_MOD_UPDATE: Atualizar
   LABEL_MOD_VALIDATE: Validar
   LABEL_MOD_NOT_VALID: Inválido
   LABEL_MOD_CREATED: Mod criado
-  LABEL_MOD_UPDATED: Mod actualizado
+  LABEL_MOD_UPDATED: Mod atualizado
   TOOLTIP_HOLD_TO_CLICK: |
-    Segurar clique para carregar
+    Manter premido
   LABEL_GAME_EXCLUSIVITY: >
     Este jogo é exclusivo da %s
   LABEL_PLATFORM_GAME_EXCLUSIVE_WELCOME: |
     Olá [b]%s[/b],
 
-    Estou encantado por ver que o vosso estúdio publica jogos de qualidade. Estou aqui para falar sobre [b]%s[/b], este jogo parece promissor, e gostaria de o ajudar a fazer do seu lançamento um sucesso mundial! [b]%s[/b] será apresentado, e nós embalaremos o seu jogo com a nossa consola. Em troca, queremos que este jogo seja um exclusivo da [b]%s[/b]. [i](Todas as portas para consolas não-[b]%s[/b] serão canceladas)[/i]
-    Além de mostrar o seu jogo, oferecemos-lhe [b]%s$[/b]. Temos um acordo?
+    Estou encantado por ver que o seu estúdio publica jogos de qualidade. Estou aqui para falar sobre [b]%s[/b], este jogo parece promissor, e gostaria de o ajudar a fazer do seu lançamento um sucesso mundial! [b]%s[/b] será apresentado, e nós embalaremos o seu jogo com a nossa consola. Em troca, queremos que este jogo seja um exclusivo da [b]%s[/b]. [i](Todas as conversões para consolas que não sejam da [b]%s[/b] serão canceladas)[/i]
+    Além de mostrar o seu jogo, oferecemos-lhe [b]$%s[/b]. Temos um acordo?
   LABEL_CLOUDS: Mostrar nuvens no mapa
-  LABEL_AUTOSAVE: Salvamento automático
+  LABEL_AUTOSAVE: Gravação automática
   LABEL_CONCURRENT_GAME_USING_ENGINE_TITLE: |
     Um concorrente está a utilizar o seu motor de jogo
   LABEL_CONCURRENT_GAME_USING_ENGINE_DESCRIPTION: |
@@ -1216,10 +1216,10 @@ pt:
   LABEL_PLATFORM_SELECT_OFFER: |
     Personalizar a oferta
   LABEL_PLATFORM_MONEY_OFFER: |
-    Oferta de dinheiro: [b]%s$[/b]
+    Oferta de dinheiro: [b]$%s[/b]
   LABEL_PLATFORM_EXCLUSIVITY_DURATION: |
     Duração da exclusividade: [b]%s[/b] meses
-  LABEL_GAMEENGINE_DELETE_TITLE: Eliminar o motor do jogo?
+  LABEL_GAMEENGINE_DELETE_TITLE: Eliminar o motor de jogo?
   LABEL_GAMEENGINE_DELETE_DESCRIPTION: |
     Está prestes a remover o [b]%s[/b].
     Quer continuar?
@@ -1229,16 +1229,16 @@ pt:
     Não me faças perder tempo, rapaz!
   LABEL_PLATFORM_CANNOT_PUBLISH_LOCKED: |
     Não pode publicar jogos nesta plataforma porque
-    tem de negociar para o desbloquear.
+    tem de negociar para a desbloquear.
   LABEL_PLATFORM_CANNOT_PUBLISH_EXCLU: |
     Não pode publicar jogos nesta plataforma
-    porque tem um contrato exclusivo com a %s
+    porque tem um contrato exclusivo com a %s.
   LABEL_PLATFORM_CANNOT_SIGN_NEW_CONTRACT: |
     Ainda não pode assinar novos contratos porque tem um contrato exclusivo com a %s.
   LABEL_PLATFORM_EXCLUSIVE_DURATION: |
     Tempo restante de exclusividade com %s: %d meses
   LABEL_PLATFORM_MANUFACTURER_CALL: |
-    Para chamar o %s para negociar
+    Ligar a %s para negociar
   LABEL_PLATFORM_MANUFACTURER_WELCOME: |
     Olá
 
@@ -1249,7 +1249,7 @@ pt:
     trabalhar consigo, no entanto pergunto-me o que a sua empresa poderá
     trazer a esta maravilhosa [b]%s[/b].
   LABEL_PLATFORM_MANUFACTURER_PROJECTION_UNIT_SOLD: |
-    Número projectado de unidades vendidas: [b]%s[/b]
+    Número projetado de unidades vendidas: [b]%s[/b]
   LABEL_PLATFORM_MANUFACTURER_CHOICE: |
     Quero publicar jogos em [b]%s[/b]
   LABEL_PLATFORM_MANUFACTURER_ACCEPT_BUT_PLAYER_REFUSE: |
@@ -1261,42 +1261,42 @@ pt:
   LABEL_PLATFORM_MANUFACTURER_COUNTEROFFER: |
     Que tal isto em vez disso?
   LABEL_PLATFORM_MANUFACTURER_EXCLU: |
-    Um cheque de [b]%s$[/b] para uma licença [b]%s[/b] e um contrato exclusivo de [b]%s[/b] meses para [b]%s[/b].
+    Um cheque de [b]$%s[/b] para uma licença [b]%s[/b] e um contrato exclusivo de [b]%s[/b] meses para [b]%s[/b].
     (Não será possível publicar jogos em consolas de outros fabricantes).
   LABEL_PLATFORM_MANUFACTURER_LICENSE: |
-    Um cheque de [b]%s$[/b] para a licença [b]%s[/b].
+    Um cheque de [b]$%s[/b] para a licença [b]%s[/b]
   LABEL_PLATFORM_MANUFACTURER_GIVEUP: |
-    Não importa.
+    Esqueça.
   LABEL_PLATFORM_MANUFACTURER_GOODBYE: |
     Obrigado pelo seu tempo.
   LABEL_VIDEO_GAME_KRACH_1983_DESCRIPTION: |
     Após os maus resultados no último trimestre de 1982 e início de 1983,
-    a Wataggi anuncia resultados decrescentes no mercado de consolas. O
-    líder em jogos de vídeo está longe de atingir os seus objectivos ao
+    a Wataggi anuncia resultados em queda no mercado de consolas. O
+    líder em videojogos está longe de atingir os seus objetivos ao
     vender algumas centenas de consolas e apenas cerca de 2500 cassetes.
-    O relatório de saúde é também largamente negativo no que diz respeito
+    O balanço é também largamente negativo no que diz respeito
     aos computadores domésticos, o que confirma as incertezas que
     caracterizam este mercado hoje em dia.
 
-    Os principais intervenientes na indústria dos jogos de vídeo esperam
+    Os principais intervenientes na indústria dos videojogos esperam
     meses difíceis pela frente e não há hoje qualquer indicação de que
     as coisas irão melhorar.
   LABEL_VIDEO_GAME_KRACH_1983_TITLE: |
     O mercado está a entrar em colapso
   LABEL_VIDEO_GAME_PREKRACH_1983_DESCRIPTION: |
-    Em meados do Verão, a Wataggi, líder no mercado dos jogos de vídeo, anunciou
+    Em meados do Verão, a Wataggi, líder no mercado dos videojogos, anunciou
     uma perda de 356 milhões de dólares. A Plastics estava a passar por
     dificuldades muito sérias e estava a retirar-se do mercado. O rumor anda
-    por aí: o mercado dos jogos de vídeo está em colapso para dar lugar aos
+    por aí: o mercado dos videojogos está em colapso para dar lugar aos
     microcomputadores.
 
-    De facto, as perdas da Wataggi e da Plastics, transmitidas pela queda das
-    acções na Bolsa de Nova Iorque, criaram um pânico injustificado. Com 2 mil
-    milhões de dólares em vendas anuais nos Estados Unidos, os jogos de vídeo
-    continuam a ser uma indústria sólida. Mas o crescimento espectacular dos
-    últimos dois anos estabilizou um pouco. O mercado está em movimento tanto
-    em alta, onde a consola RobertoVision da Roberto Industries compete com
-    microcomputadores domésticos - como em baixa, para dispositivos com uma
+    De facto, as perdas da Wataggi e da Plastics, amplificadas pela queda das
+    ações na Bolsa de Nova Iorque, criaram um pânico injustificado. Com 2 mil
+    milhões de dólares em vendas anuais nos Estados Unidos, os videojogos
+    continuam a ser uma indústria sólida. Mas o crescimento espetacular dos
+    últimos dois anos estabilizou um pouco. O mercado está a mover-se tanto
+    para a gama alta, onde a consola RobertoVision da Roberto Industries compete com
+    microcomputadores domésticos - como para a gama baixa, para dispositivos com uma
     relação preço/desempenho satisfatória.
   LABEL_VIDEO_GAME_PREKRACH_1983_TITLE: |
     O mercado está a estabilizar
@@ -1304,13 +1304,13 @@ pt:
   LABEL_PLATFORM_OS: PC
   LABEL_PLATFORM_CONSOLE: Consola
   LABEL_PLATFORM_HANDLED: Consola portátil
-  LABEL_WITHDRAW_EMPLOYEE: Retirada de empregado
+  LABEL_WITHDRAW_EMPLOYEE: Retirar funcionário
   TOOLTIP_GAME_UPDATE_EXPECTATION: |
-    Selecione os recursos a serem atualizados
-    para atender às expectativas dos jogadores.
+    Selecione as funcionalidades a atualizar
+    para corresponder às expectativas dos jogadores.
   TOOLTIP_UPGRADE_OLD_GAMEENGINE: |
-    Ao actualizar um motor de jogo aplica-se uma penalização,
-    que afecta apenas o número de pontos necessários.
+    Ao atualizar um motor de jogo aplica-se uma penalização,
+    que afeta apenas o número de pontos necessários.
   LABEL_TOO_MUCH_TIME_SPENT: |
     Ou a sua equipa de desenvolvimento não está suficientemente equilibrada,
     ou passou muito mais tempo no %s em comparação com outras fases
@@ -1321,9 +1321,9 @@ pt:
     de desenvolvimento
   LABEL_WARNING_THEME_MISSING: Por favor, selecione um tema
   LABEL_BUYABLE: Comprável
-  LABEL_IAP_NO_TEMPLATE_SELECTED: Sem microtransacções
+  LABEL_IAP_NO_TEMPLATE_SELECTED: Sem microtransações
   LABEL_IAP_ADD_MICROTRANSATION: >
-    Adicione uma microtransacção, clicando no botão azul.
+    Adicione uma microtransação clicando no botão azul.
   LABEL_NUMBER_OF_NEW_PLAYERS: Número de novos jogadores
   LABEL_NUMBER_OF_RETURNING_PLAYERS: Número de jogadores que regressam
   LABEL_NUMBER_OF_PLAYER_LOST: Número de jogadores perdidos
@@ -1332,104 +1332,104 @@ pt:
   LABEL_ESTIMATED_INCOME: Receitas estimadas
   LABEL_ADS_WARNING: >
     Tenha cuidado ao usar anúncios.
-    Os anúncios têm impacto na retenção de usuários.
+    Os anúncios têm impacto na retenção de utilizadores.
   LABEL_IAP_WARNING: >
     Os jogadores que compraram um jogo não gostam de ver anúncios
-    ou de gastar dinheiro em microtransacções.
-  LABEL_IAP_NAME: Microtransacções
+    ou de gastar dinheiro em microtransações.
+  LABEL_IAP_NAME: Microtransações
   LABEL_IAP_PACK: "Pacote #%d"
   LABEL_IAP_TYPE_POWER_BOOST: Aumento de potência
-  LABEL_IAP_POWER: Factor de potência
-  LABEL_IAP_TYPE_COSMETIC: Cosmética
+  LABEL_IAP_POWER: Fator de potência
+  LABEL_IAP_TYPE_COSMETIC: Cosmético
   LABEL_IAP_TYPE_LOOTBOX: Lootbox
   LABEL_IAP_LIST: Lista de itens
   LABEL_IAP_RARITY: Raridade
   LABEL_IAP_RARITY_UNCOMMON: Incomum
   LABEL_IAP_RARITY_RARE: Raro
-  LABEL_IAP_RARITY_EPIC: Epic
-  LABEL_IAP_RARITY_LEGENDARY: Lenda
+  LABEL_IAP_RARITY_EPIC: Épico
+  LABEL_IAP_RARITY_LEGENDARY: Lendário
   LABEL_FINANCIAL_DETAILS: Detalhes financeiros
-  LABEL_AD_NAME: Anúncio
-  LABEL_AD_POPUP: Anúncio popup
+  LABEL_AD_NAME: Anúncios
+  LABEL_AD_POPUP: Anúncio pop-up
   LABEL_AD_BANNER: Banner de anúncio
   LABEL_NUMBER_OF_PLAYER: Número de jogadores
   LABEL_GAME_ENGINE_LIST: Lista de motores de jogo
-  LABEL_THEME_LIST: Lista de Temas
+  LABEL_THEME_LIST: Lista de temas
   LABEL_GAME_ANNOUNCEMENT: Anúncios de jogos
   LABEL_CONVENTION_MESSAGE: Convenções
   LABEL_NO_FILTER: Sem filtro
-  LABEL_GAME_UPDATE_EXPECTED: Aguardando atualização
-  LABEL_GAME_UPDATE_NOTEXPECTED: Não aguardando atualização
+  LABEL_GAME_UPDATE_EXPECTED: A aguardar atualização
+  LABEL_GAME_UPDATE_NOTEXPECTED: Sem atualização pendente
   LABEL_STUDIO_DIRECTOR_PRESENT: Feito com diretor de estúdio
   LABEL_STUDIO_DIRECTOR_ABSENT: Feito manualmente
   LABEL_MARKETING_CAMPAIGN_ACTIVE: Campanha de marketing ativa
   LABEL_MARKETING_CAMPAIGN_INACTIVE: Nenhuma campanha de marketing ativa
-  LABEL_FANBASE_GAIN: Crescente base de fãs
+  LABEL_FANBASE_GAIN: Base de fãs em crescimento
   LABEL_FANBASE_LOSS: Base de fãs em declínio
   LABEL_MONEY_MAKER: Rentável
-  LABEL_MONEY_LOSER: Não lucrativo
+  LABEL_MONEY_LOSER: Não rentável
   LABEL_SELECT_ALL: Selecionar tudo
-  LABEL_SELECT_NONE: Não seleccionar nada
+  LABEL_SELECT_NONE: Desmarcar tudo
   LABEL_SELECT_UNASSIGNED: Selecionar funcionários não atribuídos
   LABEL_FREE_GAME: Gratuito
-  LABEL_SUBSCRIPTION_PRICE: Preço de assinatura
+  LABEL_SUBSCRIPTION_PRICE: Preço da subscrição
   LABEL_GAME_PRICE: Preço do jogo
   LABEL_UPDATE_PRICE: Preço de atualização do jogo
   LABEL_X_STUDIOS: "%d estúdios"
-  LABEL_RANDOM_SLIDER: Randomize os controles deslizantes dos jogos
-  LABEL_DISCOUNT: Faça um desconto
-  LABEL_ORGANIZE_YEARLY: Organize uma convenção anual
+  LABEL_RANDOM_SLIDER: Aleatorizar os controlos deslizantes do jogo
+  LABEL_DISCOUNT: Oferecer um desconto
+  LABEL_ORGANIZE_YEARLY: Organizar uma convenção anual
   LABEL_YEARLY: Anual
   LABEL_GAME_UPDATE_REQUIREMENTS: Expectativas dos jogadores em relação à atualização
   LABEL_GAME_UPDATE_HYPE: Hype de atualização do jogo
-  LABEL_GAME_UPDATE: Publique uma atualização
+  LABEL_GAME_UPDATE: Publicar uma atualização
   LABEL_GAME_FREE_UPDATE: Atualização gratuita
   LABEL_GAME_PAID_UPDATE: Atualização paga
-  LABEL_REPAIR_ALL: Corrija tudo
+  LABEL_REPAIR_ALL: Corrigir tudo
   LABEL_UNIQUE: Único
   LABEL_DS_NO_PLATFORM_SUPPORTED: |
     Para ativar a loja digital,
-    você precisa oferecer suporte a pelo menos uma plataforma
+    tem de suportar pelo menos uma plataforma
   LABEL_NOT_AVAILABLE: Não disponível
   LABEL_REQUIRED: Necessário
   LABEL_REVIEW_GAMEENGINE_BAD: >
-    Eles deveriam ter aproveitado os recursos do console
+    Deviam ter aproveitado as capacidades da consola
   LABEL_REVIEW_GAMEENGINE_GOOD: >
-    Eles conseguiram tirar o máximo proveito do console
-  LABEL_GAME_ENGINE: Motor do jogo
-  LABEL_FEATURE_LIST: Lista de recursos
+    Conseguiram tirar o máximo partido da consola
+  LABEL_GAME_ENGINE: Motor de jogo
+  LABEL_FEATURE_LIST: Lista de funcionalidades
   LABEL_DESIGN_CAPACITY: Pontos de conceção produzidos por semana
   LABEL_DEVELOPMENT_CAPACITY: Pontos de desenvolvimento produzidos por semana
   LABEL_POLISH_CAPACITY: Pontos de polimento produzidos por semana
-  LABEL_GAMEENGINE_MAKEFOSS: Faça de graça
+  LABEL_GAMEENGINE_MAKEFOSS: Tornar gratuito
   LABEL_GAMEENGINE_PENALITY: >
-    Por causa do código legado, atualizar um mecanismo de jogo custa um pouco mais.
+    Por causa do código legado, atualizar um motor de jogo custa um pouco mais.
   LABEL_GAMEENGINE_READY: Motor de jogo pronto
-  LABEL_GAMEENGINE_UPDATE: Actualizar este motor de jogo
+  LABEL_GAMEENGINE_UPDATE: Atualizar este motor de jogo
   LABEL_GAMEENGINE_LIST: >
-    Lista de motores de jogos disponíveis no mercado
+    Lista de motores de jogo disponíveis no mercado
   LABEL_FOSS: Software Livre e de Código Aberto
   LABEL_PROPRIETARY: Proprietário
   LABEL_OWNER: Interno
   LABEL_PLATFORM_GPU_CAPABILITY: Capacidades gráficas
   LABEL_PLATFORM_CPU_CAPABILITY: Capacidades de computação
   LABEL_PLATFORM_GPU_COSTS: Custos gráficos
-  LABEL_PLATFORM_CPU_COSTS: Custos dos cálculos
-  LABEL_GAMEENGINE_DONATION_TITLE: Você recebeu uma doação
+  LABEL_PLATFORM_CPU_COSTS: Custos de computação
+  LABEL_GAMEENGINE_DONATION_TITLE: Recebeu uma doação
   LABEL_GAMEENGINE_DONATION_DESCRIPTION: |
     Olá,
 
-    Este email confirma que você recebeu uma doação de [b]%s$[/b]
+    Este e-mail confirma que recebeu uma doação de [b]$%s[/b]
     para o motor de jogo [b]%s[/b]
 
     Saudações,
     BinoPal
-  LABEL_GAMEENGINE_FEATURE_TITLE: Novo recurso implementado
+  LABEL_GAMEENGINE_FEATURE_TITLE: Nova funcionalidade implementada
   LABEL_GAMEENGINE_FEATURE_DESCRIPTION: |
     Olá,
 
-    [b]%s[/b] está em uma comunidade que cresce rapidamente.
-    Eles implementaram um novo recurso:
+    [b]%s[/b] tem uma comunidade em rápido crescimento.
+    Eles implementaram uma nova funcionalidade:
     [b]%s[/b]
 
     É grátis!
@@ -1443,12 +1443,12 @@ pt:
   LABEL_GAME_ENGINE_TEXT_BASED: Jogo baseado em texto
   LABEL_GAME_ENGINE_SPLIT_SCREEN: Ecrã dividido
   LABEL_GAME_ENGINE_SANDBOX: Sandbox
-  LABEL_GAME_ENGINE_GESTURE_CONTROL: Detecção avançada de movimento
-  LABEL_GAME_ENGINE_MOTION_CONTROL: Detecção de movimento simples
+  LABEL_GAME_ENGINE_GESTURE_CONTROL: Deteção avançada de movimento
+  LABEL_GAME_ENGINE_MOTION_CONTROL: Deteção de movimento simples
   LABEL_GAME_ENGINE_FACIAL_RECOGNITION: Reconhecimento facial
   LABEL_GAME_ENGINE_SIMPLE_ANTICHEAT: Anti-batota simples
-  LABEL_GAME_ENGINE_AI_POWERED_ANTICHEAT: Anticontrolo gerido pela IA
-  LABEL_GAME_ENGINE_CROSS_PLAY: Plataforma cruzada
+  LABEL_GAME_ENGINE_AI_POWERED_ANTICHEAT: Anti-batota gerido pela IA
+  LABEL_GAME_ENGINE_CROSS_PLAY: Multiplataforma
   LABEL_GAME_ENGINE_AUDIO_RECOGNITION: Reconhecimento de voz
   LABEL_GAME_ENGINE_LOW_LATENCY_SERVER: Servidor de baixa latência
   LABEL_GAME_ENGINE_HIGH_DEF_DISPLAY: Alta Definição
@@ -1456,59 +1456,59 @@ pt:
   LABEL_GAME_ENGINE_AR_32BITS: Realidade aumentada
   LABEL_GAME_ENGINE_AI_POWERED_DIFFICULTY: Dificuldade gerida pela IA
   LABEL_GAME_ENGINE_REALISTIC_CHARACTER: Personagens realistas
-  LABEL_GAME_ENGINE_ADS: Módulo de anúncio
-  LABEL_GAME_ENGINE_IAP: Módulo de microtransacções
-  LABEL_GAME_ENGINE_2D_1BITCOLOR: "Grafismos 2D Monocromático"
-  LABEL_GAME_ENGINE_2D_8BITCOLOR: "Grafismos 2D 8 Bits cores"
-  LABEL_GAME_ENGINE_2D_16BITCOLOR: "Grafismos 2D 16 Bits cores"
-  LABEL_GAME_ENGINE_2D_24BITCOLOR: "Grafismos 2D 24 Bits cores"
-  LABEL_GAME_ENGINE_2D_32BITCOLOR: "Grafismos 2D 32 Bits cores"
-  LABEL_GAME_ENGINE_3D_1BITCOLOR: "Grafismos 3D Cor monocromática"
-  LABEL_GAME_ENGINE_3D_8BITCOLOR: "Grafismos 3D 8 Bits cores"
-  LABEL_GAME_ENGINE_3D_16BITCOLOR: "Grafismos 3D 16 Bits cores"
-  LABEL_GAME_ENGINE_3D_24BITCOLOR: "Grafismos 3D 24 Bits cores"
-  LABEL_GAME_ENGINE_3D_32BITCOLOR: "Grafismos 3D 32 Bits cores"
-  LABEL_GAME_ENGINE_VR_32BITCOLOR: "Grafos VR"
-  LABEL_GAME_ENGINE_VOXEL_32BITCOLOR: "Grafismos de Voxel"
+  LABEL_GAME_ENGINE_ADS: Módulo de anúncios
+  LABEL_GAME_ENGINE_IAP: Módulo de microtransações
+  LABEL_GAME_ENGINE_2D_1BITCOLOR: Gráficos 2D, monocromáticos
+  LABEL_GAME_ENGINE_2D_8BITCOLOR: Gráficos 2D, cores de 8 bits
+  LABEL_GAME_ENGINE_2D_16BITCOLOR: Gráficos 2D, cores de 16 bits
+  LABEL_GAME_ENGINE_2D_24BITCOLOR: Gráficos 2D, cores de 24 bits
+  LABEL_GAME_ENGINE_2D_32BITCOLOR: Gráficos 2D, cores de 32 bits
+  LABEL_GAME_ENGINE_3D_1BITCOLOR: Gráficos 3D, monocromáticos
+  LABEL_GAME_ENGINE_3D_8BITCOLOR: Gráficos 3D, cores de 8 bits
+  LABEL_GAME_ENGINE_3D_16BITCOLOR: Gráficos 3D, cores de 16 bits
+  LABEL_GAME_ENGINE_3D_24BITCOLOR: Gráficos 3D, cores de 24 bits
+  LABEL_GAME_ENGINE_3D_32BITCOLOR: Gráficos 3D, cores de 32 bits
+  LABEL_GAME_ENGINE_VR_32BITCOLOR: Gráficos VR
+  LABEL_GAME_ENGINE_VOXEL_32BITCOLOR: Gráficos voxel
   LABEL_GAME_ENGINE_BASIC_DIALOG: "Diálogo básico"
   LABEL_GAME_ENGINE_INTERACTIVE_DIALOG: "Diálogo interativo"
-  LABEL_GAME_ENGINE_AI_GENERATED_DIALOG: "Diálogo gerado por AI"
-  LABEL_GAME_ENGINE_JOYSTICK: "Suporte a Joystick"
-  LABEL_GAME_ENGINE_GAMEPAD: "Suporte a Gamepad"
-  LABEL_GAME_ENGINE_MOUSE: "Suporte do mouse"
-  LABEL_GAME_ENGINE_PREBUILT_CHARACTER: "Caracteres pré-construídos"
-  LABEL_GAME_ENGINE_CUSTOMIZABLE_CHARACTER: "Caracteres personalizáveis"
+  LABEL_GAME_ENGINE_AI_GENERATED_DIALOG: Diálogo gerado por IA
+  LABEL_GAME_ENGINE_JOYSTICK: Suporte para joystick
+  LABEL_GAME_ENGINE_GAMEPAD: Suporte para comando
+  LABEL_GAME_ENGINE_MOUSE: Suporte para rato
+  LABEL_GAME_ENGINE_PREBUILT_CHARACTER: Personagens pré-construídas
+  LABEL_GAME_ENGINE_CUSTOMIZABLE_CHARACTER: Personagens personalizáveis
   LABEL_GAME_ENGINE_DIFFICULTY: "Dificuldade"
   LABEL_GAME_ENGINE_DYNAMIC_DIFFICULTY: "Dificuldade dinâmica"
   LABEL_GAME_ENGINE_MAP_EDITOR: "Editor de mapas"
-  LABEL_GAME_ENGINE_MOD_SUPPORT: "Suporte Mod"
+  LABEL_GAME_ENGINE_MOD_SUPPORT: Suporte para mods
   LABEL_GAME_ENGINE_MONO_SOUND: "Som mono"
-  LABEL_GAME_ENGINE_MIDI_SOUND: "Som Midi"
+  LABEL_GAME_ENGINE_MIDI_SOUND: Som MIDI
   LABEL_GAME_ENGINE_STEREO_SOUND: "Som estéreo"
   LABEL_GAME_ENGINE_51_SOUND: "Som surround"
   LABEL_GAME_ENGINE_BASIC_MUSIC: "Música básica"
   LABEL_GAME_ENGINE_ORCHESTRAL_MUSIC: "Música orquestral"
   LABEL_GAME_ENGINE_INTERACTIVE_MUSIC: "Música interativa"
-  LABEL_GAME_ENGINE_PASSWORD_SAVE: "Salvar com base em senha"
-  LABEL_GAME_ENGINE_BASIC_SAVE: "Salva"
-  LABEL_GAME_ENGINE_CLOUD_SAVE: "Nuvem salva"
+  LABEL_GAME_ENGINE_PASSWORD_SAVE: Gravação por palavra-passe
+  LABEL_GAME_ENGINE_BASIC_SAVE: Gravações básicas
+  LABEL_GAME_ENGINE_CLOUD_SAVE: Gravações na nuvem
   LABEL_GAME_ENGINE_BASIC_PHYSICS: "Física básica"
   LABEL_GAME_ENGINE_ADVANCED_PHYSICS: "Física avançada"
   LABEL_GAME_ENGINE_REALISTIC_PHYSICS: "Física realista"
   LABEL_GAME_ENGINE_DEDICATED_SERVER: "Servidor dedicado"
-  LABEL_GAME_ENGINE_SOCIAL_NETWORK_INTEGRATION: "Integração de redes sociais"
+  LABEL_GAME_ENGINE_SOCIAL_NETWORK_INTEGRATION: Integração com redes sociais
   LABEL_GAME_ENGINE_SIMPLE_ANIMATION: "Animação simples"
   LABEL_GAME_ENGINE_DYNAMIC_ANIMATION: "Animação dinâmica"
-  LABEL_GAME_ENGINE_AI_BASED_ANIMATION: "Animação baseada em AI"
+  LABEL_GAME_ENGINE_AI_BASED_ANIMATION: Animação baseada em IA
   LABEL_GAME_ENGINE_BASIC_TUTORIEL: "Tutorial básico"
   LABEL_GAME_ENGINE_INTERACTIVE_TUTORIEL: "Tutorial interativo"
-  LABEL_GAME_ENGINE_LOADING_SCREEN: "Tela de carregamento"
-  LABEL_GAME_ENGINE_BACKGROUND_LOADING: "Carregamento em background"
-  LABEL_GAME_ENGINE_SIMPLE_CINEMATIC: "Cinemática simples"
-  LABEL_GAME_ENGINE_ADVANCED_CINEMATIC: "Cinemática avançada"
-  LABEL_GAME_ENGINE_REALISTIC_CINEMATIC: "Cinemática realista"
-  LABEL_GAME_ENGINE_LEADERBOARD: "Tabelas de liderança"
-  LABEL_GAME_ENGINE_CLOUD_LEADERBOARD: "Líderes em nuvem"
+  LABEL_GAME_ENGINE_LOADING_SCREEN: Ecrã de carregamento
+  LABEL_GAME_ENGINE_BACKGROUND_LOADING: Carregamento em segundo plano
+  LABEL_GAME_ENGINE_SIMPLE_CINEMATIC: Cinemáticas simples
+  LABEL_GAME_ENGINE_ADVANCED_CINEMATIC: Cinemáticas avançadas
+  LABEL_GAME_ENGINE_REALISTIC_CINEMATIC: Cinemáticas realistas
+  LABEL_GAME_ENGINE_LEADERBOARD: Tabelas de classificação
+  LABEL_GAME_ENGINE_CLOUD_LEADERBOARD: Tabelas de classificação na nuvem
   LABEL_BUSY: Ocupado
   LABEL_AVAILABLE: Disponível
   LABEL_AUTOATTEND_CONVENTION: Participar automaticamente em todas as convenções.
@@ -1519,89 +1519,89 @@ pt:
   LABEL_SERVER_USAGE_THRESHOLD: >
     Alugar novos servidores assim que a carga de servidores atingir este limite:
   LABEL_STEAM_TRYING_TO_REACH: |
-    City Game Studio está tentando inicializar o Steam:
+    City Game Studio está a tentar inicializar o Steam:
     - Verifique se o Steam está em execução
     - Saia e entre novamente no Steam
-    - Desative seu antivírus e reinicie seu computador
+    - Desative o seu antivírus e reinicie o computador
     
     Se o problema persistir, visite o fórum do Steam para obter ajuda.
   LABEL_STEAM_NOT_DETECTED: |
     Não foi possível inicializar o Steam:
     - Verifique se o Steam está em execução
     - Saia e entre novamente no Steam
-    - Desative seu antivírus e reinicie seu computador
+    - Desative o seu antivírus e reinicie o computador
     
     Se o problema persistir, visite o fórum do Steam para obter ajuda.
-  LABEL_ONLINE_GAMES: Jogos Online
+  LABEL_ONLINE_GAMES: Jogos online
   LABEL_CLOUD_SERVER: >
-    A computação em nuvem é a disponibilidade sob demanda dos recursos do sistema de computador
+    A computação na nuvem é a disponibilização a pedido de recursos de sistemas informáticos
   TOOLTIP_CLOUD_SERVERS: |
-    Não há mais edifícios enormes para abrigar centenas de servidores
-  LABEL_RENT_SERVERS: Alugar servidor
+    Acabaram-se os edifícios enormes para albergar centenas de servidores
+  LABEL_RENT_SERVERS: Alugar servidores
   LABEL_ENABLED: Ativado
-  LABEL_DISABLED: Deficientes
+  LABEL_DISABLED: Desativado
   LABEL_TOTAL_UNIT_SOLD: Total de unidades vendidas
   LABEL_DS_PLATFORM_NOT_COMPATIBLE: Esta plataforma de jogos não é suportada pela sua loja digital
-  LABEL_DISCONTINUE_PLATFORM_TITLE: Plataforma de descontinuação
+  LABEL_DISCONTINUE_PLATFORM_TITLE: Descontinuar plataforma
   LABEL_DISCONTINUE_PLATFORM_CONFIRMATION: |
-    Você ainda está vendendo pelo menos um jogo no '%s' através da loja digital.
+    Ainda está a vender pelo menos um jogo em '%s' através da loja digital.
 
-    Você tem certeza de que quer parar de suportar a plataforma '%s'?
+    Tem a certeza de que quer deixar de suportar a plataforma '%s'?
   TOOLTIP_DS_SUPPORT_ALL_PLATFORMS: |
-    Para suportar mais de uma plataforma,
-    você precisa desenvolver o recurso de
-    plataforma cruzada para a loja digital.
-  LABEL_DS_SUPPORT_ALL_PLATFORMS: Suporte a todos os consoles de jogos
-  LABEL_NUMBER_OF_PLATFORMS: Número de consoles de jogos
+    Para suportar mais do que uma plataforma,
+    tem de desenvolver a funcionalidade
+    multiplataforma para a loja digital.
+  LABEL_DS_SUPPORT_ALL_PLATFORMS: Suportar todas as plataformas
+  LABEL_NUMBER_OF_PLATFORMS: Número de plataformas
   LABEL_SERVER_LOAD: Carga de servidores
   LABEL_SALES_BONUS: Aumento de vendas
   LABEL_SERVER_COST: Custos com servidores
   LABEL_DS_STORE_FESTIVAL_THEME: Festival em curso
   LABEL_DS_SALES: Vendas de jogos
-  LABEL_DS_PLATFORMCUT: Quota da loja digital
-  LABEL_DS_CCU: Usuários concorrentes
-  LABEL_DS_CHAT_TITLE: Bate-papo
+  LABEL_DS_PLATFORMCUT: Comissão da loja digital
+  LABEL_DS_CCU: Utilizadores simultâneos
+  LABEL_DS_CHAT_TITLE: Chat
   LABEL_DS_CHAT_DESCRIPTION: |
-    Permite que os usuários conversem uns com os outros instantaneamente.
+    Permite que os utilizadores conversem entre si instantaneamente.
   LABEL_DS_FORUM_TITLE: Fórum
   LABEL_DS_FORUM_DESCRIPTION: |
-    Permite que os usuários postem mensagens na loja digital.
-  LABEL_DS_CROSSPLATFORM_TITLE: Multi-plataforma
+    Permite que os utilizadores publiquem mensagens na loja digital.
+  LABEL_DS_CROSSPLATFORM_TITLE: Multiplataforma
   LABEL_DS_CROSSPLATFORM_DESCRIPTION: |
-    Adicionando suporte multiplataforma.
-  LABEL_DS_BOTPROTECTION_TITLE: Proteção de bot
+    Adiciona suporte multiplataforma.
+  LABEL_DS_BOTPROTECTION_TITLE: Proteção contra bots
   LABEL_DS_BOTPROTECTION_DESCRIPTION: |
-    Mitigação de ataques de bots.
+    Reduz os ataques de bots.
   LABEL_DS_WORKSHOP_TITLE: Oficina
   LABEL_DS_WORKSHOP_DESCRIPTION: |
-    Permite que os usuários compartilhem os mods que criaram.
-  LABEL_DS_SUPPORT_TITLE: Apoio, suporte
+    Permite que os utilizadores partilhem os mods que criaram.
+  LABEL_DS_SUPPORT_TITLE: Suporte
   LABEL_DS_SUPPORT_DESCRIPTION: |
-    Adicionando suporte técnico à loja digital.
-  LABEL_DS_REVIEW_TITLE: Reveja
+    Adiciona suporte técnico à loja digital.
+  LABEL_DS_REVIEW_TITLE: Análises
   LABEL_DS_REVIEW_DESCRIPTION: |
-    Permite que os usuários revisem um jogo.
+    Permite que os utilizadores analisem um jogo.
   LABEL_DS_STORE_TITLE: Loja
   LABEL_DS_STORE_DESCRIPTION: |
-    Permite que os concorrentes vendam jogos na sua Loja Digital.
-  LABEL_DS_ANALYTICS_TITLE: Analítica
+    Permite que os concorrentes vendam jogos na sua loja digital.
+  LABEL_DS_ANALYTICS_TITLE: Análise de dados
   LABEL_DS_ANALYTICS_DESCRIPTION: |
-    Permite coletar os hábitos dos usuários.
+    Recolhe dados sobre os hábitos dos utilizadores.
   LABEL_DS_INVENTORY_TITLE: Inventário
   LABEL_DS_INVENTORY_DESCRIPTION: |
-    Permite aos usuários possuir, trocar e revender itens.
-  LABEL_DS_WISHLIST_TITLE: Lista de Desejos
+    Permite aos utilizadores possuir, trocar e revender itens.
+  LABEL_DS_WISHLIST_TITLE: Lista de desejos
   LABEL_DS_WISHLIST_DESCRIPTION: |
-    Permite aos usuários alistar um jogo.
+    Permite aos utilizadores adicionar um jogo à lista de desejos.
   LABEL_DS_ACHIEVEMENTS_TITLE: Conquistas
   LABEL_DS_ACHIEVEMENTS_DESCRIPTION: |
-    Permite que os usuários acompanhem seu progresso em um jogo.
-  LABEL_DS_GIFTCARDS_TITLE: Cartões de presente
+    Permite que os utilizadores acompanhem o seu progresso num jogo.
+  LABEL_DS_GIFTCARDS_TITLE: Cartões de oferta
   LABEL_DS_GIFTCARDS_DESCRIPTION: |
-    Adicionando um novo método de pagamento.
+    Adiciona um novo método de pagamento.
   LABEL_DS_MARKETPLACE_TITLE: Mercado
   LABEL_DS_MARKETPLACE_DESCRIPTION: |
-    Permite aos usuários revender seu jogo.
+    Permite aos utilizadores revender os seus jogos.
   LABEL_DS_SALES_TITLE: Saldos
   LABEL_DS_SALES_DESCRIPTION: |
     Permite-lhe criar saldos para um jogo.
@@ -1616,7 +1616,7 @@ pt:
     da sua loja digital.
 
     Em resumo, se atribuir um administrador de rede, as suas competências vão reduzir
-    a carga do servidor
+    a carga do servidor.
   LABEL_HIRING_COSTS: Custos de contratação
   LABEL_COMPLETE: Completo
   LABEL_DRAG_ICON_TO_DOWNLOAD: |
@@ -1626,102 +1626,101 @@ pt:
   LABEL_CLOSE_CAT_POPUP: |
     Feche os popups do gato
     para continuar o download
-  LABEL_SETTING_UP_FIREWALL: Configurando o firewall
-  LABEL_PRESS_ANY_KEY: Pressione qualquer tecla para hackear
+  LABEL_SETTING_UP_FIREWALL: A configurar a firewall
+  LABEL_PRESS_ANY_KEY: Prima qualquer tecla para piratear
   LABEL_HACKED: |
-    Hacking completo.
+    Pirataria concluída.
     Parabéns!
   LABEL_HACKING_INTRODUCTION: |
-    Bem-vindo ao simulador de Hacker.
-    Para hackear, clique em 'Começar'
-  LABEL_OPEN_CONSOLE: Clique em 'Começar' para hackear
-  LABEL_DOWNLOADING: Descarregamento
-  LABEL_TARGET_LOCALIZING: Intrusão detectada
-  LABEL_CONNECTION_LOST: Conexão perdida
+    Bem-vindo ao simulador de hacker.
+    Para começar a piratear, clique em 'Começar'
+  LABEL_OPEN_CONSOLE: Clique em 'Começar' para piratear
+  LABEL_DOWNLOADING: A transferir
+  LABEL_TARGET_LOCALIZING: Intrusão detetada
+  LABEL_CONNECTION_LOST: Ligação perdida
   LABEL_ACCESS_GRANTED: Acesso concedido
   LABEL_CLICK_FOR_ACTION: Clique para abrir o menu
   LABEL_NO_GAME_INDEV: |
     Não há jogos em desenvolvimento
-  LABEL_ALREADY_REGISTERED: Registrado
+  LABEL_ALREADY_REGISTERED: A participar
   LABEL_NET_PROFITS: Lucros líquidos
   LABEL_ENERGY: Energia
-  LABEL_LOSE: Falhaste.
+  LABEL_LOSE: Fim do jogo
   LABEL_MINIGAME_CRACK_DESCRIPTION: |
-    Para quebrar o jogo, você deve descompilar o código binário usando os botões na parte inferior da tela.
-  LABEL_CANNOT_OPEN_FILE: Não é possível abrir o arquivo
-  LABEL_OPEN_FILE: Abrir um arquivo
-  LABEL_KEEP_HINTS: Mantenha as dicas
-  LABEL_SELECT_GAME_OF_THE_YEAR: Selecione o videogame para mostrar
-  LABEL_PUBLISH_GAME_OF_THE_YEAR_EDITION: Publica a versão do Jogo do Ano
+    Para crackear o jogo, tem de descompilar o código binário usando os botões na parte inferior do ecrã.
+  LABEL_CANNOT_OPEN_FILE: Não é possível abrir o ficheiro
+  LABEL_OPEN_FILE: Abrir um ficheiro
+  LABEL_KEEP_HINTS: Manter as dicas
+  LABEL_SELECT_GAME_OF_THE_YEAR: Selecione o videojogo a mostrar
+  LABEL_PUBLISH_GAME_OF_THE_YEAR_EDITION: Publicar uma edição Jogo do Ano
   LABEL_GAME_OF_THE_YEAR: >
-    Durante anos, as revistas publicaram a sua própria lista.
-    Ultimamente um desses parece descolar, é o Game Of The Year
+    Durante anos, as revistas publicaram as suas próprias listas. Ultimamente, uma delas teve muito sucesso: o Jogo do Ano.
   LABEL_RIGHT_CLICK_TO_CLOSE: Clique com o botão direito para fechar
   LABEL_STARTING_YEAR: Ano de início
-  LABEL_CURRENCY_UNLIMITED: Moeda ilimitada
+  LABEL_CURRENCY_UNLIMITED: Dinheiro ilimitado
   LABEL_ADVANCED_START: Início avançado
   LABEL_WORKING: Trabalhar
-  LABEL_DEFAULT: Padrão
-  LABEL_DEVELOPER: Desenvolvedor
+  LABEL_DEFAULT: Predefinição
+  LABEL_DEVELOPER: Programador
   LABEL_GAME_CAPACITY: Capacidade do jogo
-  LABEL_BONUS_PRODUCTIVITY: Produtividade bônus
-  LABEL_MARKETING_MANAGER: Gerente de marketing
-  LABEL_BONUS_HYPE: Bônus de campanha publicitária
-  LABEL_ACCOUNTANT: Contador
+  LABEL_BONUS_PRODUCTIVITY: Bónus de produtividade
+  LABEL_MARKETING_MANAGER: Gestor de marketing
+  LABEL_BONUS_HYPE: Bónus de hype
+  LABEL_ACCOUNTANT: Contabilista
   LABEL_BONUS_TAXES: Redução de impostos
   LABEL_NETWORK_ADMINISTRATOR: Administrador de rede
-  LABEL_BONUS_SERVER: Bônus de carga do servidor
+  LABEL_BONUS_SERVER: Bónus de carga do servidor
   LABEL_HUMAN_RESOURCE: Recursos humanos
-  LABEL_BONUS_HAPPINESS: Felicidade bônus
-  LABEL_AMOUNT_OF_TIPS: Quantidade de pistas
+  LABEL_BONUS_HAPPINESS: Bónus de felicidade
+  LABEL_AMOUNT_OF_TIPS: Quantidade de dicas
   LABEL_REQUIRED_POINTS: Pontos necessários
   LABEL_STEP: Passo
   LABEL_CONTRACT: Contrato
   LABEL_BEST_GAME: Melhor jogo
-  LABEL_AMOUNT_GAMEPORT: Quantidade de gameports
+  LABEL_AMOUNT_GAMEPORT: Quantidade de conversões
   LABEL_AMOUNT_EDITED_GAME: Quantidade de jogos publicados
   LABEL_AMOUNT_STUDIO: Quantidade de estúdios
   LABEL_AMOUNT_POSTMORTEM: Quantidade de relatórios de jogos
-  LABEL_AMOUNT_ATTENDED_CONVENTION: Quantidade de convenções assistidas
-  LABEL_AMOUNT_DESK: Quantidade de escrivaninhas
-  LABEL_MORTGAGE_NOT_INTERESTED: Você não tem propriedade suficiente para poder contrair um empréstimo
+  LABEL_AMOUNT_ATTENDED_CONVENTION: Quantidade de convenções frequentadas
+  LABEL_AMOUNT_DESK: Quantidade de secretárias
+  LABEL_MORTGAGE_NOT_INTERESTED: Não tem património suficiente para poder pedir um empréstimo
   LABEL_THANKYOU_PURCHASING: |
     Saudações,
 
-    Mostre seu apoio byu comprando City Game Studio.
-    Sem o seu apoio eu não posso continuar a trabalhar e melhorar City Game Studio.
-    
-    Então, se você gosta de jogar City Game Studio e se você gosta de jogos indie, por favor, mostre o seu apoio.
+    Mostre o seu apoio comprando o City Game Studio.
+    Sem o seu apoio, não posso continuar a trabalhar e a melhorar o City Game Studio.
+
+    Por isso, se gosta de jogar City Game Studio e de jogos indie, mostre o seu apoio.
 
     Binogure
-  LABEL_CREATE_POSTMORTEM: Faça o relatório do jogo
-  LABEL_VENDING_MACHINE: Maquina de vendas
+  LABEL_CREATE_POSTMORTEM: Fazer o relatório do jogo
+  LABEL_VENDING_MACHINE: Máquina de venda automática
   LABEL_GAME_SPEED: Velocidade do jogo
   LABEL_SPEED_NORMAL: Normal
   LABEL_SPEED_SLOW: Lento
   LABEL_SPEED_SLOWEST: Mais lento
-  LABEL_FIRE_UNASSIGNED_EMPLOYEE: Demitir funcionários não atribuídos
-  LABEL_FURNISH_MOD: Modo de auto-mobilização
-  LABEL_AUTOFURNISH_WARNING_EMPTY_ONLY: Apenas estúdios vazios podem ser automaticamente mobilados
+  LABEL_FIRE_UNASSIGNED_EMPLOYEE: Despedir funcionários não atribuídos
+  LABEL_FURNISH_MOD: Modo de mobília automática
+  LABEL_AUTOFURNISH_WARNING_EMPTY_ONLY: Apenas estúdios vazios podem ser mobilados automaticamente
   LABEL_HAPPINESS: Felicidade
   LABEL_FILTER_BY: Filtrar por
   LABEL_DOOR: Porta
   LABEL_COGS: Custo dos bens vendidos
   LABEL_TAXES: Impostos
   LABEL_FIXED_COSTS: Custos fixos
-  LABEL_OVERVIEW: Panorama general
-  LABEL_LOW_CONFIGURATION: Baixa configuração
+  LABEL_OVERVIEW: Visão geral
+  LABEL_LOW_CONFIGURATION: Definições baixas
   LABEL_USE_MOUSE_TO_MOVE_SCREEN: >
-    Use o mouse para mover a tela
+    Use o rato para mover o ecrã
   LABEL_WEEK: semanas
   LABEL_TOOLS: Feito com
   LABEL_SANDBOX: Modo sandbox
-  LABEL_SAVING: Salvando o jogo em andamento
+  LABEL_SAVING: A guardar o jogo
   LABEL_PROPOSAL_MIN_NOTE_FAILED_TITLE: Pagamentos compensatórios
   LABEL_PROPOSAL_MIN_NOTE_FAILED_DESCRIPTION: |
     Caro [b]%s[/b],
 
-    Como a [b]%s[/b] não obteve o sucesso esperado, estamos comprometidos em pagar a multa de [b]%s$[/b] o mais rápido possível.
+    Como [b]%s[/b] não obteve o sucesso esperado, estamos comprometidos em pagar a multa de [b]$%s[/b] o mais rápido possível.
     Esperamos que este obstáculo não prejudique a nossa cooperação futura.
 
     Com todo o respeito,
@@ -1730,16 +1729,15 @@ pt:
     Ainda não é possível publicar um novo jogo
   LABEL_EDIT_GAME: Publicar oferta de jogo
   LABEL_EDIT_GAME_ANNOUNCE: |
-    %s vai trabalhar no próximo jogo %s
+    [b]%s[/b] começou a trabalhar em [b]%s[/b].
   LABEL_EDIT_GAME_ANNOUNCE_BAD: |
-    Circulam rumores, e parece que %s não está satisfeito com o acordo que fizeram com %s    
+    Diz-se que [b]%s[/b] não está satisfeita com o acordo que fez com [b]%s[/b].
   LABEL_REQUIRE_EMPLOYEE: |
-    Requer %d programador
-    Requer %d produtor
+    Requer %d programador(es).
+    Requer %d produtor(es).
   LABEL_STUDIO_NOT_BALANCED: >
-    Verifique a equipe do seu estúdio. Parece que não produz a mesma quantidade de design/desenvolvimento ou polimento.
-    Isso afetará os jogos que você criará.
-  LABEL_LAST_COMBO: "Da última vez que fizeste a mesma combinação tema/género"
+    Verifique a equipa do seu estúdio. Parece que não produz a mesma quantidade de design/desenvolvimento ou polimento. Isso afetará os jogos que criar.
+  LABEL_LAST_COMBO: Da última vez que fez a mesma combinação tema/género.
   LABEL_POINTRATIO_NOT_ENOUGH: |
     [b]%s[/b] não tem [b]%s[/b]. 
   LABEL_PLATFORM_NOT_EXPLOITED: |
@@ -1754,7 +1752,7 @@ pt:
   LABEL_MANUFACTURER: Fabricante
   LABEL_EXPIRED: Expirado
   LABEL_POINTRATIO_GOOD: |
-    Na [b]%s[/b] eles sabem como gerenciar o [b]%s[/b]
+    Na [b]%s[/b] sabem gerir o [b]%s[/b].
   LABEL_POINTRATIO_BAD: |
     [b]%s[/b] é a sua fraqueza. A sua equipa de produção não é suficientemente equilibrada.
   LABEL_REVIEW_PLATFORM_GOOD: |
@@ -1762,27 +1760,27 @@ pt:
   LABEL_REVIEW_PLATFORM_BAD: |
     É tempo de a [b]%s[/b] contratar mais pessoal. Eles não têm mão de obra para poder publicar jogos [b]%s[/b] em [b]%s[/b].
   LABEL_REVIEW_GAME_BAD: |
-    A [b]%s[/b] não está à altura da sua reputação. Esperávamos mais deles, especialmente depois de seu videogame [b]%s[/b]
+    A [b]%s[/b] não está à altura da sua reputação. Esperávamos mais deles, especialmente depois de [b]%s[/b].
   LABEL_REVIEW_COMBO_GOOD: |
-    [b]%s[/b] tenta novos combos, e funciona para eles. Este é um excelente jogo de [b]%s[/b]
+    [b]%s[/b] tenta novos combos, e funciona para eles. Este é um excelente jogo de [b]%s[/b].
   LABEL_REVIEW_COMBO_BAD: |
-    É apenas mais um jogo [b]%s[/b]. Eles devem aprender a se renovar no [b]%s[/b]
+    É apenas mais um jogo [b]%s[/b]. Eles devem aprender a renovar-se na [b]%s[/b].
   LABEL_CRACKED: Crackeado
-  LABEL_SELECT_COMPANY_SPECIALIZATION: Especialização em gênero de jogos
+  LABEL_SELECT_COMPANY_SPECIALIZATION: Especialização em género de jogos
   LABEL_DISCORD_COMMUNITY: Comunidade Discord
-  LABEL_LAST_MONTH: Vai durar %s meses
+  LABEL_LAST_MONTH: Vai durar %s meses.
   LABEL_SUCCESS_RATE: Probabilidade de sucesso
   LABEL_RISKS: Riscos envolvidos
   LABEL_SALES_HITS_TITLE: Relatório de vendas
   LABEL_SALES_HITS_DESCRIPTION: |
     Olá %s,
 
-    Sei o quanto gostas dos meus e-mails.
-    Então aqui estamos nós, já que podemos observar boas vendas, eu fiz alguns cálculos e hoje vamos falar sobre vendas de %s
+    Sei o quanto gosta dos meus e-mails.
+    Então aqui estamos nós, já que podemos observar boas vendas, eu fiz alguns cálculos e hoje vamos falar sobre as vendas de %s.
 
     %s
 
-    Atenciosamente
+    Atenciosamente,
     Binogure
   LABEL_SALES_HITS_0: >
     As vendas da [b]%s[/b] estão a correr bem, o que deverá trazer um bónus de [b]%d%%[/b].
@@ -1793,18 +1791,18 @@ pt:
   LABEL_SALES_HITS_3: >
     Com [b]%s[/b] poderemos pensar em grande, as vendas deverão receber um bónus de [b]%d%%[/b].
   LABEL_SALES_HITS_4: >
-    Hoje é um grande dia, a [b]%s[/b] deveria receber um bónus de [b]%d%%[/b].
+    Hoje é um grande dia, a [b]%s[/b] deverá receber um bónus de [b]%d%%[/b].
   LABEL_SALES_HITS_5: >
     É de esperar que a [b]%s[/b] receba um bónus de [b]%d%%[/b].
   LABEL_SALES_HITS_6: >
-    Parabéns com as vendas da [b]%s[/b], deveremos atingir um bónus de [b]%d%%[/b].
+    Parabéns pelas vendas da [b]%s[/b], deveremos atingir um bónus de [b]%d%%[/b].
   LABEL_CONVENTION_INCOMING: |
     Caro %s,
 
     Temos o prazer de anunciar [b]%s[/b] agendado para a [b]%s[/b].
 
-    A convenção terá a duração de 3 dias, e estamos aguardando os visitantes do [b]%s[/b].
-    Você já pode alugar um estande para mostrar suas mais belas criações. Depressa, os lugares são limitados.
+    A convenção terá a duração de 3 dias, e esperamos [b]%s[/b] visitantes.
+    Já pode alugar um stand para mostrar as suas melhores criações. Depressa, os lugares são limitados.
 
     Atenciosamente,
     Os organizadores do %s
@@ -1814,37 +1812,37 @@ pt:
   LABEL_REDARMCHAIR: Poltrona vermelha
   LABEL_DARKARMCHAIR: Poltrona escura
   LABEL_WHITEARMCHAIR: Poltrona branca
-  LABEL_WHAT_WERE_YOU_DOING: O que estavas a fazer quando te deparaste com o problema?
+  LABEL_WHAT_WERE_YOU_DOING: O que estava a fazer quando encontrou o problema?
   LABEL_VERSION: "Versão: %s"
   LABEL_NO_MESSAGE: Nenhuma mensagem
   LABEL_INBOX: Caixa de entrada
   LABEL_SPAM: Spam
   LABEL_TRASH: Lixo
   LABEL_DEFAULT_GAME_GENRE_DESCRIPTION: |
-    [b]Desbloquear novos géneros de jogos [/b].
+    [b]Desbloquear novos géneros de jogos[/b].
 
-    Para desbloquear um novo gênero, [b]clique no seu ícone[/b].
-    Se você tiver pontos suficientes, então o gênero do jogo será desbloqueado.
+    Para desbloquear um novo género, [b]clique no seu ícone[/b].
+    Se tiver pontos suficientes, o género de jogo será desbloqueado.
 
-    [b]Número de pontos de gênero[/b] está localizado no canto superior direito [b]superior[/b] da tela.
+    O [b]número de pontos de género[/b] encontra-se no [b]canto superior direito[/b] do ecrã.
   LABEL_GAME_GENRE_DESCRIPTION: |
     [img]%s[/img]
     [b][u]%s[/u][/b]
 
     [color=%s]%s[/color]
-  LABEL_SKILL_POINTS: Pontos de gênero
-  LABEL_SKILL_POINT: "%s pontos de gênero"
+  LABEL_SKILL_POINTS: Pontos de género
+  LABEL_SKILL_POINT: "%s pontos de género"
   LABEL_UNLOCKED: "Desbloqueado"
-  LABEL_COST: Custo %s pontos
-  LABEL_FANBASE_TRENDS: Tendências da fanbase
+  LABEL_COST: Custa %s pontos
+  LABEL_FANBASE_TRENDS: Tendências da base de fãs
   LABEL_YEAR: Anos
   LABEL_GAMEOVER_CONFIRM: Falência
   LABEL_GAMEOVER_DESCRIPTION: |
     A falência terminará o jogo.
-    Você tem certeza de que quer declarar falência?
+    Tem a certeza de que quer declarar falência?
   LABEL_EXPENSES: Despesas
-  LABEL_RENT: Aluguel
-  LABEL_MARKETING: Taxas de marketing
+  LABEL_RENT: Renda
+  LABEL_MARKETING: Custos de marketing
   LABEL_FINANCIAL_RESULT: Resultado financeiro
   LABEL_PROPERTY_VALUE: Valor das propriedades
   LABEL_FURNITURE_VALUE: Valor dos móveis
@@ -1855,19 +1853,19 @@ pt:
   LABEL_DURATION: Duração
   LABEL_INTEREST: Taxa de juro
   LABEL_MONTHLY: Pagamento mensal
-  LABEL_AUTO_ASSIGN_STAFF: Atribuir empregados
-  LABEL_UPGRADE_COMPUTER: Atualizar computadores
-  LABEL_UPGRADE_SERVER: Atualizar servidores
+  LABEL_AUTO_ASSIGN_STAFF: Atribuir funcionários automaticamente
+  LABEL_UPGRADE_COMPUTER: Atualizar computadores automaticamente
+  LABEL_UPGRADE_SERVER: Atualizar servidores automaticamente
   LABEL_COMPANY_WIDE: Toda a empresa
   LABEL_STUDIO_WIDE: Este estúdio
   LABEL_NO_STUDIO_TRADE_CAPABLE: >
-    Você deve ter pelo menos 5 funcionários para lidar com um editor.
+    Tem de ter pelo menos 5 funcionários para trabalhar com uma editora.
   LABEL_TRADE_GAME_CANCELED_TITLE: "%s cancelado"
   LABEL_TRADE_GAME_CANCELED_DESCRIPTION: |
     Para [b]%s[/b] (%s),
 
-    Estamos particularmente decepcionados por você ter cancelado o desenvolvimento de [b]%s[/b].
-    De acordo com o contrato devidamente assinado, página 453, parágrafo 72d, parágrafo W, folha cor-de-rosa, você deverá pagar a multa de [b]%s$[/b] e nos reembolsar assim que possível.
+    Estamos particularmente desiludidos por ter cancelado o desenvolvimento de [b]%s[/b].
+    De acordo com o contrato devidamente assinado, página 453, parágrafo 72d, parágrafo W, folha cor-de-rosa, deverá pagar imediatamente a multa de [b]$%s[/b].
 
     Respeitosamente,
     O escritório de advocacia honesto, [b]%s[/b]
@@ -1876,98 +1874,106 @@ pt:
     Para [b]%s[/b] (%s),
 
     [b]%s[/b] não alcançou o sucesso esperado e devemos aplicar o contrato assinado à letra.
-    Assim, de acordo com a página 5863, parágrafo 99z, folha marrom, você deve pagar a multa de [b]%s$[/b] e nos reembolsar assim que possível.
+    Assim, de acordo com a página 5863, parágrafo 99z, folha castanha, deve pagar imediatamente a multa de [b]$%s[/b].
 
     Respeitosamente,
-    O departamento de vendas ruins, [b]%s[/b]
-  LABEL_SELECT_GAME_PRESENT: Selecione os videogames para mostrar
+    O departamento das más vendas, [b]%s[/b]
+  LABEL_SELECT_GAME_PRESENT: Selecione os videojogos a mostrar
   LABEL_ROYALTIES: Royalties
-  LABEL_PENALITY: Penalidade
-  LABEL_NOTE_MIN: Pontuação min.
+  LABEL_PENALITY: Penalização
+  LABEL_NOTE_MIN: Pontuação mín.
   LABEL_MARKETING_GLOBAL_ITEM: Marketing em geral
   LABEL_MARKETING_MAGAZINE_ITEM: Revista
   LABEL_MARKETING_TV_ITEM: Televisão
-  LABEL_MARKETING_WEBSITE_ITEM: Local na rede Internet
-  LABEL_MARKETING_ONLINEAD_ITEM: Publicidade on-line
+  LABEL_MARKETING_WEBSITE_ITEM: Site
+  LABEL_MARKETING_ONLINEAD_ITEM: Publicidade online
   LABEL_MARKETING_BILLBOARD_ITEM: Painel publicitário
   LABEL_MARKETING_SOCIALNETWORK_ITEM: Redes sociais
-  LABEL_MARKETING_MAILINGLIST_ITEM: Boletim de Notícias
-  LABEL_SELF_PUBLISH: Auto-publicação
+  LABEL_MARKETING_MAILINGLIST_ITEM: Newsletter
+  LABEL_SELF_PUBLISH: Autopublicação
   LABEL_TRADE_PUBLISH: Publicação tradicional
   LABEL_HIRE_PERFECT_EMPLOYEE_DESCRIPTION: |
     Olá,
-    
-    Eu sou [b]%s[/b], eu amo [b]%s[/b] e gostaria de participar de sua equipe o mais rápido possível.
-    Eu serei capaz de ser eficaz e trazer novos conhecimentos para suas equipes.
 
-    Obrigado pelo seu tempo
+    Chamo-me [b]%s[/b] e encontrei no seu portal de emprego uma vaga muito interessante que acredito ser perfeita para mim.
+    Depois de ler a descrição da vaga e os requisitos e de os comparar com a minha própria experiência, sei que seria uma mais-valia para a sua organização.
+
+    Acabei de me licenciar em Engenharia Informática pela Universidade de Marte.
+    Agora quero aplicar as minhas competências numa empresa como a [b]%s[/b].
+    Como engenheiro, posso aplicar conceitos de engenharia para conceber produtos inovadores e engenhosos para os consumidores.
+
+    Gostaria muito de falar consigo com mais pormenor sobre esta excelente oportunidade na sua empresa. Será um grande prazer receber uma resposta à minha candidatura.
+
+    Com os melhores cumprimentos,
     [b]%s[/b]
-  LABEL_HIRE_PERFECT_EMPLOYEE_TITLE: Aplicação espontâneo
+  LABEL_HIRE_PERFECT_EMPLOYEE_TITLE: Candidatura espontânea
   LABEL_FIRE_PERFECT_EMPLOYEE_DESCRIPTION: |
     Olá,
 
-    Estou escrevendo para informar que estou renunciando a minha posição em [b]%s[/b] imediatamente.
-    Saí porque encontrei um novo emprego mais perto de casa e em uma empresa mais atraente.
+    Escrevo para informar que me demito do meu cargo na [b]%s[/b], com efeito imediato.
+    Muito obrigado por todas as oportunidades que esta empresa me deu. Aprendi imenso e nunca esquecerei a simpatia de todos os meus colegas.
 
-    Gostei muito dos anos que passei trabalhando com você, vou sentir saudades de todos vocês!
+    Se houver algo que eu possa fazer para facilitar esta transição, diga-me.
 
-    Atenciosamente
+    Obrigado mais uma vez pelo seu apoio e incentivo.
+
+    Respeitosamente,
     [b]%s[/b]
-  LABEL_FIRE_PERFECT_EMPLOYEE_TITLE: Renúncia
+  LABEL_FIRE_PERFECT_EMPLOYEE_TITLE: Demissão
   LABEL_NO_STUDIO_FOR_BIG_GAME: >
-    Você não tem um estúdio que possa criar um jogo de tamanho normal ou maior.
+    Não tem um estúdio que possa criar um jogo de tamanho normal ou maior.
   LABEL_NO_FAN_BIG_GAME: >
-    Para criar um jogo de tamanho normal ou maior, recomenda-se ter pelo menos [b]%s[/b] de fãs, caso contrário, isso terá impacto nas vendas
-  LABEL_CONCURRENT_AMOUNT: Número de competidores
+    Para criar um jogo de tamanho normal ou maior, recomenda-se ter pelo menos [b]%s[/b] fãs, caso contrário, isso terá impacto nas vendas.
+  LABEL_CONCURRENT_AMOUNT: Número de concorrentes
   LABEL_YES: Sim
   LABEL_NO: Não
   LABEL_PRICE_MONTHLY: Custos mensais
   LABEL_SERVER_MONITORING_REPORT: Estado dos servidores
   LABEL_ONLINE_USAGE: Jogadores online
-  LABEL_ONLINE_CAPACITY: Capacidade total do jogador
-  LABEL_ONLINE_CAPACITY_TOOLTIP: Capacidade de jogadores simultâneos on-line
+  LABEL_ONLINE_CAPACITY: Capacidade total de jogadores
+  LABEL_ONLINE_CAPACITY_TOOLTIP: Número de jogadores online em simultâneo
   LABEL_SERVER: Servidor
-  LABEL_CAMPAIGN_NO_COST: Fale com a imprensa
+  LABEL_CAMPAIGN_NO_COST: Falar com a imprensa
   LABEL_CAMPAIGN_DEMO: Publicar uma demonstração
   LABEL_CAMPAIGN_FULL: Executar uma campanha publicitária
   LABEL_GAME_ANNOUNCED_DESCRIPTION: |
-    [b]%s[/b] acaba de revelar seu próximo jogo: [b]%s[/b]
+    [b]%s[/b] acaba de revelar o seu próximo jogo: [b]%s[/b]
     Estará disponível em [b]%s[/b]
 
     %s
 
-    Desejo-lhe o melhor para o seu jogo!
+    Desejamos-lhe o melhor para o seu jogo!
   LABEL_GAME_ANNOUNCED_DESCRIPTION_EXCITED: |
-    Os fãs estão animados como nós!
+    Os fãs estão entusiasmados, e nós também!
   LABEL_GAME_ANNOUNCED_DESCRIPTION_DISAPPOINTED: |
-    Fãs estão descontentes e revistas especializadas já querem baixar a poeira desse jogo.
+    Os fãs estão furiosos, e as revistas especializadas querem descarregar a raiva neste jogo.
 
-    É necessário falar que lançaram um jogo similar a pouco tempo.
-  LABEL_GAME_ANNOUNCED_TITLE: "%s anunciou"
+    É preciso dizer que parece uma reciclagem de um jogo que lançaram recentemente.
+  LABEL_GAME_ANNOUNCED_TITLE: "%s anunciado"
   LABEL_TRENDING: Tendência
   LABEL_CREATOR: Criado por
   LABEL_PRODUCER: Produtor
-  LABEL_COMMUNITY_MANAGER: Gerente comunitário
-  LABEL_SOUND_COMPOSER: Compositor de som
+  LABEL_COMMUNITY_MANAGER: Gestor de comunidade
+  LABEL_SOUND_COMPOSER: Compositor
   LABEL_SPECIAL_THANKS: Agradecimentos especiais
   LABEL_VISITORS: "%d visitantes"
-  LABEL_ATTENDANCE: Comparecimento
+  LABEL_ATTENDANCE: Afluência
   LABEL_NONE: Nenhum
   LABEL_NO_BUILDING: Nenhum edifício disponível
-  LABEL_NO_CONVENTION: Nenhuma convenção planejada
+  LABEL_NO_CONVENTION: Nenhuma convenção planeada
   LABEL_CONVENTION_LAST_DATE: Última convenção
-  LABEL_DATE: Data de Vencimento
-  LABEL_STANDSIZE: Tamanho do carrinho
-  LABEL_CONVENTION_NAME: Nome do contrato
-  LABEL_ATTEND: Comparecer
+  LABEL_DATE: Data prevista
+  LABEL_STANDSIZE: Tamanho do stand
+  LABEL_CONVENTION_NAME: Nome da convenção
+  LABEL_ATTEND: Participar
   LABEL_ORGANIZE: Organizar
   LABEL_INFORMATIONS: Detalhes
   LABEL_GAME: Jogo
-  LABEL_GAMEPORT: Portar um jogo
-  LABEL_CONVENTION: Centro de exibição
-  LABEL_LAND_VALUE: Valor de terra
+  LABEL_GAMEPORT: Converter um jogo
+  LABEL_CONVENTION: Centro de exposições
+  LABEL_LAND_VALUE: Valor do terreno
   LABEL_SURFACE: Superfície
-  LABEL_HYPE: Campanha publicitária
+  LABEL_HYPE: Hype
   LABEL_AI: Inteligência artificial
   LABEL_ANIMATION: Animação
   LABEL_ANISOTROPIC_FILTER: Filtragem anisotrópica
@@ -1982,9 +1988,9 @@ pt:
   LABEL_DIFFICULTY: Dificuldade
   LABEL_EVENT_TYPE: Tipo de evento
   LABEL_UNIT_SOLD: Unidades vendidas
-  LABEL_FANBASE: Fanbase
-  LABEL_FULLSCREEN: Tela cheia
-  LABEL_GAME_GENRE: Gênero
+  LABEL_FANBASE: Base de fãs
+  LABEL_FULLSCREEN: Ecrã inteiro
+  LABEL_GAME_GENRE: Género
   LABEL_GAME_HISTORY: Ludografia
   LABEL_GAME_NAME: Nome
   LABEL_GAME_SIZE: Tamanho
@@ -1992,22 +1998,22 @@ pt:
   LABEL_PLATFORM_NOT_ONLINE: >
     Esta plataforma não suporta multijogador online
   LABEL_GAMEPLAY: Jogabilidade
-  LABEL_GRAPHIC_SETTINGS: Configurações gráficas
+  LABEL_GRAPHIC_SETTINGS: Definições gráficas
   LABEL_GRAPHISM: Grafismo
-  LABEL_INCOME: Renda
-  LABEL_INVALID_SAVE: Jogo salvo corrompido
+  LABEL_INCOME: Receita
+  LABEL_INVALID_SAVE: Gravação corrompida
   LABEL_KICKOFF: Começo
   LABEL_LOAD_GAME: Carregar jogo
   LABEL_MAP_SIZE: Tamanho do mapa
   LABEL_MARKETING_MATERIAL: Material de marketing
   LABEL_MUSIC: Música
   LABEL_NETWORK: Rede
-  LABEL_GRADE: Grau
+  LABEL_GRADE: Nota
   LABEL_OPTIMIZATION: Otimização
-  LABEL_OUTCOME: Resultado
+  LABEL_OUTCOME: Despesas
   LABEL_PHYSICS: Física
-  LABEL_GAME_FINISHED: Parabéns, você completou o City Game Studio
-  LABEL_PLANNING: Planejamento
+  LABEL_GAME_FINISHED: Parabéns, completou o City Game Studio.
+  LABEL_PLANNING: Planeamento
   LABEL_NO_PLATFORM_AVAILABLE: >
     Nenhuma plataforma disponível.
   LABEL_PLATFORM: Plataforma
@@ -2028,12 +2034,12 @@ pt:
   LABEL_TARGETTED_AUDIENCE: Público-alvo
   LABEL_THEME: Tema
   LABEL_TUTORIEL: Tutorial
-  LABEL_USERINTERFACE: Interface de usuário
+  LABEL_USERINTERFACE: Interface do utilizador
   LABEL_THEME_MOVIE_ADAPTATION: Adaptação cinematográfica
   LABEL_THEME_PREHISTORY: Pré-história
   LABEL_THEME_ARCHEOLOGY: Arqueologia
-  LABEL_THEME_POSTAPOCALYPTIC: Pós apocalíptico
-  LABEL_THEME_ATLANTIS: Atlantis
+  LABEL_THEME_POSTAPOCALYPTIC: Pós-apocalíptico
+  LABEL_THEME_ATLANTIS: Atlântida
   LABEL_THEME_RELIGIOUS: Religioso
   LABEL_THEME_ORGANIZED_CRIME: Crime organizado
   LABEL_THEME_CROSSOVER: Crossover
@@ -2051,26 +2057,26 @@ pt:
   LABEL_THEME_ARABIAN_NIGHTS: As Mil e uma Noites
   LABEL_THEME_MYTHOLOGY: Mitologia
   LABEL_THEME_NINJA: Ninja
-  LABEL_THEME_PARK: Parque de Diversão
+  LABEL_THEME_PARK: Parque de diversões
   LABEL_THEME_PIRATES: Piratas
   LABEL_THEME_SCIENCE_FICTION: Ficção científica
-  LABEL_THEME_SUPER_HEROS: Super Herói
+  LABEL_THEME_SUPER_HEROS: Super-herói
   LABEL_THEME_VAMPIRE: Vampiro
   LABEL_THEME_TIME_TRAVEL: Viagem no tempo
-  LABEL_THEME_WESTERN: Velho-Oeste
-  LABEL_THEME_ZOMBIE: Zumbi
+  LABEL_THEME_WESTERN: Western
+  LABEL_THEME_ZOMBIE: Zombie
   LABEL_THEME_MEDIEVAL: Medieval
   LABEL_THEME_GAMEDEV: Game dev
   LABEL_THEME_HACK: Hacking
   LABEL_THEME_HUNT: Caça
   LABEL_THEME_ANIME: Anime
-  LABEL_THEME_MILITARY: Militares
+  LABEL_THEME_MILITARY: Militar
   LABEL_THEME_INDUSTRIALIZATION: Industrialização
   LABEL_THEME_PET: Animal de estimação
-  LABEL_THEME_FOOTBALL: Futebol
+  LABEL_THEME_FOOTBALL: Futebol americano
   LABEL_THEME_SOCCER: Futebol
   LABEL_THEME_CARTOON: Desenho animado
-  LABEL_THEME_COOK: Cozinheiro
+  LABEL_THEME_COOK: Culinária
   LABEL_THEME_URBAN: Urbano
   LABEL_THEME_KAIJU: Kaiju
   LABEL_THEME_EVOLUTION: Evolução
@@ -2081,8 +2087,8 @@ pt:
   LABEL_TYPE_FRIENDSLOP: Friendslop
   LABEL_TYPE_RTT: RTT
   LABEL_TYPE_4X: 4X
-  LABEL_TYPE_ACTION_ADVENTURE: Açao-aventura
-  LABEL_TYPE_ACTION: Açao
+  LABEL_TYPE_ACTION_ADVENTURE: Ação-aventura
+  LABEL_TYPE_ACTION: Ação
   LABEL_TYPE_BEAT_THEM_ALL: Beat'em Up
   LABEL_TYPE_VERSUS_FIGHTING: Luta
   LABEL_TYPE_PLATFORMS: Plataformas
@@ -2099,11 +2105,11 @@ pt:
   LABEL_TYPE_ADVENTURE: Aventura
   LABEL_TYPE_INTERACTIVE_FICTION: Ficção interativa
   LABEL_TYPE_INTERACTIVE_MOVIE: Filme interativo
-  LABEL_TYPE_CHAT: Bate-papo
+  LABEL_TYPE_CHAT: Chat
   LABEL_TYPE_BISHOJO: Bishojo
   LABEL_TYPE_EROGE: Eroge
   LABEL_TYPE_OTOME: Otome
-  LABEL_TYPE_VISUAL_NOVEL: Romance visual
+  LABEL_TYPE_VISUAL_NOVEL: Visual novel
   LABEL_TYPE_MYSTERY_LIKE: Mistério
   LABEL_TYPE_RPG: RPG
   LABEL_TYPE_ACTION_RPG: RPG de ação
@@ -2121,31 +2127,31 @@ pt:
   LABEL_TYPE_GOD_GAME: God game
   LABEL_TYPE_FARMING: Fazenda
   LABEL_TYPE_LIVING_ORGANISM: Organismo vivo
-  LABEL_TYPE_SPORT: Esporte
-  LABEL_TYPE_MANAGEMENT: Administração
+  LABEL_TYPE_SPORT: Desporto
+  LABEL_TYPE_MANAGEMENT: Gestão
   LABEL_TYPE_ECONOMY: Economia
-  LABEL_TYPE_CITY_BUILDER: Construtor de cidade
+  LABEL_TYPE_CITY_BUILDER: Construção de cidades
   LABEL_TYPE_GOVERNMENT: Governo
   LABEL_TYPE_VEHICLE: Veículo
   LABEL_TYPE_RACING: Corridas
-  LABEL_TYPE_DRIVE: Motorista
-  LABEL_TYPE_FLY: Mosca
+  LABEL_TYPE_DRIVE: Condução
+  LABEL_TYPE_FLY: Voo
   LABEL_TYPE_SPACE: Espaço
   LABEL_TYPE_SUBMARINE: Submarino
-  LABEL_TYPE_TRAIN: Trem
+  LABEL_TYPE_TRAIN: Comboio
   LABEL_TYPE_STRATEGY: Estratégia
   LABEL_TYPE_RTS: Estratégia em Tempo Real
-  LABEL_TYPE_MOBA_LIKE: Moba-like
+  LABEL_TYPE_MOBA_LIKE: MOBA-like
   LABEL_TYPE_TOWER_DEFENSE: Defesa de torre
   LABEL_TYPE_TURN_BASED: Baseado em turnos
   LABEL_TYPE_ARTILLERY: Artilharia
   LABEL_TYPE_CASUAL: Casual
   LABEL_TYPE_BREAKOUT: Breakout
   LABEL_TYPE_RYTHM: Ritmo
-  LABEL_TYPE_CLICKER_GAME: Jogo de Clicker
+  LABEL_TYPE_CLICKER_GAME: Clicker
   LABEL_TARGETTED_AUDIENCE_YOUNG: Jovem
-  LABEL_TARGETTED_AUDIENCE_ALL: Todo o mundo
-  LABEL_TARGETTED_AUDIENCE_MATURE: Maduro
+  LABEL_TARGETTED_AUDIENCE_ALL: Todos
+  LABEL_TARGETTED_AUDIENCE_MATURE: Adulto
   LABEL_GAME_SIZE_INDIE: Indie
   LABEL_GAME_SIZE_NORMAL: Normal
   LABEL_GAME_SIZE_BIG: Grande
@@ -2155,40 +2161,40 @@ pt:
   LABEL_MAP_SIZE_MEDIUM: Médio
   LABEL_MAP_SIZE_LARGE: Grande
   LABEL_MAP_SIZE_HUGE: Imenso
-  LABEL_DIFFICULTY_VERY_EASY: 1. Testador de GQ (o mais fácil)
+  LABEL_DIFFICULTY_VERY_EASY: 1. Testador de QA (o mais fácil)
   LABEL_DIFFICULTY_EASY: 2. Criador de jogos
-  LABEL_DIFFICULTY_NORMAL: 3. Motor de desenvolvimento
+  LABEL_DIFFICULTY_NORMAL: 3. Programador de motores
   LABEL_DIFFICULTY_HARD: 4. Produtor
   LABEL_DIFFICULTY_INSANE: 5. CEO (o mais difícil)
   LABEL_PLATFORM_RELEASED_DESCRIPTION: >
     [b]%s[/b] lançou uma nova plataforma: [b]%s[/b]
   LABEL_PLATFORM_DISCONTINUED_DESCRIPTION: >
-    [b]%s[/b] descontinuou o tão conhecido [b]%s[/b], os fãs estão chorando
+    [b]%s[/b] descontinuou a famosa [b]%s[/b], e os fãs estão lavados em lágrimas.
   LABEL_UPCOMING_PLATFORM_RELEASED_DESCRIPTION: >
-    [b]%s[/b] lançará uma nova plataforma em alguns meses [b]%s[/b], o que deve durar por anos
+    [b]%s[/b] vai lançar dentro de alguns meses uma nova plataforma chamada [b]%s[/b]. Deverá durar anos.
   LABEL_UPCOMING_PLATFORM_DISCONTINUED_DESCRIPTION: >
-    [b]%s[/b] anuncia o fim da vida do tão conhecido [b]%s[/b]
-  LABEL_PLATFORM_UNLOCKED_DESCRIPTION: >
-    Você desbloqueou a licença para o [b]%s[/b], custa [b]%s$[/b]
+    [b]%s[/b] anuncia o fim de vida da famosa [b]%s[/b].
+  LABEL_PLATFORM_UNLOCKED_DESCRIPTION: |
+    Desbloqueou a licença da [b]%s[/b].
+    Custou [b]$%s[/b].
   LABEL_PLATFORM_RELEASED_TITLE: Plataforma lançada
   LABEL_PLATFORM_DISCONTINUED_TITLE: Plataforma descontinuada
   LABEL_UPCOMING_PLATFORM_RELEASED_TITLE: Próxima plataforma
-  LABEL_UPCOMING_PLATFORM_DISCONTINUED_TITLE: Próxima plataforma a ser descontinuada
+  LABEL_UPCOMING_PLATFORM_DISCONTINUED_TITLE: Plataforma em fim de vida
   LABEL_PLATFORM_UNLOCKED_TITLE: Plataforma comprada
   LABEL_CLICK_TO_CLOSE: Clique para fechar
-  LABEL_SHOP_UI: Fazer compras
-  LABEL_DESK: Mesa
+  LABEL_SHOP_UI: Loja
+  LABEL_DESK: Secretária
   LABEL_PLANT: Planta
   LABEL_BOOKSHELF: Estante de livros
-  LABEL_WASTEBASKET: Lixeira
+  LABEL_WASTEBASKET: Cesto de papéis
   LABEL_ASSIGN_EMPLOYEE: Funcionários
   LABEL_NEW_GAME: Novo jogo
   LABEL_MODDING: Modding
-  LABEL_ARTWORK: Obra de arte
+  LABEL_ARTWORK: Arte
   LABEL_UNLOCK_GAME_TYPE_DESCRIPTION: >
-    Graças à sua experiência recente, você desbloqueou
-    um novo gênero [b]%s[/b]
-  LABEL_UNLOCK_GAME_TYPE_TITLE: "Tema desbloqueado: %s"
+    Graças à sua experiência recente, desbloqueou um novo género: [b]%s[/b]
+  LABEL_UNLOCK_GAME_TYPE_TITLE: "Género desbloqueado: %s"
   LABEL_MAGAZINE_0: Fan Game
   LABEL_MAGAZINE_1: PC Player
   LABEL_MAGAZINE_2: Game Geek
@@ -2202,179 +2208,161 @@ pt:
   LABEL_SCORE: Pontuação
   LABEL_WAGE_INCREASES_TITLE: Aumentos salariais
   LABEL_WAGE_INCREASES_DESCRIPTION: >
-    Lista de empregados que aumentaram pelo menos um nível em uma ou mais áreas de competência e que receberam um aumento salarial:
-  LABEL_PRESS_KEY: pressione
+    Lista de funcionários que subiram pelo menos um nível numa ou mais áreas de competência e que receberam um aumento salarial:
+  LABEL_PRESS_KEY: Prima
   LABEL_WORD_OR: ou
-  LABEL_INPUT_ACTION_UI_ROTATE: girar o item
-  LABEL_INPUT_ACTION_UI_DELETE: vender o item
-  LABEL_INPUT_ACTION_UI_PAUSE: pausar
-  LABEL_INPUT_ACTION_UI_CANCEL: cancelar
-  LABEL_INPUT_ACTION_UI_REPEAT: colocar vários itens
+  LABEL_INPUT_ACTION_UI_ROTATE: para rodar o item
+  LABEL_INPUT_ACTION_UI_DELETE: para vender o item
+  LABEL_INPUT_ACTION_UI_PAUSE: para pausar/retomar o jogo
+  LABEL_INPUT_ACTION_UI_CANCEL: para cancelar
+  LABEL_INPUT_ACTION_UI_REPEAT: para colocar vários itens
   LABEL_CATCHPHRASE_1_0: Uma perda de tempo
   LABEL_CATCHPHRASE_1_1: Eles colocaram tudo no trailer
   LABEL_CATCHPHRASE_1_2: Não compre
   LABEL_CATCHPHRASE_1_3: Uma falta gravíssima de criatividade
   LABEL_CATCHPHRASE_1_4: Mediocridade no seu auge
   LABEL_CATCHPHRASE_1_5: A pior pontuação possível
-  LABEL_CATCHPHRASE_2_0: Uma decepção imprevista
+  LABEL_CATCHPHRASE_2_0: Uma deceção imprevista
   LABEL_CATCHPHRASE_2_1: Alguém disse medíocre?
   LABEL_CATCHPHRASE_2_2: Alguém disse péssimo?
-  LABEL_CATCHPHRASE_2_3: Uma experiência decepcionante
+  LABEL_CATCHPHRASE_2_3: Uma experiência dececionante
   LABEL_CATCHPHRASE_2_4: "Uma palavra: vazio"
   LABEL_CATCHPHRASE_2_5: Deveria ter sido cancelado
-  LABEL_CATCHPHRASE_3_0: Formula do desastre
-  LABEL_CATCHPHRASE_3_1: Uma decepção que corresponde às suas ambições
+  LABEL_CATCHPHRASE_3_0: Rumo ao desastre
+  LABEL_CATCHPHRASE_3_1: Uma deceção que corresponde às suas ambições
   LABEL_CATCHPHRASE_3_2: Eles colocaram tudo, mas não tinham muito
   LABEL_CATCHPHRASE_3_3: Se ao menos tivessem feito um jogo
   LABEL_CATCHPHRASE_3_4: Uma experiência angustiante
-  LABEL_CATCHPHRASE_3_5: Nós vimos piores, mas vimos acima de tudo, melhores!
-  LABEL_CATCHPHRASE_4_0: Muito estranho para algumas boas idéias
+  LABEL_CATCHPHRASE_3_5: Já vimos piores, mas sobretudo já vimos melhores!
+  LABEL_CATCHPHRASE_4_0: Desajeitado demais para as suas poucas boas ideias
   LABEL_CATCHPHRASE_4_1: Um jogo não tão essencial
-  LABEL_CATCHPHRASE_4_2: Uma má ideia
+  LABEL_CATCHPHRASE_4_2: Uma boa ideia mal executada
   LABEL_CATCHPHRASE_4_3: O jogo que queria ser inovador...
-  LABEL_CATCHPHRASE_4_4: Em um mal-entendido, nós poderíamos jogá-lo novamente
+  LABEL_CATCHPHRASE_4_4: Com um pouco de sorte, talvez voltemos a jogá-lo
   LABEL_CATCHPHRASE_4_5: O melhor momento? Quando acaba
   LABEL_CATCHPHRASE_5_0: O serviço mínimo
   LABEL_CATCHPHRASE_5_1: Sem sal
-  LABEL_CATCHPHRASE_5_2: Um relatório muito misto
-  LABEL_CATCHPHRASE_5_3: Nós vimos melhores, mas vimos especialmente piores!
+  LABEL_CATCHPHRASE_5_2: Resultados muito mistos
+  LABEL_CATCHPHRASE_5_3: Já vimos melhores, mas sobretudo já vimos piores!
   LABEL_CATCHPHRASE_5_4: Claro, não é o jogo do ano
-  LABEL_CATCHPHRASE_5_5: Uma folga oca com uma vida útil limitada
+  LABEL_CATCHPHRASE_5_5: Um jogo oco com uma vida útil limitada
   LABEL_CATCHPHRASE_6_0: Sem graça
-  LABEL_CATCHPHRASE_6_1: Um jogo simplista mas redundante
-  LABEL_CATCHPHRASE_6_2: Humilde mas interessante
-  LABEL_CATCHPHRASE_6_3: Divertido mas superficial
+  LABEL_CATCHPHRASE_6_1: Um jogo simplista, mas redundante
+  LABEL_CATCHPHRASE_6_2: Humilde, mas interessante
+  LABEL_CATCHPHRASE_6_3: Divertido, mas superficial
   LABEL_CATCHPHRASE_6_4: Um conceito interessante estragado pela aleatoriedade
   LABEL_CATCHPHRASE_6_5: Teve bons momentos
-  LABEL_CATCHPHRASE_7_0: Equilíbrio e eficiência
-  LABEL_CATCHPHRASE_7_1: Um conteúdo rico liderado por uma conquista medíocre
+  LABEL_CATCHPHRASE_7_0: Sobriedade e eficiência
+  LABEL_CATCHPHRASE_7_1: Conteúdo rico, execução medíocre
   LABEL_CATCHPHRASE_7_2: Estética estonteante, mecânicas falhas
   LABEL_CATCHPHRASE_7_3: Um excelente conceito com conteúdo limitado
   LABEL_CATCHPHRASE_7_4: Um medley satisfatório?
-  LABEL_CATCHPHRASE_7_5: Não está longe de ser uma obra-prima
+  LABEL_CATCHPHRASE_7_5: Não está longe de ser uma joia
   LABEL_CATCHPHRASE_8_0: Diversão no estado mais puro
-  LABEL_CATCHPHRASE_8_1: Uma brisa fresca
+  LABEL_CATCHPHRASE_8_1: Uma lufada de ar fresco
   LABEL_CATCHPHRASE_8_2: Essencial para festa com amigos
   LABEL_CATCHPHRASE_8_3: Uma obra à parte
   LABEL_CATCHPHRASE_8_4: Uma beleza velada
   LABEL_CATCHPHRASE_8_5: Agradável e intenso
   LABEL_CATCHPHRASE_9_0: Um dos melhores jogos do ano
-  LABEL_CATCHPHRASE_9_1: O melhor jogo?
+  LABEL_CATCHPHRASE_9_1: O jogo definitivo?
   LABEL_CATCHPHRASE_9_2: Uma máquina perfeitamente lubrificada
   LABEL_CATCHPHRASE_9_3: É enorme
   LABEL_CATCHPHRASE_9_4: Uma experiência incrível
   LABEL_CATCHPHRASE_9_5: Um trabalho incrível
   LABEL_CATCHPHRASE_10_0: Uma obra-prima da jogabilidade
-  LABEL_CATCHPHRASE_10_1: Uma obra-prima da atuação
+  LABEL_CATCHPHRASE_10_1: Uma obra-prima de encenação
   LABEL_CATCHPHRASE_10_2: Essencial
-  LABEL_CATCHPHRASE_10_3: Um dos melhores jogos ultimamente
+  LABEL_CATCHPHRASE_10_3: Um dos melhores jogos dos últimos tempos
   LABEL_CATCHPHRASE_10_4: Horas de jogo, apenas bons momentos
   LABEL_CATCHPHRASE_10_5: Este jogo vai marcar as mentes de todos
   LABEL_CATCHPHRASE_11_0: Um soco artístico
-  LABEL_CATCHPHRASE_11_1: Uma rara jóia de beleza
-  LABEL_CATCHPHRASE_11_2: Um tributo aos videogames
-  LABEL_CATCHPHRASE_11_3: Uma obra que restabelece o prestígio dos videogames
+  LABEL_CATCHPHRASE_11_1: Uma rara joia de beleza
+  LABEL_CATCHPHRASE_11_2: Um tributo aos videojogos
+  LABEL_CATCHPHRASE_11_3: Uma obra que restabelece o prestígio dos videojogos
   LABEL_CATCHPHRASE_11_4: Se a perfeição fosse um jogo
   LABEL_CATCHPHRASE_11_5: A Vigésima Maravilha do Mundo
-  LABEL_CREATE_SEQUEL: Crie uma sequência
+  LABEL_CREATE_SEQUEL: Criar uma sequela
   LABEL_NEW_IP: Nova IP
   LABEL_POSTMORTEM: Post-mortem
-  LABEL_EMPTY_STUDIO: Atenção este estúdio não contém nenhuma mesa com um computador!
+  LABEL_EMPTY_STUDIO: Este estúdio não tem nenhuma secretária com computador!
   LABEL_MATCH_EXCELLENT: Combinação excelente
-  LABEL_MATCH_GOOD: Combinação boa
+  LABEL_MATCH_GOOD: Boa combinação
   LABEL_MATCH_OK: Combinação mediana
-  LABEL_MATCH_POOR: Combinação ruim
+  LABEL_MATCH_POOR: Combinação fraca
   LABEL_POSTMORTEM_TITLE: Post-mortem (%s)
   LABEL_POSTMORTEM_DESCRIPTION_EMPTY: Não aprendemos nada de novo com [b]%s[/b]
-  LABEL_POSTMORTEM_DESCRIPTION_LIST: Aqui o que aprendemos com [b]%s[/b]:%s
-  LABEL_POSTMORTEM_MATCH: "[ul] - A combinação entre [i]%s[/i] e [i]%s[/i] é [b]%s[/b][/ul]"
-  LABEL_POSTMORTEM_CAPACITY: "[ul] - [b]%s[/b] é [b]%s[/b] para o tipo de jogo [b]%s[/b][/ul]"
-  LABEL_POSTMORTEM_MARGINAL: negligível
+  LABEL_POSTMORTEM_DESCRIPTION_LIST: Eis o que aprendemos com [b]%s[/b]:%s
+  LABEL_POSTMORTEM_MATCH: "[ul]- A combinação entre [i]%s[/i] e [i]%s[/i] é [b]%s[/b][/ul]."
+  LABEL_POSTMORTEM_CAPACITY: "[ul]- [b]%s[/b] é [b]%s[/b] para jogos de [b]%s[/b][/ul]."
+  LABEL_POSTMORTEM_MARGINAL: marginal
   LABEL_POSTMORTEM_INSIGNIFICANT: insignificante
   LABEL_POSTMORTEM_RELATIVELY_IMPORTANT: relativamente importante
   LABEL_POSTMORTEM_VERY_IMPORTANT: muito importante
   LABEL_POSTMORTEM_ESSENTIAL: essencial
-  LABEL_MARKET_SHARE: Parcela de mercado
+  LABEL_MARKET_SHARE: Quota de mercado
   LABEL_LICENSE_COST: Licença
-  LABEL_OWNED: Possuído
+  LABEL_OWNED: Adquirido
   LABEL_WEEK_COST: Custo de desenvolvimento
   LABEL_PLATFORM_DEV_COSTS: |
-    Custos de arranque relacionados com a consola
+    Custos de arranque relacionados com a plataforma
   LABEL_CATALOG_SIZE: Tamanho do catálogo
   LABEL_PLATFORM_LIST: Lista de plataformas
   LABEL_IDLE: Ocioso
   LABEL_ADOPT_CAT_DESCRIPTION: >
-    A equipe do estúdio de [b]%s[/b] encontrou um gato perdido
-    escondido atrás de algum lixo. Este gato é muito fofinho, e a equipe já deu um
-    nome a ele. O que você quer fazer?
-  LABEL_ADOPT_CAT_TITLE: Gato abandonado
+    A equipa do estúdio [b]%s[/b] encontrou um gato vadio escondido atrás do lixo. Este gato é muito meigo, e a equipa já lhe deu um nome. O que quer fazer?
+  LABEL_ADOPT_CAT_TITLE: Gato vadio
   LABEL_UNLOCK_MYSTERY_LIKE_DESCRIPTION: >
-    No Blue Studio, dois irmãos acabaram de lançar
-    um novo jogo. É uma mudança de jogo e surgiu um novo tipo de jogo. O Misterioso
-  LABEL_UNLOCK_MYSTERY_LIKE_TITLE: Misterioso foi inventado
+    No Blue Studio, dois irmãos acabaram de lançar um novo jogo. É revolucionário, e surgiu um novo tipo de jogo: o Mistério.
+  LABEL_UNLOCK_MYSTERY_LIKE_TITLE: O género Mistério foi inventado
   LABEL_UNLOCK_HTA_LIKE_DESCRIPTION: >
-    DustStar acaba de lançar um novo jogo que revolucionou
-    a indústria do jogo. Ele criou o gênero HTA
+    A DustStar acaba de lançar um novo jogo que revolucionou a indústria dos videojogos. Criou o género HTA-like.
   LABEL_UNLOCK_HTA_LIKE_TITLE: HTA-like foi inventado
   LABEL_UNLOCK_CROOK_LIKE_TYPE_DESCRIPTION: >
-    3 caras em uma garagem criaram um novo
-    jogo. É tão famoso que criou um novo gênero de jogo, Crook
+    3 tipos numa garagem criaram um jogo totalmente novo. É tão famoso que criou um novo género de jogo: o Crook-like.
   LABEL_UNLOCK_CROOK_LIKE_TYPE_TITLE: Crook-like foi inventado
   LABEL_UNLOCK_MOBA_LIKE_DESCRIPTION: >
-    3 designers americanos acabaram de criar um
-    mod para um jogo famoso. O gênero Moba nasceu
-  LABEL_UNLOCK_MOBA_LIKE_TITLE: Moba-like foi inventado
-  LABEL_BROKEN_COFFEEMAKER_TITLE: Máquina de café quebrada
+    3 designers americanos acabaram de criar um mod para um jogo famoso. Nasceu o género MOBA.
+  LABEL_UNLOCK_MOBA_LIKE_TITLE: MOBA-like foi inventado
+  LABEL_BROKEN_COFFEEMAKER_TITLE: Máquina de café avariada
   LABEL_BROKEN_COFFEEMAKER_DESCRIPTION: >
-    Seus funcionários do estúdio [b]%s[/b] são viciados
-    em café. Mas a máquina de café serviu sua última xícara...
+    Os funcionários do estúdio [b]%s[/b] são viciados em café. Mas a máquina de café serviu a sua última chávena...
   LABEL_RABBIT_INVASION_DESCRIPTION: >
-    Coelhos, coelhos em todo lugar. Eles estão fazendo
-    alguns ruídos... eles estão correndo por toda parte. Mas ninguém percebe, e as
-    pessoas continuam trabalhando...
-  LABEL_RABBIT_INVASION_TITLE: Invasão de coelho
+    Coelhos, coelhos por todo o lado. Estão a fazer barulho... estão a correr por todo o lado. Mas ninguém repara neles, e as pessoas continuam a trabalhar...
+  LABEL_RABBIT_INVASION_TITLE: Invasão de coelhos
   LABEL_TARGETTED_AUDIENCE_FEATURE: >
-    Os especialistas descobriram que os jogos podem
-    atingir um público específico. Eles publicaram um artigo sobre três públicos diferentes:
-    jovens, todos e maduros
+    Os especialistas descobriram que os jogos podem visar um público específico. Publicaram um artigo sobre três públicos diferentes: jovens, todos e adultos.
   LABEL_VIRUS_UNLEASHED_DESCRIPTION: >
-    Um novo vírus foi liberado. Ele só tem como alvo
-    as empresas de videogames. Parece improvável, mas diminui a velocidade dos cursores
-    e reinicia aleatoriamente os computadores. Isso certamente terá um impacto na
-    produtividade de seus funcionários. Apenas [b]%s[/b] está sendo atacado
-  LABEL_VIRUS_UNLEASHED_TITLE: Vírus liberado
+    Foi libertado um vírus desconhecido que visa as empresas de videojogos. Parece estranho, mas abranda os cursores e reinicia aleatoriamente os computadores. Isto terá certamente impacto na produtividade dos seus funcionários. Apenas a [b]%s[/b] está a ser atacada.
+  LABEL_VIRUS_UNLEASHED_TITLE: Vírus libertado
   LABEL_VLOGGER_PUBLISH_A_VIDEO_ABOUT_YOUR_GAME_DESCRIPTION: >
-    Um vlogger famoso por suas análises de jogos acabou de publicar um novo vídeo.
-    Dessa vez ele analisou um dos seus jogos [b]%s[/b]. Isso deve impactar as vendas.
+    Os Smitties, famosos pelas suas análises de jogos, acabaram de publicar um novo vídeo. Analisaram [b]%s[/b], e é o SEU jogo! Isso vai ter impacto nas vendas.
   LABEL_VLOGGER_PUBLISH_A_VIDEO_ABOUT_YOUR_GAME_TITLE: Anúncios grátis
   LABEL_LOAN_TITLE: Empréstimo de último recurso
   LABEL_LOAN_DESCRIPTION: >
-    Você precisa de algum dinheiro extra, podemos ajudá-lo.
-    Você pode reembolsar-se com um empréstimo de [b]%s$[/b]. Nossas taxas de juros são tão
-    baixas quanto apenas [b]%s%%[/b], e você tem [b]%s[/b] semanas para pagar. É como uma vida
-    inteira para uma empresa como a sua. Nós somos sua última opção, deixe-se tentar.
+    Precisa de dinheiro extra, e nós podemos ajudar. Pode safar-se com um empréstimo de [b]$%s[/b]. As nossas taxas de juro são de apenas [b]%s%%[/b], e tem [b]%s[/b] semanas para pagar. É uma eternidade para uma empresa como a sua. Somos a sua última opção, deixe-se tentar.
   LABEL_BURNING_SERVER_DESCRIPTION: |
-    Cheira como fogo ?!
-    Sim, seus servidores atingiram sua capacidade máxima.
-    É hora de comprar novos servidores ou fechar um jogo online!
-  LABEL_BURNING_SERVER_TITLE: Servidores estão queimando
+    Cheira a queimado?!
+    Os seus servidores atingiram a capacidade máxima.
+    É hora de comprar novos servidores ou de fechar um jogo online!
+  LABEL_BURNING_SERVER_TITLE: Está tudo bem
   LABEL_SMOKING_SERVER_DESCRIPTION: |
-    Você está fazendo um bom jogo online e está vendendo muito bem.
-    No entanto, seus servidores estão atingindo sua capacidade máxima, a maioria deles é usada em 90%% ou mais.
-    Você deve comprar novos servidores.    
+    Está a fazer ótimos jogos online e a vendê-los muito bem.
+    No entanto, os seus servidores estão a atingir a capacidade máxima: a maioria está a ser usada a 90%% ou mais.
+    Deve comprar novos servidores.
   LABEL_SMOKING_SERVER_TITLE: Aviso de capacidade do servidor
-  LABEL_PAYLOAN_TITLE: Reembolsar um empréstimo
-  LABEL_PAYLOAN_DESCRIPTION: O reembolso agendado já chegou ao fim, você tem que pagar [b]%s$[/b].
-  LABEL_SELL_STUDIO_TITLE: Vendendo um estúdio
-  LABEL_SELL_STUDIO_DESCRIPTION: Você está vendendo o estúdio [b]%s[/b], quer continuar?
+  LABEL_PAYLOAN_TITLE: Pagar um empréstimo
+  LABEL_PAYLOAN_DESCRIPTION: O plano de pagamento chegou ao fim, e tem de pagar [b]$%s[/b].
+  LABEL_SELL_STUDIO_TITLE: Vender um estúdio
+  LABEL_SELL_STUDIO_DESCRIPTION: Está a vender o estúdio [b]%s[/b]. Quer continuar?
   LABEL_CANT_SELL_STUDIO_DESCRIPTION: |
-    Como %s é seu último estúdio ou está ocupado
-    para trabalhar em um projeto, você não pode vendê-lo
-  LABEL_BUILDING_AREA: Área %sm²
+    Como %s é o seu último estúdio ou está ocupado
+    a trabalhar num projeto, não o pode vender.
+  LABEL_BUILDING_AREA: Área %s m²
   LABEL_BUILDING_BUY: Preço
-  LABEL_BUILDING_RENT: Aluguel
-  LABEL_BUILDING_CONVENTION: Centro de exibição
-  LABEL_BUILDING_TYPE: Construção
+  LABEL_BUILDING_RENT: Renda
+  LABEL_BUILDING_CONVENTION: Centro de exposições
+  LABEL_BUILDING_TYPE: Edifício
   LABEL_BUILDING_ROAD: Estrada
   LABEL_BUILDING_STREET: Rua
   LABEL_BUILDING_APARTMENT: Apartamento
@@ -2384,123 +2372,107 @@ pt:
   LABEL_BUILDING_STUDIO: Estúdio
   LABEL_BUILDING_BIGSTUDIO: Estúdio
   LABEL_BUILDING_BUILDING: Residência
-  LABEL_BUILDING_GRASS: Grama
-  LABEL_BUILDING_SQUARE: Quadrado
+  LABEL_BUILDING_GRASS: Relva
+  LABEL_BUILDING_SQUARE: Praça
   LABEL_BUILDING_CAFE: Café
   LABEL_BUILDING_RESTAURANT: Restaurante
   LABEL_BUILDING_PIZZERIA: Pizzaria
-  LABEL_BUILDING_GYM: Academia
+  LABEL_BUILDING_GYM: Ginásio
   LABEL_BUILDING_OFFICE: Escritório
   LABEL_BUILDING_UNIVERSITY: Universidade
   LABEL_NO_GAME_AVAILABLE: Nenhum jogo disponível
   LABEL_NO_MONEY: Muito caro
   LABEL_COMPUTER: Computador
-  LABEL_TABLEPLANT: Mesa de planta
+  LABEL_TABLEPLANT: Mesa
   LABEL_PRINTER: Impressora
   LABEL_COFFEEMACHINE: Máquina de café
-  LABEL_DARKMETALTABLEDESK: Mesa de metal escuro
-  LABEL_METALDESK: Mesa de metal
-  LABEL_METALLARGEDESK: Mesa de metal larga
-  LABEL_METALTABLEDESK: Mesa de metal
-  LABEL_WOODDESK: Mesa de madeira
-  LABEL_WOODLARGEDESK: Mesa de madeira larga
-  LABEL_WOODTABLEDESK: Mesa de madeira
-  LABEL_WATERTANK: Fonte de água
+  LABEL_DARKMETALTABLEDESK: Secretária de metal escuro
+  LABEL_METALDESK: Secretária de metal
+  LABEL_METALLARGEDESK: Secretária de metal grande
+  LABEL_METALTABLEDESK: Secretária de metal
+  LABEL_WOODDESK: Secretária de madeira
+  LABEL_WOODLARGEDESK: Secretária de madeira grande
+  LABEL_WOODTABLEDESK: Secretária de madeira
+  LABEL_WATERTANK: Bebedouro
   LABEL_WHITEBOARD: Quadro branco
   LABEL_WOODBOOKSHELF: Estante de madeira
   LABEL_METALBOOKSHELF: Estante de metal
-  LABEL_HOLIDAY: Feriado
+  LABEL_HOLIDAY: Férias
   LABEL_NO_COMPUTER: Sem computador
   LABEL_NO_STUDIO: Sem estúdio
   LABEL_EMPLOYEE_CAPACITY: Prod.
-  LABEL_STUDIO_CAPACITY: Studio prod.
-  LABEL_EMPLOYEE_TOOLTIP: A produtividade (Prod.) Aumenta a eficiência do empregado
-  LABEL_STUDIO_TOOLTIP: A produtividade (Prod.) Aumenta a eficiência do estúdio
+  LABEL_STUDIO_CAPACITY: Prod. do estúdio
+  LABEL_EMPLOYEE_TOOLTIP: A produtividade (Prod.) aumenta a eficiência do funcionário.
+  LABEL_STUDIO_TOOLTIP: A produtividade (Prod.) aumenta a eficiência do estúdio.
   LABEL_BUILD_STUDIO: Editar estúdio
-  LABEL_WALL: parede
+  LABEL_WALL: Parede
   LABEL_PILLAR: Pilar
   LABEL_FLOOR: Chão
   LABEL_HIRING_DATE: Data da contratação
-  LABEL_WORK: Status
+  LABEL_WORK: Estado
   LABEL_NUMBER_OF_GAME_PRODUCED: Jogos produzidos
   LABEL_DESIGN_POINT_PRODUCED: Número de pontos de design produzidos
   LABEL_DEVELOPMENT_POINT_PRODUCED: Número de pontos de desenvolvimento produzidos
   LABEL_POLISH_POINT_PRODUCED: Número de pontos de polimento produzidos
   LABEL_PRODUCTIVITY: Produtividade
   LABEL_MONEY_EFFICIENCY: Eficiência de custos
-  LABEL_SKILLS: Habilidades
-  LABEL_HOME: Casa
+  LABEL_SKILLS: Competências
+  LABEL_HOME: Início
   LABEL_MONTH: Mês
   LABEL_ORDER_BY: Ordenar por
   LABEL_BUY_PRICE: Preço de compra
-  LABEL_RENT_PRICE: Preço do aluguel
+  LABEL_RENT_PRICE: Valor da renda
   LABEL_NO_STUDIO_AVAILABLE: Nenhum estúdio disponível
   LABEL_REAL_ESTATE: Imobiliária
-  LABEL_STAFF_SIZE: Tamanho do pessoal
+  LABEL_STAFF_SIZE: Número de funcionários
   LABEL_CREATION_DATE: Data de criação
   LABEL_STUDIO_LIST: Lista de estúdios
   LABEL_NO_STUDIO_FOUND: Nenhum estúdio encontrado
-  LABEL_PRODUCTIVITY_BONUS: Bônus de produtividade
-  LABEL_SKILLS_AVERAGE: Habilidade (média)
+  LABEL_PRODUCTIVITY_BONUS: Bónus de produtividade
+  LABEL_SKILLS_AVERAGE: Competências (média)
   LABEL_VSYNC: VSync
   LABEL_BORDERLESS_WINDOW: Janela sem bordas
   LABEL_GAME_UPDATE_FEATURE: >
-    Publique actualizações e crie novos conteúdos para os seus jogos. Actualizações gratuitas, ou actualizações pagas? A decisão é sua.
+    Publique atualizações e crie novos conteúdos para os seus jogos. Atualizações gratuitas, ou atualizações pagas? A decisão é sua.
   LABEL_GAMEEDITION_SUBMIT: >
-    Você tem muitos fãs. 
-    Você é conhecido o suficiente para publicar jogos.
+    Tem muitos fãs. É conhecido o suficiente para publicar jogos.
   LABEL_GAMEEDITION_RECEIVE: >
-    Após seu sucesso recente, os editores entrarão em contato
-    com você em breve para fazer ofertas.
-  LABEL_WORLDMAP: Você olha para cima, há um mundo inteiro esperando por você lá fora.
+    Após o seu sucesso recente, as editoras vão contactá-lo em breve para lhe fazer ofertas.
+  LABEL_WORLDMAP: "Olha para cima: há um mundo inteiro à sua espera lá fora."
   LABEL_MARKETING_CAMPAIGN_MAGAZINE: >
-    As primeiras revistas de videogame aparecem,
-    você quer anunciar um de seus jogos?
+    Estão a surgir as primeiras revistas de videojogos. Quer promover um dos seus jogos?
   LABEL_MARKETING_CAMPAIGN_TV: >
-    É hora de tornar seus jogos conhecidos por meio de
-    anúncios de televisão.
+    É hora de dar a conhecer os seus jogos através de anúncios de televisão.
   LABEL_MARKETING_CAMPAIGN_INTERNET: >
-    A era da Internet começa, você pode alcançar
-    milhões de pessoas com um banner simples.
+    Começa a era da Internet: pode chegar a milhões de pessoas com um simples banner.
   LABEL_CONCURRENT_STUDIOS_LIST: >
-    Seu estúdio está crescendo, é hora de estudar o mercado
-    e dar uma olhada na concorrência.
+    O seu estúdio está a crescer, é hora de estudar o mercado e espreitar a concorrência.
   LABEL_CONCURRENT_STUDIOS_BUY: >
-    Você está rolando na massa, talvez fosse hora de comprar
-    estúdios concorrentes?
-  LABEL_FURNITURES_COMMON_BUY: Hora de ter uma redecoração de escritório elegante.
+    Está a nadar em dinheiro. Talvez seja hora de comprar estúdios concorrentes?
+  LABEL_FURNITURES_COMMON_BUY: Hora de dar um toque elegante ao escritório.
   LABEL_EMPLOYEES_HIRE: >
-    Seu estúdio está crescendo, produz mais jogos, melhora sua
-    qualidade. Mas primeiro, você precisa recrutar.
+    O seu estúdio está a crescer, a produzir mais jogos e a melhorar a qualidade deles. Mas primeiro, precisa de recrutar.
   LABEL_STUDIO_RENT: >
-    Agora você está se sentindo em uma caixa no seu pequeno estúdio,
-    vá buscar o seu próximo local.
+    Sente-se apertado no seu pequeno estúdio. Vá procurar o seu próximo espaço.
   LABEL_STUDIO_BUILD: >
-    Seu sucesso te permite construir seus próprios estúdios.
+    O seu sucesso permite-lhe construir os seus próprios estúdios.
   LABEL_CONVENTION_ORGANIZE: >
-    Com cem mil pessoas te apoiando, agora você pode
-    organizar suas próprias convenções.
+    Com cem mil pessoas a apoiá-lo, já pode organizar as suas próprias convenções.
   LABEL_CONVENTION_PARTICIPATE: >
-    Seu catálogo de jogos vale a pena ser visto, participar
-    de convenções pode ajudá-lo a melhorar sua visibilidade.
+    O seu catálogo de jogos merece ser visto: participar em convenções pode ajudar a melhorar a sua visibilidade.
   LABEL_STUDIO_CUSTOMIZE: >
-    Suas paredes maçantes estão minando sua produtividade? Hora
-    de reformulá-lo.
+    Paredes sem graça a minar a sua produtividade? Hora de as renovar.
   LABEL_GAME_ONLINE: >
-    Como manter seus jogadores colados na tela?
-    A INTERNET, faça jogos online e eles ficarão viciados!
+    Como manter os jogadores colados ao ecrã? A INTERNET. Faça jogos online e vão ficar viciados!
   LABEL_FURNITURES_SERVERS_BUY: >
-    Mais escrivaninha, mais cadeira, mais computador, mais quadro branco, mais mais!
+    Mais secretárias, mais cadeiras, mais computadores, mais quadros brancos, mais, mais, mais!
   LABEL_DIGITAL_STORE: >
-    Desmaterializado, você começa a ouvir sobre isso e já sabe que é o futuro.
+    Distribuição digital? Começa a ouvir falar disso e já sabe que é o futuro.
   LABEL_POSTMORTEM_FEATURE: >
-    Parabéns, você fez seu primeiro jogo. Você pode agora
-    fazer um post-mortem, a fim de ajudá-lo a avaliar o seu desenvolvimento,
-    design e polimento.
+    Parabéns, fez o seu primeiro jogo. Pode agora fazer um post-mortem para ajudar a avaliar o seu desenvolvimento, design e polimento.
   LABEL_NEW_GAME_FEATURE: >
-    Pronto para reviver a história épica dos videogames desde
-    o início? Bem vindo ao City Game Studio. Comece e crie seu primeiro jogo.
-  LABEL_LOADING: Carregando
+    Pronto para reviver a história épica dos videojogos desde o início? Bem-vindo ao City Game Studio. Comece e crie o seu primeiro jogo.
+  LABEL_LOADING: A carregar
   LABEL_NAME: Nome
   LABEL_SALARY: Salário
   LABEL_NO_SCORE: Nenhuma pontuação enviada ainda!
@@ -2508,186 +2480,172 @@ pt:
     Um bom jogo é sempre bom, uma boa história é sempre
     boa. Que tal um bom jogo com uma boa história?
   LABEL_CAPACITY_USER_INTERFACE_FEATURE: >
-   Qual é o propósito desse botão? Você precisa
-    gerenciar a interface do usuário de seus jogos.
+    Para que serve aquele botão? Tem de gerir a interface do utilizador dos seus jogos.
   LABEL_CAPACITY_NETWORK_FEATURE: >
-    É hora de jogar um videogame é incrível, no entanto,
-    jogando com os amigos é ainda melhor! Você precisa gerenciar a rede para seus
-    jogos.
+    Jogar um videojogo é incrível, mas jogar com os amigos é ainda melhor! Tem de gerir a rede dos seus jogos.
   LABEL_CAPACITY_MODDING_FEATURE: >
-    Alguns de seus jogos já foram modificados pelos
-    jogadores. Graças a isso, você vende mais jogos. É hora de ajudar esses hackers
-    e trabalhar em uma API adequada para seus jogos.
+    Alguns dos seus jogos já foram modificados pelos jogadores. Graças a isso, vende mais jogos. É hora de ajudar esses hackers e trabalhar numa API de modding adequada para os seus jogos.
   LABEL_CAPACITY_CUTSCENES_FEATURE: >
-    Os filmes estão influenciando os videogames, precisamos
-    gerenciar as cutscenes ao criar um novo jogo.
+    Os filmes estão a influenciar os videojogos, e temos de gerir as cutscenes ao criar um novo jogo.
   LABEL_CAPACITY_TUTORIEL_FEATURE: >
-    Jogar um novo jogo é como aprender. Não é fácil,
-    então você decidiu criar um tutorial para seus novos jogos.
+    Jogar um jogo novo é como aprender. Não é fácil, por isso decidiu criar um tutorial para os seus novos jogos.
   LABEL_MARKETING_CAMPAIGN_SOCIALNETWORK: >
-    Rick e Paris exibem suas vidas privadas. As redes sociais estão aqui
-    para sempre e você pode usá-las para divulgar seus jogos!
+    O Rick e a Paris expõem a sua vida privada. As redes sociais vieram para ficar, e pode usá-las para promover os seus jogos!
   LABEL_MARKETING_CAMPAIGN_MAILINGLIST: >
-    Um estudo recente mostra que o envio de emails não solicitados pode aumentar significativamente
-    a visibilidade de seus jogos. Spam é a nova palavra que está no clima e
-    você pode usá-los para divulgar seus jogos!
+    Um estudo recente mostra que enviar e-mails não solicitados pode aumentar significativamente a visibilidade dos seus jogos. O spam é a nova palavra da moda, e pode usá-lo para promover os seus jogos!
   LABEL_GAMEPORT_FEATURE: >
-    Sonhos se tornam realidade. Um novo console acaba de ser lançado!
-    No entanto, você sabe que quer lançar um jogo multi-plataforma.
-    Vamos experimentar!
-  LABEL_GAME_CREATION: Estime a carga de trabalho de cada parte do seu jogo ajustando cada calibre
+    Os sonhos tornam-se realidade. Acaba de ser lançada uma nova consola! Pode lançar um jogo multiplataforma. Vamos lá, experimente!
+  LABEL_GAME_CREATION: Estime a carga de trabalho de cada parte do seu jogo ajustando cada indicador.
   LABEL_GAMEEDITION_RECEIVE_DESCRIPTION_0: >
-    Você pode ver as ofertas dos editores. Publicar um jogo é uma maneira fácil de se tornar popular e de publicar jogos maiores.
+    Pode ver as ofertas das editoras. Publicar um jogo é uma forma fácil de se tornar popular e de publicar jogos maiores.
   LABEL_WORLDMAP_DESCRIPTION_0: >
-    Visite a cidade, dê uma olhada na competição e veja onde fica o seu estúdio.
+    Visite a cidade, espreite a concorrência e veja onde fica o seu estúdio.
   LABEL_MARKETING_CAMPAIGN_MAGAZINE_DESCRIPTION_0: >
-    Permite organizar uma campanha de marketing através de muitas revistas de jogos. Isso vai aumentar a visibilidade de seus jogos.
+    Permite organizar uma campanha de marketing em várias revistas de jogos. Isso vai aumentar a visibilidade dos seus jogos.
   LABEL_MARKETING_CAMPAIGN_MAGAZINE_DESCRIPTION_1: >
-    Permite que você alugue placas de publicidade para colocar cartazes de seus jogos atualmente à venda.
+    Permite alugar painéis publicitários para colocar cartazes dos seus jogos atualmente à venda.
   LABEL_MARKETING_CAMPAIGN_MAGAZINE_DESCRIPTION_2: >
-    Agora você pode contratar gerentes de marketing. Eles impulsionam as suas campanhas de marketing!
+    Agora pode contratar gestores de marketing. Eles impulsionam as suas campanhas de marketing!
   LABEL_MARKETING_CAMPAIGN_TV_DESCRIPTION_0: >
     Permite-lhe organizar campanhas de publicidade televisiva. É caro, mas quem não vê televisão hoje em dia?!
   LABEL_MARKETING_CAMPAIGN_INTERNET_DESCRIPTION_0: >
-    Agora você pode exibir uma inserção publicitária em sites. É barato e traz mais jogadores.
+    Agora pode mostrar um anúncio em sites. É barato e traz mais jogadores.
   LABEL_MARKETING_CAMPAIGN_INTERNET_DESCRIPTION_1: >
-    Agora é possível criar uma vitrine na internet para mostrar ao mundo que seus jogos existem.
+    Agora é possível criar uma montra na Internet para mostrar ao mundo que os seus jogos existem.
   LABEL_GAME_ONLINE_DESCRIPTION_1: >
-    Os administradores de rede melhoram as capacidades dos servidores, permitindo-lhe suportar mais jogadores com a mesma quantidade de servidores
+    Os administradores de rede melhoram as capacidades dos servidores, permitindo-lhe suportar mais jogadores com a mesma quantidade de servidores.
   LABEL_CONCURRENT_STUDIOS_LIST_DESCRIPTION_0: >
-    Você pode ver seus concorrentes no mapa da cidade, agora você pode vê-los.
+    Até agora, só podia ver os seus concorrentes no mapa da cidade. Agora pode ficar de olho neles.
   LABEL_CONCURRENT_STUDIOS_BUY_DESCRIPTION_0: >
-    Comprar seus concorrentes é uma maneira fácil de ganhar um monte de fãs, bem como para expandir sua empresa.
+    Comprar os seus concorrentes é uma forma fácil de ganhar muitos fãs e também de expandir a sua empresa.
   LABEL_FURNITURES_COMMON_BUY_DESCRIPTION_0: >
-    Enquanto você está olhando para um de seus estúdios, agora você pode comprar novos móveis.
+    Quando estiver a ver um dos seus estúdios, já pode comprar novos móveis.
   LABEL_EMPLOYEES_HIRE_DESCRIPTION_0: >
-    Tenha em mente que os melhores jogos são produzidos por equipes tão fortes em design, desenvolvimento e polimento.
+    Lembre-se de que os melhores jogos são produzidos por equipas igualmente fortes em design, desenvolvimento e polimento.
   LABEL_EMPLOYEES_HIRE_DESCRIPTION_1: >
-    Os produtores de videogames aumentam a produtividade dos funcionários e permitem que você crie jogos AAA.
+    Os produtores de videojogos aumentam a produtividade dos funcionários e permitem criar jogos AAA.
   LABEL_EMPLOYEES_HIRE_DESCRIPTION_2: >
-    Os recursos humanos aumentam a felicidade dos funcionários e você pode personalizar os horários dos funcionários
+    Os profissionais de recursos humanos aumentam a felicidade dos funcionários e permitem personalizar os horários deles.
   LABEL_EMPLOYEES_HIRE_DESCRIPTION_3: >
     Contratar um contabilista irá ajudá-lo a poupar em impostos.
   LABEL_EMPLOYEES_HIRE_DESCRIPTION_4: >
-    Um diretor de estúdio gerencia de forma autônoma o desenvolvimento e as atualizações de jogos.
+    Um diretor de estúdio gere de forma autónoma o desenvolvimento e as atualizações dos jogos.
   LABEL_STUDIO_RENT_DESCRIPTION_0: >
-    Permite-lhe alugar novos edifícios. Isso permitirá que você trabalhe em vários projetos ao mesmo tempo.
+    Permite arrendar novos edifícios. Assim, poderá trabalhar em vários projetos ao mesmo tempo.
   LABEL_STUDIO_BUILD_DESCRIPTION_0: >
-    Permite-lhe construir novos estúdios. É caro, é uma das únicas maneiras de continuar crescendo sem limites.
+    Permite construir novos estúdios. É caro, mas é uma das únicas formas de continuar a crescer sem limites.
   LABEL_STUDIO_BUILD_DESCRIPTION_1: >
-    Além de ser capaz de construir estúdios, você também pode construir centros de conferências, o que é necessário para organizar conferências.
+    Além de poder construir estúdios, também pode construir centros de exposições, necessários para organizar convenções.
   LABEL_STUDIO_BUILD_DESCRIPTION_2: >
-    Construir universidades para formar pessoal. Vão atingir a perfeição!
+    Construa universidades para formar os seus funcionários. Vão atingir a perfeição!
   LABEL_CONVENTION_ORGANIZE_DESCRIPTION_0: >
-    Se você precisa ter centros de conferências, então você pode organizar conferências.
+    Se tiver centros de exposições, pode organizar convenções.
   LABEL_CONVENTION_PARTICIPATE_DESCRIPTION_0: >
-    Você pode participar de convenções, o que aumentará a visibilidade de seus jogos de tempos em tempos.
+    Pode participar em convenções, o que aumentará de vez em quando a visibilidade dos seus jogos.
   LABEL_STUDIO_CUSTOMIZE_DESCRIPTION_0: >
-    Pode pintar novamente as paredes, mudar os posts e refazer o chão dos seus estúdios.
+    Pode repintar as paredes, trocar os pilares e refazer o chão dos seus estúdios.
   LABEL_FURNITURES_SERVERS_BUY_DESCRIPTION_0: >
-    Comprar servidores permitirá que você crie jogos online, mas também um portal online.
+    Comprar servidores permitirá criar jogos online, mas também um portal online.
   LABEL_GAME_ONLINE_DESCRIPTION_0: >
-    Você pode criar jogos online. Eles são normalmente menos caros, mas os jogadores devem pagar uma assinatura mensal.
+    Pode criar jogos online. Normalmente são mais baratos, mas os jogadores têm de pagar uma subscrição mensal.
   LABEL_DIGITAL_STORE_DESCRIPTION_0: >
-    Você pode criar uma loja de jogos desmaterializados e, finalmente, uma primeira versão alfa que precisará ser melhorada.
+    Pode criar uma loja digital de jogos. Bem, uma primeira versão alfa que terá de ser melhorada.
   LABEL_GAMEEDITION_SUBMIT_DESCRIPTION_0: >
-    Agir como um editor, e contratar empresas para fazer o seu jogo.
+    Atue como editora e contrate empresas para fazerem o seu jogo.
   LABEL_POSTMORTEM_FEATURE_DESCRIPTION_0: >
-    Um post-mortem é um relatório do que correu bem ou mal durante o desenvolvimento do jogo, ele lhe dá pistas.
+    Um post-mortem é um relatório do que correu bem ou mal durante o desenvolvimento do jogo, e dá-lhe dicas.
   LABEL_NEW_GAME_FEATURE_DESCRIPTION_0: >
-    Criar um bom jogo permite que você progrida no City Game Studio, ganhar dinheiro, fãs e experiência.
+    Criar um bom jogo permite-lhe progredir no City Game Studio e ganhar dinheiro, fãs e experiência.
   LABEL_TARGETTED_AUDIENCE_FEATURE_DESCRIPTION_0: >
-    Ao criar um jogo você pode agora escolher o público-alvo, isso tem uma influência sobre a pontuação final e as vendas do jogo.
+    Ao criar um jogo, pode agora escolher o público-alvo. Isso influencia a pontuação final e as vendas do jogo.
   LABEL_CAPACITY_STORY_FEATURE_DESCRIPTION_0: >
-    Você tem um novo indicador de design ao criar um jogo
+    Tem um novo indicador de design ao criar um jogo.
   LABEL_CAPACITY_USER_INTERFACE_FEATURE_DESCRIPTION_0: >
-    Você tem um novo indicador de design ao criar um jogo
+    Tem um novo indicador de design ao criar um jogo.
   LABEL_CAPACITY_NETWORK_FEATURE_DESCRIPTION_0: >
-    Você tem um novo indicador de desenvolvimento ao criar um jogo
+    Tem um novo indicador de desenvolvimento ao criar um jogo.
   LABEL_CAPACITY_MODDING_FEATURE_DESCRIPTION_0: >
-    Você tem um novo indicador de desenvolvimento ao criar um jogo
+    Tem um novo indicador de desenvolvimento ao criar um jogo.
   LABEL_CAPACITY_CUTSCENES_FEATURE_DESCRIPTION_0: >
-    Você tem um novo medidor de polimento ao criar um jogo
+    Tem um novo indicador de polimento ao criar um jogo.
   LABEL_CAPACITY_TUTORIEL_FEATURE_DESCRIPTION_0: >
-    Você tem um novo medidor de polimento ao criar um jogo
+    Tem um novo indicador de polimento ao criar um jogo.
   LABEL_MARKETING_CAMPAIGN_SOCIALNETWORK_DESCRIPTION_0: >
-    Você pode anunciar em redes sociais, é muito direcionado, caro e muito eficaz
+    Pode anunciar nas redes sociais: é muito direcionado, caro e muito eficaz.
   LABEL_MARKETING_CAMPAIGN_MAILINGLIST_DESCRIPTION_0: >
-    Enviar e-mails vai custar-lhe quase nada e vai influenciar as vendas de seus jogos
+    Enviar e-mails não lhe custa quase nada e vai influenciar as vendas dos seus jogos.
   LABEL_GAMEPORT_FEATURE_DESCRIPTION_0: >
-    Você pode portar seus jogos para novas plataformas.
-  LABEL_UNLOCK_GAMEGENRE: Você ganhou experiência na criação de jogos, você se sente pronto para desenvolver uma nova mecânica de jogo
+    Pode converter os seus jogos para novas plataformas.
+  LABEL_UNLOCK_GAMEGENRE: Ganhou experiência na criação de jogos. Sente-se pronto para desenvolver novas mecânicas de jogo.
   LABEL_UNLOCK_GAMEGENRE_DESCRIPTION_0: >
-    Agora você pode desbloquear novos gêneros de jogos. Para ganhar pontos de experiência, basta publicar jogos
+    Agora pode desbloquear novos géneros de jogos. Para ganhar pontos de experiência, basta publicar jogos.
   LABEL_UNLOCK_GAMEGENRE_DESCRIPTION_1: >
     Os contratos estão agora disponíveis.
-    Completar um dá-lhe dinheiro, experiência
+    Concluir um contrato dá-lhe dinheiro, experiência
     e dicas para um género de jogo específico.
 
   # Placeholder used for forms
-  LABEL_TEAM_BALANCED: A equipa é equilibrada
-  LABEL_TEAM_NOT_BALANCED: A equipa está desequilibrada
+  LABEL_TEAM_BALANCED: Esta equipa está bem equilibrada
+  LABEL_TEAM_NOT_BALANCED: Esta equipa está desequilibrada
   PLACEHOLDER_COMPANY_NAME: Nome da empresa
-  PLACEHOLDER_GAME_GENRE: Gênero jogo
+  PLACEHOLDER_GAME_GENRE: Género do jogo
   PLACEHOLDER_GAME_NAME: Nome do jogo
-  PLACEHOLDER_PLAYER_NAME: Seu nome
+  PLACEHOLDER_PLAYER_NAME: O seu nome
   PLACEHOLDER_SAVEGAME_NAME: Nome da gravação
   LABEL_CANNOT_BE_EMPTY: O nome não pode estar vazio
   LABEL_NAME_CANNOT_CONTAIN: O nome não deve conter
 
   LABEL_VERSION_BETA: Versão beta
   LABEL_BREAK_LAW: |
-    Estás prestes a infringir a lei.
+    Está prestes a infringir a lei.
     
-    Você quer continuar?
+    Quer continuar?
   LABEL_SUCCESS: Sucesso
   LABEL_FAILURE: Falha
-  LABEL_CANNOT_INTERACT: Você não poderá mais se comunicar com %s até que %s
-  LABEL_FAN_LOST: Isso afetou sua popularidade, você perdeu fãs do %s
-  LABEL_PENALTY_COST: A justiça decidiu, você deve pagar %s$
-  LABEL_EMPLOYEE_HIRED: Você contratou o %s
+  LABEL_CANNOT_INTERACT: Já não poderá comunicar com %s até %s
+  LABEL_FAN_LOST: Isso afetou a sua popularidade, e perdeu %s fãs
+  LABEL_PENALTY_COST: A justiça decidiu, e tem de pagar $%s
+  LABEL_EMPLOYEE_HIRED: Contratou %s
   LABEL_GAME_CRACKED: |
-    A receita gerada pelo %s é dividida por 3
-    e não está mais em competição com seus videogames.
-  LABEL_GENRE_STOLEN: Você aprendeu %s
-  LABEL_STUDIO_SOLD: Eles venderam %s
+    A receita gerada por %s é dividida por 3
+    e já não concorre com os seus videojogos.
+  LABEL_GENRE_STOLEN: Aprendeu %s
+  LABEL_STUDIO_SOLD: Venderam %s
   LABEL_GENRE_UNIQ_ALREADY_UNLOCKED: |
     Este género já não é único porque já foi criado por alguma outra empresa.
   LABEL_RELATIONSHIP: Relação
-  LABEL_RELATIONSHIP_FRIENDLY: Friendly
+  LABEL_RELATIONSHIP_FRIENDLY: Amigável
   LABEL_RELATIONSHIP_NEUTRAL: Neutro
-  LABEL_RELATIONSHIP_UNFRIENDLY: Não amigável
-  LABEL_ARCADE_SNEAK_IN: Arcada Sneak In
+  LABEL_RELATIONSHIP_UNFRIENDLY: Hostil
+  LABEL_ARCADE_SNEAK_IN: Arcade Sneak In
   LABEL_FOOSBALL: Matraquilhos
-  LABEL_HOOVERBALL: Hóquei no Ar
+  LABEL_HOOVERBALL: Air hockey
   LABEL_TV: Televisão
   LABEL_ARCADE_CITY_GAME_STUDIO: Arcade City Game Studio
-  LABEL_YELLOWCOUCH: Sofá amarelo claro
-  LABEL_BLUECOUCH: Sofá azul claro
-  LABEL_BLUEARMCHAIR: Poltrona azul clara
-  LABEL_YELLOWARMCHAIR: Poltrona amarela clara
-
-  # Tutoriel labels
+  LABEL_YELLOWCOUCH: Sofá amarelo-claro
+  LABEL_BLUECOUCH: Sofá azul-claro
+  LABEL_BLUEARMCHAIR: Poltrona azul-clara
+  LABEL_YELLOWARMCHAIR: Poltrona amarelo-clara
   TOOLTIP_SUPPORTER_DLC_REQUIRED: |
     Este móvel é o mesmo que o original com uma estética diferente.
-    Não tem melhores estatísticas nem um efeito diferente
+    Não tem melhores estatísticas nem um efeito diferente.
 
     Deve possuir o DLC "Supporter Pack" para desbloquear este móvel.
   TOOLTIP_BONUS_HYPE: |
-    É quando mostramos os nossos jogos em convenções que geramos o bónus da publicidade.
+    O bónus de hype é gerado quando mostra o seu jogo em convenções.
   TOOLTIP_CUSTOM_PLATFORM_RELEASE: |
-    Parabéns, acabaste de desenvolver a tua consola!
+    Parabéns, acabou de desenvolver a sua consola!
 
     Antes de a publicar, é importante criar um bom catálogo de jogos.
     Para o efeito, considere a possibilidade de assinar contratos exclusivos com os seus concorrentes.
-    Em alternativa, lança tu próprio uma série de pequenos jogos.
-    Claro que existe sempre a opção de atuar como editor,
+    Em alternativa, lance o senhor próprio uma série de pequenos jogos.
+    Claro que existe sempre a opção de atuar como editora,
     contratando pequenos estúdios independentes para criarem jogos para si.
 
     Em suma, é melhor ter pelo menos 15 jogos antes de publicar a sua primeira consola.
   TOOLTIP_UNIVERSITY_TRAINING: |
-    As universidades permitem-lhe formar os seus empregados para além das suas capacidades normais.
-    No entanto, formar os seus empregados para além das suas capacidades normais irá aumentar significativamente o seu salário.
+    As universidades permitem-lhe formar os seus funcionários para além das suas capacidades normais.
+    No entanto, formar os seus funcionários para além das suas capacidades normais irá aumentar significativamente o salário deles.
   TOOLTIP_GAME_GENRE_MAX_2_GENRES: |
     Máximo de 2 géneros por jogo.
 
@@ -2696,14 +2654,14 @@ pt:
   TOOLTIP_GAME_GENRE_LOCKED: |
     Este género está bloqueado por agora.
   TOOLTIP_GAME_TYPE_SELECT_ONE: |
-    É necessário seleccionar pelo menos um género de jogo para criar um jogo.
+    É necessário selecionar pelo menos um género de jogo para criar um jogo.
   TOOLTIP_RANDOM_SLIDER: |
-    Na criação de jogos, os valores esperados das bitolas nas fases de desenvolvimento, desenho e polimento tornam-se aleatórios.
+    Na criação de jogos, os valores esperados dos indicadores nas fases de desenvolvimento, design e polimento tornam-se aleatórios.
   TOOLTIP_REQUIRE_GAME: |
     Deve possuir o %s para desbloquear este item.
   TOOLTIP_RELATIONSHIP: |
     Com uma boa relação, pode obter melhores ofertas.
-    Por outro lado, uma relação pobre leva a negociações mais duras.
+    Por outro lado, uma má relação leva a negociações mais duras.
 
     As relações melhoram quando se publicam jogos na sua consola.
     Ou quando aceita contratos exclusivos, ou quando compra uma licença.
@@ -2711,30 +2669,30 @@ pt:
     As relações pioram quando se recusa um contrato exclusivo,
     ou quando se inicia uma discussão sem comprar uma licença.
   TOOLTIP_EMPLOYEE_BETTER_STUDIO_FURNISHING: |
-    Adicionar máquinas de venda automática, plantas ou máquinas de café para melhorar o seu local de trabalho.
+    Adicione máquinas de venda automática, plantas ou máquinas de café para melhorar o local de trabalho.
   TOOLTIP_EMPLOYEE_BORED_GENRE: |
-    O seu empregado quer experimentar um novo género de jogo. O seu empregado não quer trabalhar em nenhum género de jogo como este:
+    O seu funcionário quer experimentar um novo género de jogo. O seu funcionário não quer trabalhar em nenhum género de jogo como este:
   TOOLTIP_GAME_ENGINE_WHY: |
     Faça o seu próprio motor de jogo.
 
     Se criar um motor proprietário, pode vendê-lo com uma licença.
-    Alternativamente, faça-o livre de royalties, e obtenha uma comunidade para melhorar o seu motor de jogo.
-    Outra opção é mantê-lo em casa para que os concorrentes não obtenham uma vantagem.
+    Alternativamente, torne-o livre de royalties e conte com uma comunidade para melhorar o seu motor de jogo.
+    Outra opção é mantê-lo internamente para que os concorrentes não obtenham uma vantagem.
   TOOLTIP_TRADE_PUBLISH_WHY: |
     Crie jogos para os seus concorrentes.
 
     Adquirirá rapidamente muitos novos fãs.
     Por outro lado, os seus concorrentes crescerão ainda mais rapidamente.
   TOOLTIP_PUBLISH_GAME_WHY: |
-    Tornar-se uma editora de jogos.
+    Torne-se uma editora de jogos.
 
     Isto é mais barato do que desenvolver um jogo sozinho, mas paga muito dinheiro.
-    No entanto, não recebe nenhum adepto.
+    No entanto, não ganha nenhum fã.
   TOOLTIP_REMAKE_MISSING_FEATURE_NO_ALTERNATIVE: |
-    Esta característica não está disponível,
+    Esta funcionalidade não está disponível,
     embora estivesse no jogo original.
   TOOLTIP_REMAKE_MISSING_FEATURE_ALTERNATIVE: |
-    Esta característica não está disponível,
+    Esta funcionalidade não está disponível,
     mas está disponível uma alternativa,
     recomenda-se a sua utilização.
   TOOLTIP_REMAKE_CAPACITIES_NOT_ENOUGH: |
@@ -2742,7 +2700,7 @@ pt:
     da consola.
   TOOLTIP_REMAKE_ENGINE_FEATURE_NOT_VALID: |
     Algumas funcionalidades não são suportadas,
-    por favor seleccione outras.
+    por favor selecione outras.
   TOOLTIP_POSTMORTEM_ALREADY_DONE: |
     O relatório do jogo já foi feito.
   TOOLTIP_POSTMORTEM_AUTOMATICALLY: |
@@ -2750,10 +2708,10 @@ pt:
   TUTORIEL_CREATE_GAME: |
     Clique neste botão para abrir o painel de criação do jogo.
   TUTORIEL_GAME_ENGINE_TOO_EXPENSIVE: |
-    Os custos envolvidos na actualização deste motor de jogo são mais elevados.
+    Os custos envolvidos na atualização deste motor de jogo são mais elevados.
     De facto, o motor de jogo está a envelhecer, pelo que os custos de desenvolvimento podem disparar.
 
-    Deve-se criar um novo, sem actualizar este, para não se enfrentar uma tal penalização.
+    Deve criar um novo, sem atualizar este, para evitar essa penalização.
     Ou pode reescrever o seu código antigo, o que é mais barato do que criar um novo motor.
   TUTORIEL_PLATFORM_MAKING_COSTS: |
     Note-se que os custos de fabrico da consola são mais elevados do que o seu preço.
@@ -2762,7 +2720,7 @@ pt:
     Por conseguinte, deve aumentar o preço da consola para não perder dinheiro.
   TUTORIEL_CREATE_GAME_OBSOLETE: |
     Outras editoras de jogos não estão a conseguir vender o seu jogo nesta consola.
-    É provável que você também não consiga vender cópias suficientes do seu jogo nesta consola.
+    É provável que também não consiga vender cópias suficientes do seu jogo nesta consola.
 
     Deverá escolher outra consola ou poderá ficar desapontado.
   TUTORIEL_CREATE_NORMAL_GAME: |
@@ -2770,7 +2728,7 @@ pt:
     vai ter de ter uma pontuação acima dos 90% para que venda bem.
 
     Pode querer tornar o jogo um pouco mais pequeno para vender melhor.
-    Para aumentar o seu número de adeptos, poderá também querer aceitar ofertas para publicações de outras empresas.
+    Para aumentar o seu número de fãs, poderá também querer aceitar ofertas para publicações de outras empresas.
   LABEL_ORDER_BY_NAME_ONLY: Apenas por nome
   LABEL_ORDER_BY_NAME_AND_ACTIVITY: Por nome e por atividade
 
@@ -2782,19 +2740,19 @@ pt:
     Mais dicas significam um indicador azul mais preciso.
   TOOLTIP_CANCEL_EXCLUSIVE_GAME: |
     Assinou uma oferta exclusiva.
-    Este jogo não pode ser portado para outra consola, e tem de permanecer nas prateleiras durante pelo menos um ano.
+    Este jogo não pode ser convertido para outra consola, e tem de permanecer nas prateleiras durante pelo menos um ano.
     Para além deste período, pode cancelá-lo.
   TOOLTIP_KEEP_HINT: |
     Quando marca esta caixa, mantém todo o conhecimento que recolheu com os relatórios dos seus jogos anteriores.
   TOOLTIP_CONCURRENT_PAY_TO: >
-    Uma vez que o jogo %s não correspondeu às expectativas da %s, terá de pagar uma penalização de %s$.
-    Uma vez que só tem %s$, é melhor contrair uma hipoteca para evitar a falência.
+    Uma vez que o jogo %s não correspondeu às expectativas da %s, terá de pagar uma penalização de $%s.
+    Uma vez que só tem $%s, é melhor contrair uma hipoteca para evitar a falência.
   TOOLTIP_ROYALTY_GET: |
     Esta é a percentagem que irá receber sobre as receitas geradas.
   TOOLTIP_ROYALTY_GIVE: |
     Esta é a percentagem que irá pagar sobre as receitas geradas.
   TOOLTIP_SERVER_BURNING: |
-    É favor notar que os servidores não conseguem lidar com tantos jogadores.
+    Atenção: os servidores não conseguem lidar com tantos jogadores.
 
     Os jogadores que compraram o jogo serão contados como vendas, mas serão imediatamente reembolsados porque não conseguem ligar-se.
     Isto é uma enorme perda de receitas.
@@ -2809,19 +2767,19 @@ pt:
 
     Clique nesse botão para enviar devkits.
   TOOLTIP_GAME_PRICE_TAG: |
-    Alternar entre um jogo pago e um livre para jogar.
+    Alternar entre um jogo pago e um free-to-play.
 
     Para um jogo gratuito deve fazer um jogo online com
-    uma assinatura mensal, ou activar os módulos de
-    publicidade ou de microtransacção.
+    uma subscrição mensal, ou ativar os módulos de
+    publicidade ou de microtransação.
   TOOLTIP_TRADE_DELAY_BETWEEN_ORDER_EXECUTION: |
     Reúne ordens de compra e venda emitidas
     durante este período de tempo.
   TOOLTIP_TRADE_CHART: |
     A operação é básica, cada vela pode ser vermelha ou azul,
-    é vermelha quando o preço de uma acção caiu, por outro lado
+    é vermelha quando o preço de uma ação caiu, por outro lado
     é azul se o preço tiver aumentado em comparação com o início
-    da mesma vela. O rectângulo é o corpo da vela, representa a
+    da mesma vela. O retângulo é o corpo da vela, representa a
     variação desde a abertura até ao fecho e uma linha fina que
     a atravessa indica o máximo e o mínimo. 
   TOOLTIP_GAME_SIZE: |
@@ -2830,17 +2788,17 @@ pt:
 
     É mais difícil obter uma pontuação superior a 90 com um jogo pequeno do que com um jogo grande.
   TOOLTIP_THEME_TREND: |
-    A tendência dos temas afecta as vendas.
+    A tendência dos temas afeta as vendas.
   TOOLTIP_HAPPY_EMPLOYEE: |
-    O seu empregado está feliz
+    O seu funcionário está feliz.
   TOOLTIP_EMPLOYEE_HAPPINESS: |
-    Quanto mais feliz for um empregado, menos frequência terá de ir de férias.
-    Quanto mais infeliz for um empregado, mais frequentemente ele irá de férias.
+    Quanto mais feliz for um funcionário, com menos frequência vai de férias.
+    Quanto mais infeliz for um funcionário, com mais frequência vai de férias.
   TOOLTIP_EMPLOYEE_PRODUCTIVITY: |
-    Quanto maior for a produtividade dos empregados, mais pontos eles irão produzir.
+    Quanto maior for a produtividade dos funcionários, mais pontos eles irão produzir.
   TOOLTIP_GAME_PRICE: |
     Quanto mais alto for o preço de um jogo, maior será o lucro.
-    Mas baixar o preço de um jogo ajuda a ganhar mais adeptos.
+    Mas baixar o preço de um jogo ajuda a ganhar mais fãs.
   TOOLTIP_TOO_HARD: |
     Este nível de dificuldade é um desafio.
     É melhor ter completado o jogo em dificuldade 1 ou 2 antes de o fazer.
@@ -2859,181 +2817,181 @@ pt:
 
     A sua melhor aposta é contrair uma hipoteca que seja tão substancial e de tão longo prazo quanto possível.
   TOOLTIP_GAME_UPDATE_BUTTON: >
-    Clique aqui para actualizar os seus jogos, criar DLC ou ver detalhes financeiros
+    Clique aqui para atualizar os seus jogos, criar DLC ou ver detalhes financeiros
   TOOLTIP_GAMECREATION_HELP: >
-    Faz uma lista dos jogos do mesmo género que criou. Útil para afinar as bitolas.
+    Lista os jogos do mesmo género que criou. Útil para ajustar os indicadores.
   TOOLTIP_GAMEENGINE_CREATE: >
-    Escolha quais as características que pretende colocar no seu motor de jogo
+    Escolha quais as funcionalidades que pretende colocar no seu motor de jogo
   TOOLTIP_TIRED_GAME_GENRE: >
-    Os seus empregados estão ansiosos por experimentar novos géneros de jogo,
+    Os seus funcionários estão ansiosos por experimentar novos géneros de jogo,
     estão a ficar cansados de fazer os mesmos géneros de jogo: 
   TOOLTIP_MARKETSEARCH_SELECT_PLATFORM_OR_THEME: |
-    Por favor seleccione temas/plataformas a analisar
+    Por favor selecione temas/plataformas a analisar
   TOOLTIP_MARKETSEARCH_SELECT_GENRE: |
-    Por favor seleccione o género de jogo a estudar
+    Por favor selecione o género de jogo a estudar
   TOOLTIP_MARKETSEARCH_SELECT_GENRE_OR_TARGETTED_AUDIENCE: |
-    Por favor, seleccione os géneros de jogo/público alvo a analisar
+    Por favor, selecione os géneros de jogo/públicos-alvo a analisar
   TOOLTIP_MARKETSEARCH_SELECT_PLATFORM: |
-    Por favor, seleccione a plataforma a estudar
+    Por favor, selecione a plataforma a estudar
   TOOLTIP_MARKETSEARCH_MATCH_ALREADY_KNOWN: |
     Uma vez que já estudou esse item, não há necessidade de o analisar novamente.
   TOOLTIP_UNIVERSITY_TRAINING_TYPE: |
-    Treine os seus empregados até se tornarem perfeitos
+    Forme os seus funcionários até se tornarem perfeitos
     ou por um período fixo de tempo.
   TOOLTIP_UNIVERSITY_AUTOTRAINING: |
-    Enviará automaticamente os seus empregados para formação até estarem perfeitos
+    Enviará automaticamente os seus funcionários para formação até estarem perfeitos
     ou até haver um trabalho a fazer.
 
     Requer recursos humanos.
   TOOLTIP_UNIVERSITY_GLOBAL_TRAINING: |
-    Treina o pessoal em todos os aspectos do desenvolvimento de jogos de vídeo.
+    Forma os funcionários em todos os aspetos do desenvolvimento de videojogos.
   TOOLTIP_UNIVERSITY_SPECIFIC_TRAINING: |
-    Treina o pessoal num aspecto específico do desenvolvimento de jogos de vídeo.
+    Forma os funcionários num aspeto específico do desenvolvimento de videojogos.
   TOOLTIP_PLATFORM_MARKETING: |
-    Uma vez activada, a campanha de marketing
+    Uma vez ativada, a campanha de marketing
     terá início assim que a consola for lançada.
   TOOLTIP_MENU_CREATE_GAME: |
     Criar um novo jogo, um motor de jogo, um contrato,
-    um relatório de jogo ou para portar um jogo
+    um relatório de jogo ou uma conversão de jogo
   TOOLTIP_MENU_CREATE_CONSOLE: |
     Criar e gerir uma loja digital ou
     criar uma nova consola
   TOOLTIP_GAME_CREATION_BALANCING: |
-    Mostra a carga de trabalho que é distribuída aos seus empregados. Uma carga de
-    trabalho demasiado elevada ou demasiado baixa irá afectar a qualidade dos jogos produzidos.
+    Mostra a carga de trabalho que é distribuída aos seus funcionários. Uma carga de
+    trabalho demasiado elevada ou demasiado baixa irá afetar a qualidade dos jogos produzidos.
 
     Para atingir uma pontuação excelente, a carga de trabalho deve estar dentro da área branca.
   TOOLTIP_GAME_UPDATE: |
     A publicação de uma atualização gratuita aumentará as vendas de um jogo.
-    Uma atualização paga gerará receita em relação ao número de cópias
+    Uma atualização paga gerará receita proporcional ao número de cópias
     vendidas do jogo original.
   TOOLTIP_MATCH_EXCELLENT: Combinação excelente
-  TOOLTIP_MATCH_GOOD: Combinação boa
+  TOOLTIP_MATCH_GOOD: Boa combinação
   TOOLTIP_MATCH_OK: Combinação mediana
-  TOOLTIP_MATCH_POOR: Combinação ruim
+  TOOLTIP_MATCH_POOR: Combinação fraca
   TOOTIP_STUDIO_HAPPINESS: |
-    De que géneros de jogo gosta o estúdio seleccionado
+    Géneros de jogo de que o estúdio selecionado gosta.
   TOOLTIP_TOPSALES: |
-    Jogos Top de Vendas
+    Jogos mais vendidos
   TOOLTIP_CONVENTION_LIST: |
-    Convenções assistidas
+    Convenções frequentadas
   TOOLTIP_FORCE_STUDIO: |
-    Você deve selecionar o estúdio cuja venda você deseja forçar
+    Tem de selecionar o estúdio cuja venda quer forçar.
   TOOLTIP_CRACK_GAME: |
-    Você deve selecionar o jogo que deseja hackear
+    Tem de selecionar o jogo que quer piratear.
   TOOLTIP_HIRE_STAFF: |
-    É necessário selecionar o empregado a ser recrutado
+    Tem de selecionar o funcionário que quer recrutar.
   TOOLTIP_CONCURRENT_LOCKED: |
-    Você poderá tentar novamente uma ação contra %s do %s
+    Poderá voltar a agir contra %s a partir de %s.
   TOOLTIP_TUTORIEL: |
     %s para desbloquear %s
   TOOLTIP_EMAIL: |
-    Leia as notícias e o seu e-mail
+    Leia as notícias e o seu correio.
   TOOLTIP_UNLOCK_GAME_GENRE: |
-    Permite-lhe desbloquear novos tipos de jogos
+    Permite-lhe desbloquear novos tipos de jogos.
   TOOLTIP_MANAGE_STUDIO: |
-    Para gerir os seus estúdios, actualizar computadores, atribuir empregados...
-  TOOLTIP_GAMEPORT: Portar um videogame para outra plataforma
+    Gira os seus estúdios, atualize computadores, atribua funcionários...
+  TOOLTIP_GAMEPORT: Converter um videojogo para outra plataforma.
   TOOLTIP_POSTMORTEM: |
     Crie um relatório postmortem.
-    Ajuda você a criar jogos melhores
-  TOOLTIP_CREATE_GAME: Crie um novo jogo
-  TOOLTIP_STAFF: Lista pessoal
+    Um relatório post-mortem ajuda a criar jogos melhores.
+  TOOLTIP_CREATE_GAME: Criar um novo jogo
+  TOOLTIP_STAFF: Lista de funcionários
   TOOLTIP_RECRUIT: |
     Listar possíveis candidatos
     disponíveis na cidade
-  TOOLTIP_PORTFOLIO: Liste todos os jogos que você fez até agora
-  TOOLTIP_OPTION: Parâmetro e opções
-  TOOLTIP_EXIT: Sair do jogo
-  TOOLTIP_STUDIOS: Listar seus estúdios
+  TOOLTIP_PORTFOLIO: Listar todos os jogos que fez até agora.
+  TOOLTIP_OPTION: Parâmetros e opções
+  TOOLTIP_EXIT: Voltar ao ambiente de trabalho
+  TOOLTIP_STUDIOS: Listar os seus estúdios
   TOOLTIP_STUDIOLIST: Listar escritórios disponíveis na cidade
   TOOLTIP_CONSTRUCT: |
-    Faça um novo prédio para um escritório
+    Construir um novo edifício para um escritório
     ou para uma convenção
-  TOOLTIP_CONFERENCE: Gerenciar convenções
-  TOOLTIP_MARKETING: Gerenciar suas campanhas de marketing
-  TOOLTIP_SELL: Venda seu escritório
+  TOOLTIP_CONFERENCE: Gerir convenções
+  TOOLTIP_MARKETING: Gerir as suas campanhas de marketing
+  TOOLTIP_SELL: Vender o seu escritório
   TOOLTIP_SHOP: |
-    Compre móveis e outras coisas
+    Comprar móveis e outras coisas
     para o seu escritório
-  TOOLTIP_BUILDMOD: Imprima e embeleze seu escritório
-  TOOLTIP_ASSIGN: Atribuir um empregado
-  TOOLTIP_STUDIO_SELECT: Seleccione os estúdios
+  TOOLTIP_BUILDMOD: Pintar e embelezar o seu escritório
+  TOOLTIP_ASSIGN: Atribuir um funcionário
+  TOOLTIP_STUDIO_SELECT: Selecione os estúdios
   TOOLTIP_ANNOUNCE_GAME: |
-    Anuncie o video game.
-    Cria hype.
+    Anunciar o videojogo.
+    Gera hype.
   TOOLTIP_CONCURRENT: |
-    Lista de empresas de videogames
+    Lista de empresas de videojogos
   TOOLTIP_STUDIO_COST: |
-    Custos totais do estúdio. Incluindo aluguel, bem como o custo
+    Custos totais do estúdio. Inclui a renda, bem como o custo
     de manutenção do equipamento (para servidores, por exemplo)
   TOOLTIP_MARKETING_COST: |
     Custos das campanhas de marketing em curso
   TOOLTIP_SALARY_COST: |
-    Salário de cada empregado
+    Salário de cada funcionário
   TOOLTIP_STEAM_MODS: |
-    Steam workshop
+    Oficina do Steam
   TOOLTIP_HUMANRESOURCE: |
     Atribua um gestor de recursos humanos para gerir os horários
-    e aumentos salariais dos seus empregados
+    e aumentos salariais dos seus funcionários
   TOOLTIP_GAME_OF_THE_YEAR: |
-    Todos os anos, um novo jogo é promovido Jogo do Ano
+    Todos os anos, um novo jogo é eleito Jogo do Ano.
   TOOLTIP_DESK_REPLACE: |
-    Substituir secretárias de escritório e atualizar computadores
+    Substituir secretárias e atualizar computadores
   TOOLTIP_POSTMORTEM_RED_ZONE: |
-    Os relatórios de jogos ajudaram você a refinar a zona azul.
+    Os relatórios de jogos ajudaram-no a refinar a zona azul.
     Ao sair da zona azul,
-    você corre o risco de fazer um jogo desequilibrado e de receber críticas negativas
+    corre o risco de fazer um jogo desequilibrado e de receber críticas negativas.
 
   # Showd when game is loading
   LOADING_SCREEN_TIP_0: >
-    Sua empresa é secretamente classificada com base na qualidade dos jogos que você produziu nos últimos quatro anos
+    A sua empresa é avaliada secretamente com base na qualidade dos jogos que produziu nos últimos quatro anos.
   LOADING_SCREEN_TIP_1: >
-    Funcionários perfeitos podem se candidatar espontaneamente para fortalecer suas equipes de produção
+    Funcionários perfeitos podem candidatar-se espontaneamente para reforçar as suas equipas de produção.
   LOADING_SCREEN_TIP_2: >
-    Esta tela de carregamento só está lá para fazer você esperar, na verdade é um sleep(random(0, 50)) que está fazendo loop
+    Este ecrã de carregamento só está aqui para o fazer esperar. Na verdade, é um sleep(random(0, 50)) em loop.
   LOADING_SCREEN_TIP_3: >
-    Descobrir um novo género de jogo dá-lhe uma vantagem considerável sobre a concorrência
+    Descobrir um novo género de jogo dá-lhe uma vantagem considerável sobre a concorrência.
   LOADING_SCREEN_TIP_4: >
-    Produzir jogos com seus concorrentes é a melhor maneira de se tornar famoso
+    Produzir jogos com os seus concorrentes é a melhor forma de se tornar famoso.
   LOADING_SCREEN_TIP_5: >
-    Você pode organizar convenções em seus próprios prédios, mas é melhor espaçá-las com um ano de intervalo.
+    Pode organizar convenções nos seus próprios edifícios, mas é melhor espaçá-las com um ano de intervalo.
   LOADING_SCREEN_TIP_6: >
-    O departamento de vendas ruins está sempre certo
+    O departamento das más vendas tem sempre razão.
   LOADING_SCREEN_TIP_7: >
-    Você precisa de servidores para hospedar jogos online, eles são mais baratos, mas os jogadores têm que pagar mensalmente para continuar jogando-os
+    Precisa de servidores para alojar jogos online. Estes são mais baratos, mas os jogadores têm de pagar mensalmente para continuar a jogar.
   LOADING_SCREEN_TIP_8: >
-    Einstein, nossa mascote, ladrou 65,13 vezes durante o desenvolvimento do City Game Studio
+    O Einstein, a nossa mascote, ladrou 65,13 vezes durante o desenvolvimento do City Game Studio.
   LOADING_SCREEN_TIP_9: >
-    12654 canções de Natal foram tocadas durante o desenvolvimento do City Game Studio
+    Foram tocadas 12 654 canções de Natal durante o desenvolvimento do City Game Studio.
   LOADING_SCREEN_TIP_10: >
-    Dar uma olhada nas quotas de mercado é bom, mas você também tem que cuidar da quantidade de jogos publicados em uma plataforma
+    Espreitar as quotas de mercado é bom, mas também tem de ter em conta a quantidade de jogos publicados numa plataforma.
   LOADING_SCREEN_TIP_11: >
-    Você quer ajudar a traduzir o City Game Studio? https://discord.gg/citygamestudio
+    Quer ajudar a traduzir o City Game Studio? Junte-se ao nosso Discord: https://discord.gg/citygamestudio
   LOADING_SCREEN_TIP_12: >
-    Quando as luzes dos seus servidores ficam vermelhas, significa que estão sobrecarregadas.
+    Quando as luzes dos seus servidores ficam vermelhas, significa que estão sobrecarregados.
   LOADING_SCREEN_TIP_13: >
     Não se esqueça de fazer uma pausa para café... Ah, a máquina de café está avariada outra vez.
   LOADING_SCREEN_TIP_14: >
     Crunchtime não é uma marca de cereais, mas é uma prática de gestão generalizada.
   LOADING_SCREEN_TIP_15: >
-    Lançar um novo jogo é a melhor maneira de ganhar dinheiro
+    Lançar um novo jogo é a melhor forma de ganhar dinheiro.
   LOADING_SCREEN_TIP_16: >
-    Pós-mortems permitem-te aprender mais sobre os jogos que lançaste
+    Os post-mortems permitem-lhe aprender mais sobre os jogos que lançou.
   LOADING_SCREEN_TIP_17: >
-    De acordo com um estudo recente, quase 1 em cada 625.3 cães ladra quando chove, e os outros gozam com isso.
+    De acordo com um estudo recente, quase 1 em cada 625,3 cães ladra quando chove, e os outros gozam com ele.
   LOADING_SCREEN_TIP_18: >
-    Não confie em tudo o que você pode ler nas telas de carregamento
+    Não confie em tudo o que lê nos ecrãs de carregamento.
   LOADING_SCREEN_TIP_19: >
-    Adotar um gato adiciona um pequeno bônus aos seus estúdios.
+    Adotar um gato adiciona um pequeno bónus aos seus estúdios.
   LOADING_SCREEN_TIP_20: >
-    Se o seu estúdio tem um nível de habilidade desigual, ele pode afetar a qualidade geral de um jogo.
+    Se o seu estúdio tiver um nível de competências desigual, isso pode afetar a qualidade geral de um jogo.
   LOADING_SCREEN_TIP_21: >
-    Prima F1 para abrir a consola dentro do jogo
+    Prima F1 para abrir a consola do jogo.
 
   GAME_UPDATE: Atualização do jogo
-  GAMEENGINE: Motores de jogos
-  GAMEEDITION_SUBMIT: Publicar ofertas de jogo
+  GAMEENGINE: Motores de jogo
+  GAMEEDITION_SUBMIT: Emitir ofertas de publicação
   GAMEEDITION_RECEIVE: Receber ofertas de publicação
   WORLDMAP: Mapa da cidade
   MARKETING_CAMPAIGN_MAGAZINE: Campanha publicitária na imprensa
@@ -3044,29 +3002,29 @@ pt:
   FURNITURES_COMMON_BUY: Compra de móveis
   COPY_STUDIO_LAYOUT: Copiar a disposição do estúdio
   EMPLOYEES_HIRE: Contratar pessoal
-  STUDIO_RENT: Alugar um apartamento estúdio
-  STUDIO_BUILD: Construindo um estúdio
+  STUDIO_RENT: Arrendar um estúdio
+  STUDIO_BUILD: Construir um estúdio
   CONVENTION_ORGANIZE: Organizar uma convenção
-  CONVENTION_PARTICIPATE: Participar de uma convenção
-  STUDIO_CUSTOMIZE: Renovar seus estúdios
+  CONVENTION_PARTICIPATE: Participar numa convenção
+  STUDIO_CUSTOMIZE: Renovar os seus estúdios
   FURNITURES_SERVERS_BUY: Comprar servidores
   GAME_ONLINE: Publicar jogos online
   DIGITAL_STORE: Loja digital
   POSTMORTEM: Relatório do jogo
   NEW_GAME: Novo jogo
   TARGETTED_AUDIENCE: Público-alvo
-  STORY: História da empresa
-  USERINTERFACE: Interface de usuário
+  STORY: História
+  USERINTERFACE: Interface do utilizador
   NETWORK: Rede
   MODDING: Modding
-  CUTSCENES: Cenas cortadas
+  CUTSCENES: Cutscenes
   TUTORIEL: Tutoriais
   MARKETING_CAMPAIGN_SOCIALNETWORK: Campanha de publicidade direcionada
   MARKETING_CAMPAIGN_MAILINGLIST: Campanha de publicidade por e-mail
-  GAMEPORT: Portar um jogo
-  UNLOCK_GAMEGENRE: Desbloquear gênero de jogo
+  GAMEPORT: Converter um jogo
+  UNLOCK_GAMEGENRE: Desbloquear género de jogo
   UNLOCK_HUMANRESOURCE: Recursos humanos
-  UNLOCK_GAME_OF_THE_YEAR: Jogo do ano
+  UNLOCK_GAME_OF_THE_YEAR: Jogo do Ano
   UNLOCK_CLOUD_SERVER: Computação em nuvem
   REMASTER_AND_REMAKE: Remake & Remaster
   TOOLTIP_MARK_SPAM: |
