@@ -3043,4 +3043,17 @@ en:
   TOOLTIP_FRANCHISE_FATIGUE: |
     Tells you when a franchise is ready for a new game.
     The closer the fatigue is to 0, the more ready the franchise is for a new game.
-    The higher the fatigue, the longer you have to wait before releasing a new game (ports are not affected by fatigue).
+    The higher the fatigue, the longer you have to wait before releasing a new game
+    (ports are not affected by fatigue).
+  TOOLTIP_MARK_SPAM: |
+    Marks this type of email as spam.
+    For example, if you mark the email announcing salary raises as spam,
+    the next email on the same topic will automatically go to spam.
+
+    No more interruptions mid-game
+  TOOLTIP_MARK_UNSPAM: |
+    Marks this type of email as not spam.
+
+    Emails of this type will no longer be hidden in spam.
+  TOOLTIP_RESTORE: |
+    Restores a message that has been deleted.

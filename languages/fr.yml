@@ -3072,4 +3072,17 @@ fr:
   TOOLTIP_FRANCHISE_FATIGUE: |
     Permet de savoir quand une franchise est prête à accueillir un nouveau jeu.
     Plus la fatigue est proche de 0, plus la franchise est prête à accueillir un nouveau jeu.
-    Plus la fatigue est élevée, plus il faut attendre avant de publier un nouveau jeu (les ports ne sont pas concernés par la fatigue).
+    Plus la fatigue est élevée, plus il faut attendre avant de publier un nouveau jeu
+    (les ports ne sont pas concernés par la fatigue).
+  TOOLTIP_MARK_SPAM: |
+    Marque ce type d'email comme indésirable.
+    Par exemple, si vous marquez comme indésirable l'email qui vous annonce les augmentations de salaire,
+    le prochain email sur le même sujet ira automatiquement dans les indésirables.
+
+    Fini les coupures en plein jeu
+  TOOLTIP_MARK_UNSPAM: |
+    Marque ce type d'email comme normal.
+
+    Les emails de ce type ne seront plus cachés dans les indésirables.
+  TOOLTIP_RESTORE: |
+    Permet de restaurer un message qui a été supprimé.

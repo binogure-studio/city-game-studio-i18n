@@ -51,7 +51,7 @@ pt-br:
   BUTTON_RESTORE: Restaurar
   BUTTON_DELETE: Deletar
   BUTTON_DELETE_ALL: Deletar tudo
-  BUTTON_SPAM: Spam
+  BUTTON_SPAM: Marcar como spam
   BUTTON_UNSPAM: Não é spam
   BUTTON_HOLIDAY: Dar folga ao estúdio
   BUTTON_HOLIDAY_SOLO: Dar folga
@@ -3065,3 +3065,15 @@ pt-br:
   UNLOCK_GAME_OF_THE_YEAR: Jogo do ano
   UNLOCK_CLOUD_SERVER: Computação em nuvem
   REMASTER_AND_REMAKE: Remake & Remaster
+  TOOLTIP_MARK_SPAM: |
+    Marca este tipo de e-mail como spam.
+    Por exemplo, se você marcar como spam o e-mail que anuncia os aumentos salariais,
+    o próximo e-mail sobre o mesmo assunto irá automaticamente para o spam.
+
+    Chega de interrupções no meio do jogo
+  TOOLTIP_MARK_UNSPAM: |
+    Marca este tipo de e-mail como não spam.
+
+    Os e-mails deste tipo não serão mais escondidos no spam.
+  TOOLTIP_RESTORE: |
+    Permite restaurar uma mensagem que foi excluída.

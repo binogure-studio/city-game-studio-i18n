@@ -51,8 +51,8 @@ uk:
   BUTTON_RESTORE: Вiдновити
   BUTTON_DELETE: Видалити
   BUTTON_DELETE_ALL: Видалити все
-  BUTTON_SPAM: СПАМ
-  BUTTON_UNSPAM: Не СПАМ
+  BUTTON_SPAM: Позначити як спам
+  BUTTON_UNSPAM: Не спам
   BUTTON_HOLIDAY: Вiдправити студiю на вiдпустку
   BUTTON_HOLIDAY_SOLO: Вiдправити на вiдпустку
   BUTTON_MODS: Моди
@@ -3069,3 +3069,15 @@ uk:
   UNLOCK_GAME_OF_THE_YEAR: Гра року
   UNLOCK_CLOUD_SERVER: Хмарнi обчислення
   REMASTER_AND_REMAKE: Ремейк i ремастер
+  TOOLTIP_MARK_SPAM: |
+    Позначає цей тип листiв як спам.
+    Наприклад, якщо ви позначите як спам лист про пiдвищення зарплат,
+    наступний лист на ту саму тему автоматично потрапить у спам.
+
+    Бiльше жодних перерв посеред гри
+  TOOLTIP_MARK_UNSPAM: |
+    Позначає цей тип листiв як не спам.
+
+    Листи цього типу бiльше не ховатимуться в спамi.
+  TOOLTIP_RESTORE: |
+    Дозволяє вiдновити видалене повiдомлення.

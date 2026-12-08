@@ -48,10 +48,10 @@ tr:
   BUTTON_RENT: Kira
   BUTTON_CONFIRM: Onayla
   BUTTON_BANKRUPTCY: İflas
-  BUTTON_RESTORE: Restore et
+  BUTTON_RESTORE: Geri yükle
   BUTTON_DELETE: Sil
   BUTTON_DELETE_ALL: Hepsini sil
-  BUTTON_SPAM: Spam
+  BUTTON_SPAM: Spam olarak işaretle
   BUTTON_UNSPAM: Spam değil
   BUTTON_HOLIDAY: Stüdyoyu tatile gönder
   BUTTON_HOLIDAY_SOLO: Tatile gönder
@@ -3027,3 +3027,15 @@ tr:
   UNLOCK_GAME_OF_THE_YEAR: Yılın oyunu
   UNLOCK_CLOUD_SERVER: Bulut bilişim
   REMASTER_AND_REMAKE: Yeniden Yapım ve Yeniden Yapım
+  TOOLTIP_MARK_SPAM: |
+    Bu tür e-postaları spam olarak işaretler.
+    Örneğin maaş zamlarını bildiren e-postayı spam olarak işaretlerseniz,
+    aynı konudaki bir sonraki e-posta otomatik olarak spam klasörüne gider.
+
+    Artık oyun ortasında kesinti yok
+  TOOLTIP_MARK_UNSPAM: |
+    Bu tür e-postaları spam değil olarak işaretler.
+
+    Bu türdeki e-postalar artık spam klasöründe gizlenmeyecek.
+  TOOLTIP_RESTORE: |
+    Silinmiş bir mesajı geri yüklemenizi sağlar.
