@@ -89,6 +89,7 @@ pl:
   BUTTON_CANCEL_GAMEPORT: Anuluj port gry
   BUTTON_CANCEL_FEATURE: Anuluj funkcjonalność
   BUTTON_CANCEL_GAMEENGINE: Anuluj silnik gry
+  BUTTON_ADD_FEATURES: Dodaj funkcje
   BUTTON_CANCEL_GAMEUPDATE: Anuluj darmową aktualizację
   BUTTON_CANCEL_DLC: Anuluj płatną aktualizację
   BUTTON_UNASSIGN: Anuluj przypisanie
@@ -411,6 +412,8 @@ pl:
   LABEL_STUDIO_DIRECTOR_REVIEW: Zobacz recenzje prasowe gier dyrektorów
   LABEL_STUDIO_DIRECTOR: Dyrektor Studia
   LABEL_STUDIO_DIRECTOR_CUT: Udział w zysku dyrektorów studia
+  LABEL_STUDIO_DIRECTOR_SHOULD_DO: Co ma robić ten dyrektor?
+  LABEL_STUDIO_DIRECTOR_SHOULD_DO_TURN_OFF: Wyłącz wszystko, czym chcesz zajmować się samodzielnie
   TOOLTIP_STUDIO_DIRECTOR: |
     Dyrektor studia może samodzielnie tworzyć gry i aktualizować je.
     Przydziel mu tyle studiów, ile chcesz, aby mógł tworzyć gry i zarządzać aktualizacjami.
@@ -480,8 +483,8 @@ pl:
     
     Wyłączenie tej opcji pozwala na posiadanie
     większej liczby biurek w studiu kosztem szczęścia.
-  LABEL_REWORK_LEGACY_CODE: |
-    Przepisanie silnika gry.
+  LABEL_REWORK_LEGACY_CODE_TITLE: Przepisanie silnika gry.
+  LABEL_REWORK_LEGACY_CODE_DESCRIPTION: |
     Przepisanie silnika gry usuwa karę za starszy kod, choć kosztuje nieco więcej niż zupełnie nowy silnik gry.
   TOOLTIP_TWITCH_BUTTON: |
     Rozpocznij ankietę na Twitchu.
@@ -1402,6 +1405,7 @@ pl:
   LABEL_REVIEW_GAMEENGINE_GOOD: >
     Potrafili w pełni wykorzystać możliwości konsoli
   LABEL_GAME_ENGINE: Silnik gry
+  LABEL_NEW_GAME_ENGINE: Nowy silnik gry
   LABEL_FEATURE_LIST: Lista funkcji
   LABEL_DESIGN_CAPACITY: Punkty projektowania na tydzień
   LABEL_DEVELOPMENT_CAPACITY: Punkty programowania na tydzień
@@ -1416,6 +1420,10 @@ pl:
   LABEL_FOSS: Wolne i otwarte oprogramowanie
   LABEL_PROPRIETARY: Zamknięte
   LABEL_OWNER: Wewnętrzne
+  LABEL_GAME_ENGINE_LICENSE: Kto może używać tego silnika?
+  LABEL_GAME_ENGINE_LICENSE_INTERNAL_DESCRIPTION: Tylko ty. Konkurencja nie zyskuje przewagi.
+  LABEL_GAME_ENGINE_LICENSE_PROPRIETARY_DESCRIPTION: Każdy, kto kupi licencję. Ty zarabiasz na tantiemach.
+  LABEL_GAME_ENGINE_LICENSE_FOSS_DESCRIPTION: Wszyscy, za darmo. Społeczność pomaga go ulepszać.
   LABEL_PLATFORM_GPU_CAPABILITY: Możliwości graficzne
   LABEL_PLATFORM_CPU_CAPABILITY: Możliwości obliczeniowe
   LABEL_PLATFORM_GPU_COSTS: Koszty graficzne

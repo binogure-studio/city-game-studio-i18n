@@ -89,6 +89,7 @@ ru:
   BUTTON_CANCEL_GAMEPORT: Отменить портирование игры
   BUTTON_CANCEL_FEATURE: Отменить функцию
   BUTTON_CANCEL_GAMEENGINE: Отменить игровой движок
+  BUTTON_ADD_FEATURES: Добавить функции
   BUTTON_CANCEL_GAMEUPDATE: Отменить бесплатное обновление
   BUTTON_CANCEL_DLC: Отменить платное обновление
   BUTTON_UNASSIGN: Отменить назначение
@@ -398,6 +399,8 @@ ru:
   LABEL_STUDIO_DIRECTOR_REVIEW: Показывать оценки прессы для игр директоров
   LABEL_STUDIO_DIRECTOR: Директор студии
   LABEL_STUDIO_DIRECTOR_CUT: Доля прибыли директоров студий
+  LABEL_STUDIO_DIRECTOR_SHOULD_DO: Чем должен заниматься этот директор?
+  LABEL_STUDIO_DIRECTOR_SHOULD_DO_TURN_OFF: Отключите всё, что хотите делать сами
   TOOLTIP_STUDIO_DIRECTOR: |
     Директор студии может разрабатывать игры и обновлять их автономно.
     Назначьте ему столько студий, сколько хотите, чтобы он мог создавать игры и управлять обновлениями.
@@ -467,8 +470,8 @@ ru:
     
     Отключение этой опции позволит вам иметь больше столов
     в студии за счет счастья.
-  LABEL_REWORK_LEGACY_CODE: |
-    Переписать игровой движок.
+  LABEL_REWORK_LEGACY_CODE_TITLE: Переписать игровой движок.
+  LABEL_REWORK_LEGACY_CODE_DESCRIPTION: |
     Переписывание игрового движка избавляет от штрафа за устаревший код, хотя и обходится несколько дороже, чем создание совершенно нового игрового движка.
   TOOLTIP_TWITCH_BUTTON: |
     Запустить опрос на Twitch.
@@ -1375,6 +1378,7 @@ ru:
   LABEL_REVIEW_GAMEENGINE_GOOD: >
     Они смогли получить максимальную отдачу от консоли
   LABEL_GAME_ENGINE: Игровой движок
+  LABEL_NEW_GAME_ENGINE: Новый игровой движок
   LABEL_FEATURE_LIST: Список функций
   LABEL_DESIGN_CAPACITY: Очки дизайна в неделю
   LABEL_DEVELOPMENT_CAPACITY: Очки разработки в неделю
@@ -1389,6 +1393,10 @@ ru:
   LABEL_FOSS: Свободное ПО с открытым исходным кодом
   LABEL_PROPRIETARY: Проприетарный
   LABEL_OWNER: Внутренний
+  LABEL_GAME_ENGINE_LICENSE: Кто может использовать этот движок?
+  LABEL_GAME_ENGINE_LICENSE_INTERNAL_DESCRIPTION: Только вы. Конкуренты не получат преимущества.
+  LABEL_GAME_ENGINE_LICENSE_PROPRIETARY_DESCRIPTION: Все, кто купит лицензию. Вы получаете роялти.
+  LABEL_GAME_ENGINE_LICENSE_FOSS_DESCRIPTION: Все, бесплатно. Сообщество помогает его улучшать.
   LABEL_PLATFORM_GPU_CAPABILITY: Графические возможности
   LABEL_PLATFORM_CPU_CAPABILITY: Вычислительные возможности
   LABEL_PLATFORM_GPU_COSTS: Расходы на графическую часть

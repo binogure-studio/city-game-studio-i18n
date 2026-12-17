@@ -89,6 +89,7 @@ en:
   BUTTON_CANCEL_GAMEPORT: Cancel the game port
   BUTTON_CANCEL_FEATURE: Cancel functionality
   BUTTON_CANCEL_GAMEENGINE: Cancel game engine
+  BUTTON_ADD_FEATURES: Add features
   BUTTON_CANCEL_GAMEUPDATE: Cancel free update
   BUTTON_CANCEL_DLC: Cancel paid update
   BUTTON_UNASSIGN: Unassign
@@ -397,6 +398,8 @@ en:
   LABEL_STUDIO_DIRECTOR_REVIEW: Show press ratings for director's games
   LABEL_STUDIO_DIRECTOR: Studio Director
   LABEL_STUDIO_DIRECTOR_CUT: Studio directors' share
+  LABEL_STUDIO_DIRECTOR_SHOULD_DO: What should this director do?
+  LABEL_STUDIO_DIRECTOR_SHOULD_DO_TURN_OFF: Turn off anything you want to keep for yourself
   TOOLTIP_STUDIO_DIRECTOR: |
     A studio director can develop games and update them autonomously.
     Assign as many studios as you want so they can create games and handle updates.
@@ -466,8 +469,8 @@ en:
     
     Deactivating this option allows you to have more
     desks in the studio at the expense of happiness.
-  LABEL_REWORK_LEGACY_CODE: |
-    Rewrite the game engine.
+  LABEL_REWORK_LEGACY_CODE_TITLE: Rewrite the game engine.
+  LABEL_REWORK_LEGACY_CODE_DESCRIPTION: |
     Re-writing the game engine removes the penalty for legacy code, although it does cost a little more than a brand new game engine.
   TOOLTIP_TWITCH_BUTTON: |
     Start a poll on twitch.
@@ -1366,6 +1369,7 @@ en:
   LABEL_REVIEW_GAMEENGINE_GOOD: >
     They were able to get the most out of the console    
   LABEL_GAME_ENGINE: Game engine
+  LABEL_NEW_GAME_ENGINE: New game engine
   LABEL_FEATURE_LIST: Feature list
   LABEL_DESIGN_CAPACITY: Design points produced per week
   LABEL_DEVELOPMENT_CAPACITY: Development points produced per week
@@ -1380,6 +1384,10 @@ en:
   LABEL_FOSS: Free and Open Source Software
   LABEL_PROPRIETARY: Proprietary
   LABEL_OWNER: Internal
+  LABEL_GAME_ENGINE_LICENSE: Who can use this engine?
+  LABEL_GAME_ENGINE_LICENSE_INTERNAL_DESCRIPTION: Only you. Competitors don't get an advantage.
+  LABEL_GAME_ENGINE_LICENSE_PROPRIETARY_DESCRIPTION: Anyone who buys a license. You earn royalties.
+  LABEL_GAME_ENGINE_LICENSE_FOSS_DESCRIPTION: Everyone, for free. A community helps improve it.
   LABEL_PLATFORM_GPU_CAPABILITY: Graphics capabilities
   LABEL_PLATFORM_CPU_CAPABILITY: Compute capabilities
   LABEL_PLATFORM_GPU_COSTS: Graphics costs

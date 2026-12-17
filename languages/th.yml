@@ -89,6 +89,7 @@ th:
   BUTTON_CANCEL_GAMEPORT: ยกเลิกพอร์ตเกม
   BUTTON_CANCEL_FEATURE: ยกเลิกการทำงาน
   BUTTON_CANCEL_GAMEENGINE: ยกเลิกเอ็นจิ้นเกม
+  BUTTON_ADD_FEATURES: เพิ่มฟีเจอร์
   BUTTON_CANCEL_GAMEUPDATE: ยกเลิกการอัพเดทฟรี
   BUTTON_CANCEL_DLC: ยกเลิกการอัปเดตที่ชำระเงิน
   BUTTON_UNASSIGN: ยกเลิกการมอบหมายงาน
@@ -408,6 +409,8 @@ th:
   LABEL_STUDIO_DIRECTOR_REVIEW: Show press ratings for director's games
   LABEL_STUDIO_DIRECTOR: Studio Director
   LABEL_STUDIO_DIRECTOR_CUT: Studio directors' profit share
+  LABEL_STUDIO_DIRECTOR_SHOULD_DO: ผู้อำนวยการคนนี้ควรทำอะไร?
+  LABEL_STUDIO_DIRECTOR_SHOULD_DO_TURN_OFF: ปิดสิ่งที่คุณต้องการทำเอง
   TOOLTIP_STUDIO_DIRECTOR: |
     A studio director can develop games and update them autonomously.
     Assign as many studios as you want so they can create games and handle updates.
@@ -477,8 +480,8 @@ th:
     
     Deactivating this option allows you to have more
     desks in the studio at the expense of happiness.
-  LABEL_REWORK_LEGACY_CODE: |
-    Rewrite the game engine.
+  LABEL_REWORK_LEGACY_CODE_TITLE: Rewrite the game engine.
+  LABEL_REWORK_LEGACY_CODE_DESCRIPTION: |
     Re-writing the game engine removes the penalty for legacy code, although it does cost a little more than a brand new game engine.
   TOOLTIP_TWITCH_BUTTON: |
     Start a poll on twitch.
@@ -1380,6 +1383,7 @@ th:
   LABEL_REVIEW_GAMEENGINE_GOOD: >
     พวกเขาสามารถใช้ประโยชน์สูงสุดจากคอนโซลได้  
   LABEL_GAME_ENGINE: เกมเอนจิ้น
+  LABEL_NEW_GAME_ENGINE: เกมเอนจิ้นใหม่
   LABEL_FEATURE_LIST: รายการฟีเจอร์
   LABEL_DESIGN_CAPACITY: Design points produced per week
   LABEL_DEVELOPMENT_CAPACITY: Development points produced per week
@@ -1394,6 +1398,10 @@ th:
   LABEL_FOSS: ซอฟต์แวร์โอเพ่นซอร์สและฟรี
   LABEL_PROPRIETARY: จดทะเบียน
   LABEL_OWNER: ภายใน
+  LABEL_GAME_ENGINE_LICENSE: ใครใช้เอนจิ้นนี้ได้บ้าง?
+  LABEL_GAME_ENGINE_LICENSE_INTERNAL_DESCRIPTION: คุณเท่านั้น คู่แข่งจะไม่ได้เปรียบ
+  LABEL_GAME_ENGINE_LICENSE_PROPRIETARY_DESCRIPTION: ทุกคนที่ซื้อใบอนุญาต คุณจะได้รับค่าลิขสิทธิ์
+  LABEL_GAME_ENGINE_LICENSE_FOSS_DESCRIPTION: ทุกคนใช้ได้ฟรี ชุมชนจะช่วยปรับปรุงเอนจิ้น
   LABEL_PLATFORM_GPU_CAPABILITY: Graphic capabilities
   LABEL_PLATFORM_CPU_CAPABILITY: Compute capabilities
   LABEL_PLATFORM_GPU_COSTS: Graphic costs

@@ -89,6 +89,7 @@ uk:
   BUTTON_CANCEL_GAMEPORT: Скасувати порт
   BUTTON_CANCEL_FEATURE: Скасувати функцiональнiсть
   BUTTON_CANCEL_GAMEENGINE: Скасувати рушiй
+  BUTTON_ADD_FEATURES: Додати можливостi
   BUTTON_CANCEL_GAMEUPDATE: Скасувати оновлення
   BUTTON_CANCEL_DLC: Скасувати DLC
   BUTTON_UNASSIGN: Зняти з посади
@@ -411,6 +412,8 @@ uk:
   LABEL_STUDIO_DIRECTOR_REVIEW: Переглянути оцінки преси ігор директорів
   LABEL_STUDIO_DIRECTOR: Директор Студiï
   LABEL_STUDIO_DIRECTOR_CUT: Частка прибутку директорів студiï
+  LABEL_STUDIO_DIRECTOR_SHOULD_DO: Що має робити цей директор?
+  LABEL_STUDIO_DIRECTOR_SHOULD_DO_TURN_OFF: Вимкнiть усе, що хочете робити самi
   TOOLTIP_STUDIO_DIRECTOR: |
     Директор студiï може розробляти iгри та оновлювати ïх автономно.
     Призначте йому стiльки студiй, скiльки хочете, щоб вiн мiг створювати iгри та керувати оновленнями.
@@ -480,8 +483,8 @@ uk:
     
     Вимкнення цiєï опцiï дозволяє мати бiльше столiв у
     студiï за рахунок щастя.
-  LABEL_REWORK_LEGACY_CODE: |
-    Переписати рушiй гри.
+  LABEL_REWORK_LEGACY_CODE_TITLE: Переписати рушiй гри.
+  LABEL_REWORK_LEGACY_CODE_DESCRIPTION: |
     Переписування iгрового рушiя усуває штраф за застарiлий код, хоча це коштує трохи дорожче, нiж абсолютно новий iгровий рушiй.
   TOOLTIP_TWITCH_BUTTON: |
     Запустiть опитування на twitch.
@@ -1387,6 +1390,7 @@ uk:
   LABEL_REVIEW_GAMEENGINE_GOOD: >
     Вони змогли отримати максимальну вигоду вiд консолi
   LABEL_GAME_ENGINE: iгровий двигун
+  LABEL_NEW_GAME_ENGINE: Новий iгровий двигун
   LABEL_FEATURE_LIST: Список можливостей
   LABEL_DESIGN_CAPACITY: Кiлькiсть балiв за розробку на тиждень
   LABEL_DEVELOPMENT_CAPACITY: Кiлькiсть балiв за розробку на тиждень
@@ -1401,6 +1405,10 @@ uk:
   LABEL_FOSS: Вiдкритий вихiдний код
   LABEL_PROPRIETARY: Власний з можливiстю продажу
   LABEL_OWNER: Власний
+  LABEL_GAME_ENGINE_LICENSE: Хто може користуватися цим двигуном?
+  LABEL_GAME_ENGINE_LICENSE_INTERNAL_DESCRIPTION: Лише ви. Конкуренти не отримають переваги.
+  LABEL_GAME_ENGINE_LICENSE_PROPRIETARY_DESCRIPTION: Усi, хто купить лiцензiю. Ви отримуєте вiдрахування.
+  LABEL_GAME_ENGINE_LICENSE_FOSS_DESCRIPTION: Усi, безкоштовно. Спiльнота допомагає його покращувати.
   LABEL_PLATFORM_GPU_CAPABILITY: Графiчнi можливостi
   LABEL_PLATFORM_CPU_CAPABILITY: Обчислювальнi можливостi
   LABEL_PLATFORM_GPU_COSTS: Витрати на графiчну частину

@@ -89,6 +89,7 @@ de:
   BUTTON_CANCEL_GAMEPORT: Portierung abbrechen
   BUTTON_CANCEL_FEATURE: Funktion abbrechen
   BUTTON_CANCEL_GAMEENGINE: Spiel-Engine abbrechen
+  BUTTON_ADD_FEATURES: Funktionen hinzufügen
   BUTTON_CANCEL_GAMEUPDATE: Kostenloses Update abbrechen
   BUTTON_CANCEL_DLC: Bezahltes Update abbrechen
   BUTTON_UNASSIGN: Zuweisung aufheben
@@ -399,6 +400,8 @@ de:
   LABEL_STUDIO_DIRECTOR_REVIEW: Pressebewertungen für Spiele der Studiodirektoren anzeigen
   LABEL_STUDIO_DIRECTOR: Studiodirektor
   LABEL_STUDIO_DIRECTOR_CUT: Gewinnbeteiligung der Studiodirektoren
+  LABEL_STUDIO_DIRECTOR_SHOULD_DO: Was soll dieser Direktor tun?
+  LABEL_STUDIO_DIRECTOR_SHOULD_DO_TURN_OFF: Deaktivieren Sie alles, was Sie selbst übernehmen möchten
   TOOLTIP_STUDIO_DIRECTOR: |
     Ein Studiodirektor kann Spiele entwickeln und autonom aktualisieren.
     Weisen Sie ihm so viele Studios zu, wie Sie möchten, damit er Spiele entwickeln und Updates verwalten kann.
@@ -468,8 +471,8 @@ de:
 
     Wenn Sie diese Option deaktivieren, können Sie mehr Schreibtische
     im Studio auf Kosten der Zufriedenheit haben.
-  LABEL_REWORK_LEGACY_CODE: |
-    Schreiben Sie die Spiel-Engine neu.
+  LABEL_REWORK_LEGACY_CODE_TITLE: Schreiben Sie die Spiel-Engine neu.
+  LABEL_REWORK_LEGACY_CODE_DESCRIPTION: |
     Durch das Neuschreiben der Spiel-Engine wird der Nachteil des veralteten Codes beseitigt, obwohl es etwas mehr kostet als eine neue Spiel-Engine.
   TOOLTIP_TWITCH_BUTTON: |
     Starten Sie eine Umfrage auf Twitch.
@@ -1386,6 +1389,7 @@ de:
   LABEL_REVIEW_GAMEENGINE_GOOD: >
     Sie konnten das Beste aus der Konsole herausholen
   LABEL_GAME_ENGINE: Spiel-Engine
+  LABEL_NEW_GAME_ENGINE: Neue Spiel-Engine
   LABEL_FEATURE_LIST: Liste der Funktionen
   LABEL_DESIGN_CAPACITY: Pro Woche produzierte Designpunkte
   LABEL_DEVELOPMENT_CAPACITY: Pro Woche produzierte Entwicklungspunkte
@@ -1400,6 +1404,10 @@ de:
   LABEL_FOSS: Freie und Open-Source-Software
   LABEL_PROPRIETARY: Proprietär
   LABEL_OWNER: Intern
+  LABEL_GAME_ENGINE_LICENSE: Wer darf diese Engine nutzen?
+  LABEL_GAME_ENGINE_LICENSE_INTERNAL_DESCRIPTION: Nur Sie. Konkurrenten haben keinen Vorteil davon.
+  LABEL_GAME_ENGINE_LICENSE_PROPRIETARY_DESCRIPTION: Jeder, der eine Lizenz kauft. Sie erhalten Lizenzgebühren.
+  LABEL_GAME_ENGINE_LICENSE_FOSS_DESCRIPTION: Alle, kostenlos. Eine Community hilft, sie zu verbessern.
   LABEL_PLATFORM_GPU_CAPABILITY: Grafikleistung
   LABEL_PLATFORM_CPU_CAPABILITY: Prozessorleistung
   LABEL_PLATFORM_GPU_COSTS: Grafikbedarf

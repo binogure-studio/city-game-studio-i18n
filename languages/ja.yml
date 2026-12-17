@@ -89,6 +89,7 @@ ja:
   BUTTON_CANCEL_GAMEPORT: ゲームの移植をキャンセル
   BUTTON_CANCEL_FEATURE: 機能をキャンセル
   BUTTON_CANCEL_GAMEENGINE: エンジンの開発をキャンセル
+  BUTTON_ADD_FEATURES: 機能を追加
   BUTTON_CANCEL_GAMEUPDATE: 無料アップデートをキャンセル
   BUTTON_CANCEL_DLC: 有料アップデートをキャンセル
   BUTTON_UNASSIGN: 割り当て解除
@@ -408,6 +409,8 @@ ja:
   LABEL_STUDIO_DIRECTOR_REVIEW: ディレクターのゲームのプレス評価を表示
   LABEL_STUDIO_DIRECTOR: スタジオディレクター
   LABEL_STUDIO_DIRECTOR_CUT: スタジオディレクターの取り分
+  LABEL_STUDIO_DIRECTOR_SHOULD_DO: このディレクターに何を任せますか？
+  LABEL_STUDIO_DIRECTOR_SHOULD_DO_TURN_OFF: 自分で行いたい作業は無効にしてください
   TOOLTIP_STUDIO_DIRECTOR: |
     スタジオディレクターは、ゲームを開発し、
     自律的に更新を行うことができます。好きなだけスタジオを割り当てて、
@@ -476,8 +479,8 @@ ja:
     スタジオの幸福度を可能な限り100％に近づけます。
 
     このオプションを無効にすると、幸福度を犠牲にしてスタジオの机を増やすことができます。
-  LABEL_REWORK_LEGACY_CODE: |
-    ゲームエンジンを書き直す。
+  LABEL_REWORK_LEGACY_CODE_TITLE: ゲームエンジンを書き直す。
+  LABEL_REWORK_LEGACY_CODE_DESCRIPTION: |
     ゲームエンジンを書き直すことで、レガシーコードのペナルティがなくなりますが、新しいゲームエンジンを作るよりも少し費用がかかります。
   TOOLTIP_TWITCH_BUTTON: |
     Twitchで投票を開始します。
@@ -1377,6 +1380,7 @@ ja:
   LABEL_REVIEW_GAMEENGINE_GOOD: >
     ゲーム機の性能を最大限に引き出すことができました。
   LABEL_GAME_ENGINE: ゲームエンジン
+  LABEL_NEW_GAME_ENGINE: 新しいゲームエンジン
   LABEL_FEATURE_LIST: 機能一覧
   LABEL_DESIGN_CAPACITY: 週あたりのデザインポイント
   LABEL_DEVELOPMENT_CAPACITY: 週あたりの開発ポイント
@@ -1391,6 +1395,10 @@ ja:
   LABEL_FOSS: フリーのオープンソースソフトウェア
   LABEL_PROPRIETARY: プロプライエタリ(専有)
   LABEL_OWNER: 内部のみ
+  LABEL_GAME_ENGINE_LICENSE: このエンジンは誰が使えますか？
+  LABEL_GAME_ENGINE_LICENSE_INTERNAL_DESCRIPTION: 自社のみ。競合他社が有利になることはありません。
+  LABEL_GAME_ENGINE_LICENSE_PROPRIETARY_DESCRIPTION: ライセンスを購入した人。ロイヤリティを獲得できます。
+  LABEL_GAME_ENGINE_LICENSE_FOSS_DESCRIPTION: 誰でも無料で使えます。コミュニティが改良に協力します。
   LABEL_PLATFORM_GPU_CAPABILITY: GPU性能
   LABEL_PLATFORM_CPU_CAPABILITY: CPU性能
   LABEL_PLATFORM_GPU_COSTS: GPUコスト

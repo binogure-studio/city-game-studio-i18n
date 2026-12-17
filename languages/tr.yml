@@ -89,6 +89,7 @@ tr:
   BUTTON_CANCEL_GAMEPORT: Oyun portunu iptal et
   BUTTON_CANCEL_FEATURE: İşlevi iptal et
   BUTTON_CANCEL_GAMEENGINE: Oyun motorunu iptal et
+  BUTTON_ADD_FEATURES: Özellik ekle
   BUTTON_CANCEL_GAMEUPDATE: Ücretsiz güncellemeyi iptal et
   BUTTON_CANCEL_DLC: Ücretli güncellemeyi iptal et
   BUTTON_UNASSIGN: Atamayı kaldır
@@ -409,6 +410,8 @@ tr:
   LABEL_STUDIO_DIRECTOR_REVIEW: Direktörlerin oyunları için basın değerlendirmelerini gör
   LABEL_STUDIO_DIRECTOR: Stüdyo Direktörü
   LABEL_STUDIO_DIRECTOR_CUT: Stüdyo direktörlerinin kar payı
+  LABEL_STUDIO_DIRECTOR_SHOULD_DO: Bu direktör ne yapsın?
+  LABEL_STUDIO_DIRECTOR_SHOULD_DO_TURN_OFF: Kendiniz yapmak istediğiniz her şeyi devre dışı bırakın
   TOOLTIP_STUDIO_DIRECTOR: |
     Bir stüdyo direktörü oyunları geliştirebilir ve onları otonom bir şekilde güncelleyebilir.
     Oyun oluşturabilmesi ve güncellemeleri yönetebilmesi için istediğiniz kadar stüdyo atayabilirsiniz.
@@ -478,8 +481,8 @@ tr:
     
     Bu seçeneğin devre dışı bırakılması, mutluluk pahasına
     stüdyoda daha fazla masaya sahip olmanızı sağlar.
-  LABEL_REWORK_LEGACY_CODE: |
-    Oyun motorunu yeniden yazın.
+  LABEL_REWORK_LEGACY_CODE_TITLE: Oyun motorunu yeniden yazın.
+  LABEL_REWORK_LEGACY_CODE_DESCRIPTION: |
     Oyun motorunun yeniden yazılması, yepyeni bir oyun motorundan biraz daha maliyetli olsa da eski kodun cezasını ortadan kaldırır.
   TOOLTIP_TWITCH_BUTTON: |
     Twitch'te bir anket başlatın.
@@ -1415,6 +1418,7 @@ tr:
   LABEL_REVIEW_GAMEENGINE_GOOD: >
     Konsoldan en iyi şekilde yararlanabildiler
   LABEL_GAME_ENGINE: Oyun motoru
+  LABEL_NEW_GAME_ENGINE: Yeni oyun motoru
   LABEL_FEATURE_LIST: Özellikler listesi
   LABEL_DESIGN_CAPACITY: Haftalık üretilen tasarım puanı
   LABEL_DEVELOPMENT_CAPACITY: Haftalık üretilen geliştirme puanı
@@ -1430,6 +1434,10 @@ tr:
   LABEL_FOSS: Özgür ve Açık Kaynak Yazılım
   LABEL_PROPRIETARY: Tescilli
   LABEL_OWNER: Şirket içi
+  LABEL_GAME_ENGINE_LICENSE: Bu motoru kimler kullanabilir?
+  LABEL_GAME_ENGINE_LICENSE_INTERNAL_DESCRIPTION: Yalnızca siz. Rakipler avantaj elde etmez.
+  LABEL_GAME_ENGINE_LICENSE_PROPRIETARY_DESCRIPTION: Lisans satın alan herkes. Telif ücreti kazanırsınız.
+  LABEL_GAME_ENGINE_LICENSE_FOSS_DESCRIPTION: Herkes, ücretsiz. Bir topluluk geliştirilmesine yardımcı olur.
   LABEL_PLATFORM_GPU_CAPABILITY: Grafik yetenekleri
   LABEL_PLATFORM_CPU_CAPABILITY: İşlem yetenekleri
   LABEL_PLATFORM_GPU_COSTS: Grafik maliyetleri

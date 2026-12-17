@@ -89,6 +89,7 @@ zh:
   BUTTON_CANCEL_GAMEPORT: 取消游戏移植
   BUTTON_CANCEL_FEATURE: 取消功能
   BUTTON_CANCEL_GAMEENGINE: 取消游戏引擎
+  BUTTON_ADD_FEATURES: 添加功能
   BUTTON_CANCEL_GAMEUPDATE: 取消免费更新
   BUTTON_CANCEL_DLC: 取消付费更新
   BUTTON_UNASSIGN: 取消分配
@@ -397,6 +398,8 @@ zh:
   LABEL_STUDIO_DIRECTOR_REVIEW: 查看总监游戏的媒体评分
   LABEL_STUDIO_DIRECTOR: 工作室总监
   LABEL_STUDIO_DIRECTOR_CUT: 工作室总监的利润分成
+  LABEL_STUDIO_DIRECTOR_SHOULD_DO: 这位总监应该负责什么？
+  LABEL_STUDIO_DIRECTOR_SHOULD_DO_TURN_OFF: 关闭您想亲自处理的任务
   TOOLTIP_STUDIO_DIRECTOR: |
     工作室总监可以自主开发游戏并进行更新。
     您可以分配任意数量的工作室给他，以便他创建游戏并处理更新。
@@ -464,8 +467,8 @@ zh:
     使工作室的幸福度尽可能接近 100%。
 
     停用此选项可让您在工作室中使用更多办公桌，但会牺牲幸福度。
-  LABEL_REWORK_LEGACY_CODE: |
-    重写游戏引擎。
+  LABEL_REWORK_LEGACY_CODE_TITLE: 重写游戏引擎。
+  LABEL_REWORK_LEGACY_CODE_DESCRIPTION: |
     重写游戏引擎可以消除遗留代码带来的惩罚，但成本会比全新的游戏引擎高一些。
   TOOLTIP_TWITCH_BUTTON: |
     在 Twitch 上发起投票。
@@ -1332,6 +1335,7 @@ zh:
   LABEL_REVIEW_GAMEENGINE_GOOD: >
     他们能够充分利用主机的性能
   LABEL_GAME_ENGINE: 游戏引擎
+  LABEL_NEW_GAME_ENGINE: 新游戏引擎
   LABEL_FEATURE_LIST: 功能列表
   LABEL_DESIGN_CAPACITY: 每周产生的设计点数
   LABEL_DEVELOPMENT_CAPACITY: 每周产生的开发点数
@@ -1346,6 +1350,10 @@ zh:
   LABEL_FOSS: 自由开源软件
   LABEL_PROPRIETARY: 专有软件
   LABEL_OWNER: 仅限内部
+  LABEL_GAME_ENGINE_LICENSE: 谁可以使用这个引擎？
+  LABEL_GAME_ENGINE_LICENSE_INTERNAL_DESCRIPTION: 仅限您自己。竞争对手无法获益。
+  LABEL_GAME_ENGINE_LICENSE_PROPRIETARY_DESCRIPTION: 任何购买授权许可的人。您可获得版税。
+  LABEL_GAME_ENGINE_LICENSE_FOSS_DESCRIPTION: 所有人均可免费使用。社群会帮助改进它。
   LABEL_PLATFORM_GPU_CAPABILITY: 图形能力
   LABEL_PLATFORM_CPU_CAPABILITY: 计算能力
   LABEL_PLATFORM_GPU_COSTS: 图形成本

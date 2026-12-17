@@ -89,6 +89,7 @@ ko:
   BUTTON_CANCEL_GAMEPORT: 게임 이식 취소
   BUTTON_CANCEL_FEATURE: 기능 추가 취소
   BUTTON_CANCEL_GAMEENGINE: 엔진 개발 취소
+  BUTTON_ADD_FEATURES: 기능 추가
   BUTTON_CANCEL_GAMEUPDATE: 무료 업데이트 취소
   BUTTON_CANCEL_DLC: 유료 업데이트 취소
   BUTTON_UNASSIGN: 배치 취소
@@ -410,6 +411,8 @@ ko:
   LABEL_STUDIO_DIRECTOR_REVIEW: 디렉터 게임의 언론 평가 보기
   LABEL_STUDIO_DIRECTOR: 스튜디오 디렉터
   LABEL_STUDIO_DIRECTOR_CUT: 스튜디오 디렉터 몫
+  LABEL_STUDIO_DIRECTOR_SHOULD_DO: 이 디렉터는 어떤 일을 해야 하나요?
+  LABEL_STUDIO_DIRECTOR_SHOULD_DO_TURN_OFF: 직접 하고 싶은 작업은 비활성화하세요
   TOOLTIP_STUDIO_DIRECTOR: |
     스튜디오 디렉터는 게임을 개발하고 자율적으로 업데이트할 수 있습니다.
     원하는 만큼 많은 스튜디오를 할당하여 게임을 만들고 업데이트를 처리하게 할 수 있습니다.
@@ -477,8 +480,8 @@ ko:
     스튜디오 행복도를 최대한 100%에 가깝게 유지합니다.
 
     이 옵션을 비활성화하면 행복도를 희생하여 스튜디오에 더 많은 책상을 배치할 수 있습니다.
-  LABEL_REWORK_LEGACY_CODE: |
-    게임 엔진을 다시 작성합니다.
+  LABEL_REWORK_LEGACY_CODE_TITLE: 게임 엔진을 다시 작성합니다.
+  LABEL_REWORK_LEGACY_CODE_DESCRIPTION: |
     게임 엔진을 다시 작성하면 레거시 코드에 대한 불이익이 사라지지만, 새로운 게임 엔진보다 비용이 조금 더 듭니다.
   TOOLTIP_TWITCH_BUTTON: |
     Twitch에서 투표를 시작합니다.
@@ -1399,6 +1402,7 @@ ko:
   LABEL_REVIEW_GAMEENGINE_GOOD: >
     콘솔의 성능을 최대한 끌어냈습니다.
   LABEL_GAME_ENGINE: 게임 엔진
+  LABEL_NEW_GAME_ENGINE: 새로운 게임 엔진
   LABEL_FEATURE_LIST: 기능 목록
   LABEL_DESIGN_CAPACITY: 주당 생산되는 설계 포인트
   LABEL_DEVELOPMENT_CAPACITY: 주당 생산되는 개발 포인트
@@ -1413,6 +1417,10 @@ ko:
   LABEL_FOSS: 자유 오픈 소스 소프트웨어
   LABEL_PROPRIETARY: 상용 소프트웨어
   LABEL_OWNER: 사내 전용
+  LABEL_GAME_ENGINE_LICENSE: 누가 이 엔진을 사용할 수 있나요?
+  LABEL_GAME_ENGINE_LICENSE_INTERNAL_DESCRIPTION: 우리 회사만 사용합니다. 경쟁사는 이득을 얻지 못합니다.
+  LABEL_GAME_ENGINE_LICENSE_PROPRIETARY_DESCRIPTION: 라이선스를 구매하면 누구나 사용합니다. 로열티를 받습니다.
+  LABEL_GAME_ENGINE_LICENSE_FOSS_DESCRIPTION: 누구나 무료로 사용합니다. 커뮤니티가 엔진 개선을 돕습니다.
   LABEL_PLATFORM_GPU_CAPABILITY: GPU 연산력
   LABEL_PLATFORM_CPU_CAPABILITY: CPU 연산력
   LABEL_PLATFORM_GPU_COSTS: GPU 연산량

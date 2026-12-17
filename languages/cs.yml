@@ -89,6 +89,7 @@ cs:
   BUTTON_CANCEL_GAMEPORT: Zrušit port hry
   BUTTON_CANCEL_FEATURE: Zrušit funkci
   BUTTON_CANCEL_GAMEENGINE: Zrušit herní engine
+  BUTTON_ADD_FEATURES: Přidat funkce
   BUTTON_CANCEL_GAMEUPDATE: Zrušit update zdarma
   BUTTON_CANCEL_DLC: Zrušit DLC
   BUTTON_UNASSIGN: Zrušit přiřazení
@@ -410,6 +411,8 @@ cs:
   LABEL_STUDIO_DIRECTOR_REVIEW: Zobrazit hodnocení tisku pro hry ředitelů
   LABEL_STUDIO_DIRECTOR: Ředitel studia
   LABEL_STUDIO_DIRECTOR_CUT: Podíl ze zisku ředitelů studií
+  LABEL_STUDIO_DIRECTOR_SHOULD_DO: Co má tento ředitel dělat?
+  LABEL_STUDIO_DIRECTOR_SHOULD_DO_TURN_OFF: Vypněte vše, co chcete dělat sami
   TOOLTIP_STUDIO_DIRECTOR: |
     Ředitel studia může automaticky vyvíjet a aktualizovat hry.
     Přiřaďte mu k vývoji her a aktualizací tolik studií, kolik chcete.
@@ -479,8 +482,8 @@ cs:
     
     Deaktivace této možnosti vám umožní mít ve studiu
     více stolů na úkor spokojenosti zaměstnanců.
-  LABEL_REWORK_LEGACY_CODE: |
-    Přepsat herní engine.
+  LABEL_REWORK_LEGACY_CODE_TITLE: Přepsat herní engine.
+  LABEL_REWORK_LEGACY_CODE_DESCRIPTION: |
     Přepsání existujícího enginu odstraní penalizaci spojenou se zastaralým kódem, ale stojí trochu více než vývoj nového.
   TOOLTIP_TWITCH_BUTTON: |
     Začít anketu na Twitchi.
@@ -1380,6 +1383,7 @@ cs:
   LABEL_REVIEW_GAMEENGINE_GOOD: >
     Byli schopni využít schopností platformy naplno
   LABEL_GAME_ENGINE: Herní engine
+  LABEL_NEW_GAME_ENGINE: Nový herní engine
   LABEL_FEATURE_LIST: Seznam funkcí
   LABEL_DESIGN_CAPACITY: Schopnost produkovat body designu
   LABEL_DEVELOPMENT_CAPACITY: Schopnost produkovat body vývoje
@@ -1394,6 +1398,10 @@ cs:
   LABEL_FOSS: Software zdarma a s otevřeným kódem
   LABEL_PROPRIETARY: Proprietární
   LABEL_OWNER: Interní
+  LABEL_GAME_ENGINE_LICENSE: Kdo může používat tento engine?
+  LABEL_GAME_ENGINE_LICENSE_INTERNAL_DESCRIPTION: Jen vy. Konkurenti nezískají žádnou výhodu.
+  LABEL_GAME_ENGINE_LICENSE_PROPRIETARY_DESCRIPTION: Každý, kdo si koupí licenci. Vy získáte podíl.
+  LABEL_GAME_ENGINE_LICENSE_FOSS_DESCRIPTION: Všichni, zdarma. Komunita ho pomáhá zlepšovat.
   LABEL_PLATFORM_GPU_CAPABILITY: Grafická kapacita
   LABEL_PLATFORM_CPU_CAPABILITY: Výpočetní kapacita
   LABEL_PLATFORM_GPU_COSTS: Využití grafické kapacity

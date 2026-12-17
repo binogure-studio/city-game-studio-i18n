@@ -89,6 +89,7 @@ nl:
   BUTTON_CANCEL_GAMEPORT: Port annuleren
   BUTTON_CANCEL_FEATURE: Functionaliteit annuleren
   BUTTON_CANCEL_GAMEENGINE: Game-engine annuleren
+  BUTTON_ADD_FEATURES: Functies toevoegen
   BUTTON_CANCEL_GAMEUPDATE: Gratis update annuleren
   BUTTON_CANCEL_DLC: Betaalde update annuleren
   BUTTON_UNASSIGN: Toewijzing opheffen
@@ -399,6 +400,8 @@ nl:
   LABEL_STUDIO_DIRECTOR_REVIEW: Persbeoordelingen van de games van de directeur tonen
   LABEL_STUDIO_DIRECTOR: Studiodirecteur
   LABEL_STUDIO_DIRECTOR_CUT: Winstdeling van de studiodirecteuren
+  LABEL_STUDIO_DIRECTOR_SHOULD_DO: Wat moet deze directeur doen?
+  LABEL_STUDIO_DIRECTOR_SHOULD_DO_TURN_OFF: Schakel alles uit wat je zelf wilt doen
   TOOLTIP_STUDIO_DIRECTOR: |
     Een studiodirecteur kan games ontwikkelen en zelfstandig updaten.
     Wijs hem zoveel studio's toe als je wilt, zodat hij games kan maken en updates kan beheren.
@@ -468,8 +471,8 @@ nl:
 
     Als je deze optie uitschakelt, kun je meer bureaus in de
     studio hebben ten koste van de tevredenheid.
-  LABEL_REWORK_LEGACY_CODE: |
-    Herschrijf de game-engine.
+  LABEL_REWORK_LEGACY_CODE_TITLE: Herschrijf de game-engine.
+  LABEL_REWORK_LEGACY_CODE_DESCRIPTION: |
     Het herschrijven van de game-engine neemt de straf voor legacy code weg, hoewel het wel iets meer kost dan een gloednieuwe game-engine.
   TOOLTIP_TWITCH_BUTTON: |
     Start een poll op Twitch.
@@ -1380,6 +1383,7 @@ nl:
   LABEL_REVIEW_GAMEENGINE_GOOD: >
     Ze konden het maximale uit de console halen
   LABEL_GAME_ENGINE: Game-engine
+  LABEL_NEW_GAME_ENGINE: Nieuwe game-engine
   LABEL_FEATURE_LIST: Lijst met functies
   LABEL_DESIGN_CAPACITY: Ontwerppunten geproduceerd per week
   LABEL_DEVELOPMENT_CAPACITY: Ontwikkelpunten geproduceerd per week
@@ -1394,6 +1398,10 @@ nl:
   LABEL_FOSS: Vrije en opensourcesoftware
   LABEL_PROPRIETARY: Propriëtair
   LABEL_OWNER: Intern
+  LABEL_GAME_ENGINE_LICENSE: Wie mag deze engine gebruiken?
+  LABEL_GAME_ENGINE_LICENSE_INTERNAL_DESCRIPTION: Alleen jij. Concurrenten halen er geen voordeel uit.
+  LABEL_GAME_ENGINE_LICENSE_PROPRIETARY_DESCRIPTION: Iedereen die een licentie koopt. Jij verdient royalty's.
+  LABEL_GAME_ENGINE_LICENSE_FOSS_DESCRIPTION: Iedereen, gratis. Een community helpt hem te verbeteren.
   LABEL_PLATFORM_GPU_CAPABILITY: Grafische mogelijkheden
   LABEL_PLATFORM_CPU_CAPABILITY: Rekenkracht
   LABEL_PLATFORM_GPU_COSTS: Grafische kosten

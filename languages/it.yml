@@ -89,6 +89,7 @@ it:
   BUTTON_CANCEL_GAMEPORT: Annulla il porting del gioco
   BUTTON_CANCEL_FEATURE: Annulla la funzionalità
   BUTTON_CANCEL_GAMEENGINE: Annulla il motore di gioco
+  BUTTON_ADD_FEATURES: Aggiungi funzionalità
   BUTTON_CANCEL_GAMEUPDATE: Annulla l'aggiornamento gratuito
   BUTTON_CANCEL_DLC: Annulla l'aggiornamento a pagamento
   BUTTON_UNASSIGN: Rimuovi assegnazione
@@ -398,6 +399,8 @@ it:
   LABEL_STUDIO_DIRECTOR_REVIEW: Visualizza recensioni stampa dei giochi del direttore
   LABEL_STUDIO_DIRECTOR: Direttore di studio
   LABEL_STUDIO_DIRECTOR_CUT: Partecipazione agli utili dei direttori di studio
+  LABEL_STUDIO_DIRECTOR_SHOULD_DO: Cosa deve fare questo direttore?
+  LABEL_STUDIO_DIRECTOR_SHOULD_DO_TURN_OFF: Disattiva tutto ciò che vuoi gestire di persona
   TOOLTIP_STUDIO_DIRECTOR: |
     Un direttore di studio può sviluppare giochi e aggiornarli in modo autonomo.
     Assegna tutti gli studi che vuoi affinché possano creare giochi e gestire gli aggiornamenti.
@@ -467,8 +470,8 @@ it:
     
     La disattivazione di questa opzione consente di avere più
     scrivanie nello studio a scapito della felicità.
-  LABEL_REWORK_LEGACY_CODE: |
-    Riscrivere il motore di gioco.
+  LABEL_REWORK_LEGACY_CODE_TITLE: Riscrivere il motore di gioco.
+  LABEL_REWORK_LEGACY_CODE_DESCRIPTION: |
     La riscrittura del motore di gioco elimina la penalizzazione del codice legacy, anche se costa un po' di più rispetto a un motore di gioco nuovo.
   TOOLTIP_TWITCH_BUTTON: |
     Avvia un sondaggio su Twitch.
@@ -1381,6 +1384,7 @@ it:
   LABEL_REVIEW_GAMEENGINE_GOOD: >
     Sono stati in grado di ottenere il massimo dalla console
   LABEL_GAME_ENGINE: Motore di gioco
+  LABEL_NEW_GAME_ENGINE: Nuovo motore di gioco
   LABEL_FEATURE_LIST: Elenco delle funzionalità
   LABEL_DESIGN_CAPACITY: Punti di design prodotti a settimana
   LABEL_DEVELOPMENT_CAPACITY: Punti di sviluppo prodotti a settimana
@@ -1395,6 +1399,10 @@ it:
   LABEL_FOSS: Software libero e open source
   LABEL_PROPRIETARY: Proprietario
   LABEL_OWNER: Interno
+  LABEL_GAME_ENGINE_LICENSE: Chi può usare questo motore?
+  LABEL_GAME_ENGINE_LICENSE_INTERNAL_DESCRIPTION: Solo tu. I concorrenti non ne traggono vantaggio.
+  LABEL_GAME_ENGINE_LICENSE_PROPRIETARY_DESCRIPTION: Chiunque acquisti una licenza. Tu guadagni royalties.
+  LABEL_GAME_ENGINE_LICENSE_FOSS_DESCRIPTION: Tutti, gratis. Una comunità aiuta a migliorarlo.
   LABEL_PLATFORM_GPU_CAPABILITY: Capacità grafiche
   LABEL_PLATFORM_CPU_CAPABILITY: Capacità di calcolo
   LABEL_PLATFORM_GPU_COSTS: Costi grafici
