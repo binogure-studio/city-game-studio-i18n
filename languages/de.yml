@@ -370,10 +370,8 @@ de:
     Um ihn zu deaktivieren, entfernen Sie alle ihm zugewiesenen Studios.
 
     Spiele und Updates, die sich in der Entwicklung befinden, werden automatisch abgebrochen.
-  LABEL_STUDIODIRECTOR_SPECIALIST_TO_USE: >
-    Erlauben Sie dem Studiodirektor, Spezialisten einzusetzen.
-    Das bedeutet, dass der Studiodirektor immer versucht, die Spezialisten einzusetzen, die unter den hier erlaubten verfügbar sind.
-    Wenn ein Studiodirektor also die Erlaubnis hat, Buchhalter einzusetzen, wird er sie seinen Spielen zuweisen, solange Buchhalter verfügbar sind.
+  LABEL_STUDIODIRECTOR_SPECIALIST_TO_USE: |
+    Spezialisten, die dieser Direktor einsetzen darf. Sie werden seinen Spielen zugewiesen, sobald sie verfügbar sind
   LABEL_HIDE_STUDIO_NOT_AVAILABLE: Nicht verfügbare Studios ausblenden
   LABEL_IF_POSSIBLE: "(wenn möglich)"
   LABEL_PREFER_MANUAL_SELECTION: Selbst auswählen
@@ -1391,6 +1389,7 @@ de:
   LABEL_GAME_ENGINE: Spiel-Engine
   LABEL_NEW_GAME_ENGINE: Neue Spiel-Engine
   LABEL_FEATURE_LIST: Liste der Funktionen
+  LABEL_FEATURES_TO_ENABLE: Zu aktivierende Funktionen
   LABEL_DESIGN_CAPACITY: Pro Woche produzierte Designpunkte
   LABEL_DEVELOPMENT_CAPACITY: Pro Woche produzierte Entwicklungspunkte
   LABEL_POLISH_CAPACITY: Pro Woche produzierte Feinschliffpunkte
@@ -1746,6 +1745,10 @@ de:
   LABEL_MARKETING_CAMPAIGN: Marketingkampagne
   LABEL_CAMPAIGN_TYPE: Kampagnenart
   LABEL_WORKLOAD: Arbeitsaufwand
+  LABEL_WORKLOAD_TITLE: Arbeitsaufwand
+  LABEL_WORKLOAD_TOO_LOW: Zu niedrig
+  LABEL_WORKLOAD_TOO_HIGH: Zu hoch
+  LABEL_GAUGE_MASTERY: Beherrschung
   LABEL_WORKLOAD_DISTRIBUTION: Arbeitslastverteilung
   LABEL_RELEASE_DATE: Release-Datum
   LABEL_MANUFACTURER: Hersteller
@@ -2500,6 +2503,7 @@ de:
     Eine aktuelle Studie zeigt, dass das Versenden von unerwünschten E-Mails die Sichtbarkeit Ihrer Spiele erheblich steigern kann. Spam ist das neue Schlagwort, und Sie können ihn nutzen, um Ihre Spiele zu vermarkten!
   LABEL_GAMEPORT_FEATURE: >
     Träume werden wahr. Eine neue Konsole wurde gerade veröffentlicht! Sie können ein plattformübergreifendes Spiel veröffentlichen. Los geht's, probieren Sie es aus!
+  LABEL_SIMILAR_GAMES: Ähnliche Spiele
   LABEL_GAME_CREATION: Schätzen Sie den Arbeitsaufwand für jeden Bereich Ihres Spiels ein, indem Sie die einzelnen Regler anpassen.
   LABEL_GAMEEDITION_RECEIVE_DESCRIPTION_0: >
     Sie können sich die Angebote der Publisher ansehen. Die Veröffentlichung eines Spiels ist ein einfacher Weg, um populär zu werden und größere Spiele zu veröffentlichen.

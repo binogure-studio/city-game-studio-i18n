@@ -370,10 +370,8 @@ nl:
 
     Games en updates die momenteel in ontwikkeling zijn, worden automatisch geannuleerd.
 
-  LABEL_STUDIODIRECTOR_SPECIALIST_TO_USE: >
-    Geef de studiodirecteur toestemming om specialisten te gebruiken.
-    Dit betekent dat de studiodirecteur altijd probeert de specialisten te gebruiken die beschikbaar zijn onder de specialisten die hier zijn toegestaan.
-    Dus als een studiodirecteur toestemming heeft om accountants te gebruiken, zal hij ze aan zijn spellen toewijzen zolang er accountants beschikbaar zijn.
+  LABEL_STUDIODIRECTOR_SPECIALIST_TO_USE: |
+    Specialisten die deze directeur mag gebruiken. Ze worden aan zijn games toegewezen zodra ze beschikbaar zijn
   LABEL_HIDE_STUDIO_NOT_AVAILABLE: Onbeschikbare studio's verbergen
   LABEL_IF_POSSIBLE: "(indien mogelijk)"
   LABEL_PREFER_MANUAL_SELECTION: Zelf kiezen
@@ -1385,6 +1383,7 @@ nl:
   LABEL_GAME_ENGINE: Game-engine
   LABEL_NEW_GAME_ENGINE: Nieuwe game-engine
   LABEL_FEATURE_LIST: Lijst met functies
+  LABEL_FEATURES_TO_ENABLE: Functies om in te schakelen
   LABEL_DESIGN_CAPACITY: Ontwerppunten geproduceerd per week
   LABEL_DEVELOPMENT_CAPACITY: Ontwikkelpunten geproduceerd per week
   LABEL_POLISH_CAPACITY: Afwerkingspunten geproduceerd per week
@@ -1738,6 +1737,10 @@ nl:
   LABEL_MARKETING_CAMPAIGN: Marketingcampagne
   LABEL_CAMPAIGN_TYPE: Type campagne
   LABEL_WORKLOAD: Werklast
+  LABEL_WORKLOAD_TITLE: Werklast
+  LABEL_WORKLOAD_TOO_LOW: Te laag
+  LABEL_WORKLOAD_TOO_HIGH: Te hoog
+  LABEL_GAUGE_MASTERY: Beheersing
   LABEL_WORKLOAD_DISTRIBUTION: Verdeling van de werklast
   LABEL_RELEASE_DATE: Publicatiedatum
   LABEL_MANUFACTURER: Fabrikant
@@ -2487,6 +2490,7 @@ nl:
   LABEL_GAMEPORT_FEATURE: |
     Dromen komen uit. Er is net een nieuwe console uitgebracht! Je kunt een cross-platform game uitbrengen. Kom op, probeer het uit!
 
+  LABEL_SIMILAR_GAMES: Vergelijkbare games
   LABEL_GAME_CREATION: "Schat de werklast van elk onderdeel van je game in door elke meter aan te passen."
   LABEL_GAMEEDITION_RECEIVE_DESCRIPTION_0: |
     Je kunt de aanbiedingen van uitgevers bekijken. Een game laten uitgeven is een makkelijke manier om populair te worden en grotere games uit te brengen.

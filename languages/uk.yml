@@ -382,10 +382,8 @@ uk:
 
     Ігри та оновлення, що знаходяться в розробці, будуть автоматично скасовані.
 
-  LABEL_STUDIODIRECTOR_SPECIALIST_TO_USE: >
-    Дозволити директору студiï залучати спецiалiстiв.
-    Це означає, що директор студiï завжди намагається використовувати тих спецiалiстiв, якi доступнi серед дозволених тут.
-    Отже, якщо директору студiï дозволено використовувати бухгалтерiв, вiн призначатиме ïх на своï iгри доти, доки вони будуть доступнi.
+  LABEL_STUDIODIRECTOR_SPECIALIST_TO_USE: |
+    Спецiалiсти, яких може залучати цей директор. Призначаються на його iгри, коли вони доступнi
   LABEL_HIDE_STUDIO_NOT_AVAILABLE: Приховати недоступні студіï
   LABEL_IF_POSSIBLE: "(якщо можливо)"
   LABEL_PREFER_MANUAL_SELECTION: Обери себе
@@ -1392,6 +1390,7 @@ uk:
   LABEL_GAME_ENGINE: iгровий двигун
   LABEL_NEW_GAME_ENGINE: Новий iгровий двигун
   LABEL_FEATURE_LIST: Список можливостей
+  LABEL_FEATURES_TO_ENABLE: Можливостi для ввiмкнення
   LABEL_DESIGN_CAPACITY: Кiлькiсть балiв за розробку на тиждень
   LABEL_DEVELOPMENT_CAPACITY: Кiлькiсть балiв за розробку на тиждень
   LABEL_POLISH_CAPACITY: Кiлькiсть балiв за полiрування на тиждень
@@ -1742,6 +1741,10 @@ uk:
   LABEL_MARKETING_CAMPAIGN: Маркетинг
   LABEL_CAMPAIGN_TYPE: Тип маркетингу
   LABEL_WORKLOAD: Обсяг роботи
+  LABEL_WORKLOAD_TITLE: Обсяг роботи
+  LABEL_WORKLOAD_TOO_LOW: Занадто малий
+  LABEL_WORKLOAD_TOO_HIGH: Занадто великий
+  LABEL_GAUGE_MASTERY: Майстернiсть
   LABEL_WORKLOAD_DISTRIBUTION: Розподiл робочого навантаження
   LABEL_RELEASE_DATE: Дата виходу
   LABEL_MANUFACTURER: Виробник
@@ -2527,6 +2530,7 @@ uk:
   LABEL_GAMEPORT_FEATURE: >
     Мрiï збуваються. Тiльки що вийшла нова консоль! 
     Тепер ви знаєте, що хочете випустити крос-платформну гру. Пiшов, спробуй!
+  LABEL_SIMILAR_GAMES: Схожi iгри
   LABEL_GAME_CREATION: >
     Налаштуйте робоче навантаження кожноï частини вашоï гри, налаштувавши кожен параметр.
   LABEL_GAMEEDITION_RECEIVE_DESCRIPTION_0: >

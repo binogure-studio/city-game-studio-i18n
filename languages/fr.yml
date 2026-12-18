@@ -369,10 +369,8 @@ fr:
     Pour le désactiver, retirez-lui tous les studios qui lui sont assignés.
 
     Les jeux et mises à jour en cours de création seront automatiquement annulés.
-  LABEL_STUDIODIRECTOR_SPECIALIST_TO_USE: >
-    Donnez la permission au directeur de studio d'utiliser des spécialistes.
-    Le directeur de studio essaiera d'utiliser les spécialistes qui sont disponibles parmi ceux qui lui sont autorisés.
-    Ainsi, si un directeur de studio a le droit d'utiliser des comptables, il en assignera à ses jeux tant qu'il y aura des comptables disponibles.
+  LABEL_STUDIODIRECTOR_SPECIALIST_TO_USE: |
+    Spécialistes que ce directeur peut utiliser. Assignés à ses jeux dès qu'ils sont disponibles
   LABEL_HIDE_STUDIO_NOT_AVAILABLE: Cacher les studios indisponibles
   LABEL_IF_POSSIBLE: "(si possible)"
   LABEL_PREFER_MANUAL_SELECTION: Choisir soi-même
@@ -1399,6 +1397,7 @@ fr:
   LABEL_GAME_ENGINE: Moteur de jeu
   LABEL_NEW_GAME_ENGINE: Nouveau moteur de jeu
   LABEL_FEATURE_LIST: Liste des fonctionnalités
+  LABEL_FEATURES_TO_ENABLE: Fonctionnalités à activer
   LABEL_DESIGN_CAPACITY: Points de design produits par semaine
   LABEL_DEVELOPMENT_CAPACITY: Points de développement produits par semaine
   LABEL_POLISH_CAPACITY: Points de polissage produits par semaine
@@ -1758,6 +1757,10 @@ fr:
   LABEL_MARKETING_CAMPAIGN: Publicité
   LABEL_CAMPAIGN_TYPE: Type de publicité
   LABEL_WORKLOAD: Charge de travail
+  LABEL_WORKLOAD_TITLE: Charge de travail
+  LABEL_WORKLOAD_TOO_LOW: Trop faible
+  LABEL_WORKLOAD_TOO_HIGH: Trop élevée
+  LABEL_GAUGE_MASTERY: Maîtrise
   LABEL_WORKLOAD_DISTRIBUTION: Répartition de la charge de travail
   LABEL_RELEASE_DATE: Date de sortie
   LABEL_MANUFACTURER: Fabricant
@@ -2526,6 +2529,7 @@ fr:
     Vous en aviez rêvé et maintenant c'est fait. Une nouvelle console de jeu vient de sortir.
     Et vous pouvez dorénavant porter vos jeux sur plusieurs plateformes.
     Allez-y, essayez pour voir !
+  LABEL_SIMILAR_GAMES: Jeux similaires
   LABEL_GAME_CREATION: Ajustez les jauges pour estimer la charge de travail nécessaire sur chacune des parties du jeu.
   LABEL_GAMEEDITION_RECEIVE_DESCRIPTION_0: >
     Vous pouvez désormais faire appel à des éditeurs. Cela va vous permettre de devenir populaire rapidement et de pouvoir publier de plus gros jeux.

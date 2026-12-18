@@ -382,10 +382,8 @@ pt-br:
 
     Jogos e atualizações em desenvolvimento serão automaticamente cancelados.
 
-  LABEL_STUDIODIRECTOR_SPECIALIST_TO_USE: >
-    Autorizar o diretor do estúdio a usar especialistas.
-    Isso significa que o diretor do estúdio sempre tentará usar os especialistas que estiverem disponíveis entre os permitidos aqui.
-    Portanto, se um diretor de estúdio tiver permissão para usar contadores, ele os designará para seus jogos, desde que haja contadores disponíveis.
+  LABEL_STUDIODIRECTOR_SPECIALIST_TO_USE: |
+    Especialistas que este diretor pode usar. Atribuídos aos jogos dele sempre que estiverem disponíveis
   LABEL_HIDE_STUDIO_NOT_AVAILABLE: Ocultar estúdios indisponíveis
   LABEL_IF_POSSIBLE: "(se possível)"
   LABEL_PREFER_MANUAL_SELECTION: Escolha você mesmo
@@ -1399,6 +1397,7 @@ pt-br:
   LABEL_GAME_ENGINE: Motor de jogo
   LABEL_NEW_GAME_ENGINE: Novo motor de jogo
   LABEL_FEATURE_LIST: Lista de recursos
+  LABEL_FEATURES_TO_ENABLE: Recursos para ativar
   LABEL_DESIGN_CAPACITY: Pontos de design produzidos por semana
   LABEL_DEVELOPMENT_CAPACITY: Pontos de desenvolvimento produzidos por semana
   LABEL_POLISH_CAPACITY: Pontos de polimento produzidos por semana
@@ -1753,6 +1752,10 @@ pt-br:
   LABEL_MARKETING_CAMPAIGN: Campanha de marketing
   LABEL_CAMPAIGN_TYPE: Tipo de campanha
   LABEL_WORKLOAD: Carga de trabalho
+  LABEL_WORKLOAD_TITLE: Carga de trabalho
+  LABEL_WORKLOAD_TOO_LOW: Muito baixa
+  LABEL_WORKLOAD_TOO_HIGH: Muito alta
+  LABEL_GAUGE_MASTERY: Domínio
   LABEL_WORKLOAD_DISTRIBUTION: Distribuição da carga de trabalho
   LABEL_RELEASE_DATE: Data de lançamento
   LABEL_MANUFACTURER: Fabricante
@@ -2532,6 +2535,7 @@ pt-br:
     palavra que está na moda e você pode usá-lo para divulgar seus jogos!
   LABEL_GAMEPORT_FEATURE: >
     Sonhos se tornam realidade. Um novo console acaba de ser lançado! Você pode lançar um jogo multiplataforma. Vamos lá, experimente!
+  LABEL_SIMILAR_GAMES: Jogos similares
   LABEL_GAME_CREATION: Estime a carga de trabalho de cada parte do seu jogo ajustando cada indicador.
   LABEL_GAMEEDITION_RECEIVE_DESCRIPTION_0: >
     Você pode ver as ofertas das publicadoras. Publicar um jogo é uma maneira fácil de se tornar popular e de publicar jogos maiores.

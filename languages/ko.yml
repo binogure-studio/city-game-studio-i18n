@@ -381,10 +381,8 @@ ko:
 
     진행 중인 게임과 업데이트는 자동으로 취소됩니다.
 
-  LABEL_STUDIODIRECTOR_SPECIALIST_TO_USE: >
-    스튜디오 디렉터가 전문가를 사용할 수 있도록 허용합니다.
-    즉, 스튜디오 디렉터는 여기에서 허용된 전문가 중 사용 가능한 전문가를 항상 사용하려고 합니다.
-    따라서 스튜디오 디렉터가 회계사를 사용할 수 있도록 허용되면 사용 가능한 회계사가 있는 한 해당 회계사를 게임에 배정합니다.
+  LABEL_STUDIODIRECTOR_SPECIALIST_TO_USE: |
+    이 디렉터가 사용할 수 있는 전문가입니다. 사용 가능할 때마다 디렉터의 게임에 배정됩니다
   LABEL_HIDE_STUDIO_NOT_AVAILABLE: 사용할 수 없는 스튜디오 숨기기
   LABEL_IF_POSSIBLE: "(가능한 경우)"
   LABEL_PREFER_MANUAL_SELECTION: 직접 선택
@@ -1404,6 +1402,7 @@ ko:
   LABEL_GAME_ENGINE: 게임 엔진
   LABEL_NEW_GAME_ENGINE: 새로운 게임 엔진
   LABEL_FEATURE_LIST: 기능 목록
+  LABEL_FEATURES_TO_ENABLE: 활성화할 기능
   LABEL_DESIGN_CAPACITY: 주당 생산되는 설계 포인트
   LABEL_DEVELOPMENT_CAPACITY: 주당 생산되는 개발 포인트
   LABEL_POLISH_CAPACITY: 주당 생산되는 마감 포인트
@@ -1763,6 +1762,10 @@ ko:
   LABEL_MARKETING_CAMPAIGN: 마케팅 캠페인
   LABEL_CAMPAIGN_TYPE: 캠페인 종류
   LABEL_WORKLOAD: 업무량
+  LABEL_WORKLOAD_TITLE: 업무량
+  LABEL_WORKLOAD_TOO_LOW: 너무 적음
+  LABEL_WORKLOAD_TOO_HIGH: 너무 많음
+  LABEL_GAUGE_MASTERY: 마스터 수준
   LABEL_WORKLOAD_DISTRIBUTION: 업무량(분담)
   LABEL_RELEASE_DATE: 발매일
   LABEL_MANUFACTURER: 제조사
@@ -2543,6 +2546,7 @@ ko:
   LABEL_GAMEPORT_FEATURE: >
     꿈같은 일이 벌어졌습니다!
     이제 다른 플랫폼으로 게임을 이식할 수 있습니다.
+  LABEL_SIMILAR_GAMES: 비슷한 게임
   LABEL_GAME_CREATION: "업무량 계기판의 바늘을 확인하면서, 슬라이더를 조절하십시오."
   LABEL_GAMEEDITION_RECEIVE_DESCRIPTION_0: >
     게임 유통사가 제안한 퍼블리싱 계약을 확인할 수 있으며,

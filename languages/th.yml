@@ -379,10 +379,8 @@ th:
     To deactivate, remove all studios assigned to him.
 
     Any games or updates currently in development will be automatically canceled.
-  LABEL_STUDIODIRECTOR_SPECIALIST_TO_USE: >
-    Authorize the studio director to use specialists.
-    This means that the studio director always tries to use the specialists that are available among the ones allowed here.
-    So, if a studio director is allowed to use accountants, it will assign them to its games as long as there are accountants available.
+  LABEL_STUDIODIRECTOR_SPECIALIST_TO_USE: |
+    ผู้เชี่ยวชาญที่ผู้อำนวยการคนนี้ใช้ได้ จะถูกมอบหมายให้กับเกมของเขาเมื่อพร้อมใช้งาน
   LABEL_HIDE_STUDIO_NOT_AVAILABLE: Hide unavailable studios
   LABEL_IF_POSSIBLE: "(if possible)"
   LABEL_PREFER_MANUAL_SELECTION: Pick yourself
@@ -1385,6 +1383,7 @@ th:
   LABEL_GAME_ENGINE: เกมเอนจิ้น
   LABEL_NEW_GAME_ENGINE: เกมเอนจิ้นใหม่
   LABEL_FEATURE_LIST: รายการฟีเจอร์
+  LABEL_FEATURES_TO_ENABLE: ฟีเจอร์ที่จะเปิดใช้งาน
   LABEL_DESIGN_CAPACITY: Design points produced per week
   LABEL_DEVELOPMENT_CAPACITY: Development points produced per week
   LABEL_POLISH_CAPACITY: Polishing points produced per week
@@ -1739,6 +1738,10 @@ th:
   LABEL_MARKETING_CAMPAIGN: Marketing campaign
   LABEL_CAMPAIGN_TYPE: Campaign type
   LABEL_WORKLOAD: Workload
+  LABEL_WORKLOAD_TITLE: ปริมาณงาน
+  LABEL_WORKLOAD_TOO_LOW: ต่ำเกินไป
+  LABEL_WORKLOAD_TOO_HIGH: สูงเกินไป
+  LABEL_GAUGE_MASTERY: ความชำนาญ
   LABEL_WORKLOAD_DISTRIBUTION: Workload distribution
   LABEL_RELEASE_DATE: Release date
   LABEL_MANUFACTURER: Manufacturer
@@ -2524,6 +2527,7 @@ th:
     You can release a cross-platform game.
     Let's go, try it out!
 
+  LABEL_SIMILAR_GAMES: เกมที่คล้ายกัน
   LABEL_GAME_CREATION: Estimate the workload of every part of your game by adjusting each gauge.
   LABEL_GAMEEDITION_RECEIVE_DESCRIPTION_0: >
     You can look at publishers' offers. Publishing a game is an easy way to become popular and to publish bigger games.

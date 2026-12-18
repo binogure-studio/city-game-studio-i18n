@@ -382,10 +382,8 @@ pl:
 
     Gry i aktualizacje w trakcie tworzenia zostaną automatycznie anulowane.
 
-  LABEL_STUDIODIRECTOR_SPECIALIST_TO_USE: >
-    Upoważnienie dyrektora studia do korzystania ze specjalistów.
-    Oznacza to, że dyrektor studia zawsze stara się korzystać ze specjalistów, którzy są dostępni spośród tych dozwolonych tutaj.
-    Jeśli więc dyrektor studia może korzystać z księgowych, przydzieli ich do swoich gier, o ile księgowi będą dostępni.
+  LABEL_STUDIODIRECTOR_SPECIALIST_TO_USE: |
+    Specjaliści, z których może korzystać ten dyrektor. Przydzielani do jego gier, gdy tylko są dostępni
   LABEL_HIDE_STUDIO_NOT_AVAILABLE: Ukryj niedostępne studia
   LABEL_IF_POSSIBLE: "(jeśli to możliwe)"
   LABEL_PREFER_MANUAL_SELECTION: Wybierz samodzielnie
@@ -1407,6 +1405,7 @@ pl:
   LABEL_GAME_ENGINE: Silnik gry
   LABEL_NEW_GAME_ENGINE: Nowy silnik gry
   LABEL_FEATURE_LIST: Lista funkcji
+  LABEL_FEATURES_TO_ENABLE: Funkcje do włączenia
   LABEL_DESIGN_CAPACITY: Punkty projektowania na tydzień
   LABEL_DEVELOPMENT_CAPACITY: Punkty programowania na tydzień
   LABEL_POLISH_CAPACITY: Punkty dopracowania na tydzień
@@ -1775,6 +1774,10 @@ pl:
   LABEL_MARKETING_CAMPAIGN: Kampania marketingowa
   LABEL_CAMPAIGN_TYPE: Rodzaj kampanii
   LABEL_WORKLOAD: Nakład pracy
+  LABEL_WORKLOAD_TITLE: Nakład pracy
+  LABEL_WORKLOAD_TOO_LOW: Zbyt mały
+  LABEL_WORKLOAD_TOO_HIGH: Zbyt duży
+  LABEL_GAUGE_MASTERY: Opanowanie
   LABEL_WORKLOAD_DISTRIBUTION: Rozkład obciążenia pracą
   LABEL_RELEASE_DATE: Data wydania
   LABEL_MANUFACTURER: Producent
@@ -2578,6 +2581,7 @@ pl:
     Możesz wydać grę wieloplatformową.
     Do dzieła, spróbuj!
 
+  LABEL_SIMILAR_GAMES: Podobne gry
   LABEL_GAME_CREATION: Oszacuj obciążenie pracą każdej części swojej gry, regulując poszczególne wskaźniki.
   LABEL_GAMEEDITION_RECEIVE_DESCRIPTION_0: >
     Możesz przejrzeć oferty wydawców. Wydanie gry to łatwy sposób na zdobycie popularności i wydanie większych gier.

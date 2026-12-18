@@ -379,10 +379,8 @@ ja:
     無効にするには、割り当てられたスタジオをすべて取り除いてください。
 
     開発中のゲームやアップデートは自動的にキャンセルされます。
-  LABEL_STUDIODIRECTOR_SPECIALIST_TO_USE: >
-    スタジオディレクターにスペシャリストの使用を許可する。
-    これは、スタジオディレクターが、ここで許可されたスペシャリストのうち、利用可能なスペシャリストを常に使用しようとすることを意味します。
-    つまり、スタジオディレクターが会計士の使用を許可されている場合、会計士がいる限り、会計士をゲームに割り当てます。
+  LABEL_STUDIODIRECTOR_SPECIALIST_TO_USE: |
+    このディレクターが使用できるスペシャリスト。利用可能であれば常にゲームに割り当てられます
   LABEL_HIDE_STUDIO_NOT_AVAILABLE: 利用できないスタジオを非表示
   LABEL_IF_POSSIBLE: "(可能であれば)"
   LABEL_PREFER_MANUAL_SELECTION: 自分で選ぶ
@@ -1382,6 +1380,7 @@ ja:
   LABEL_GAME_ENGINE: ゲームエンジン
   LABEL_NEW_GAME_ENGINE: 新しいゲームエンジン
   LABEL_FEATURE_LIST: 機能一覧
+  LABEL_FEATURES_TO_ENABLE: 有効にする機能
   LABEL_DESIGN_CAPACITY: 週あたりのデザインポイント
   LABEL_DEVELOPMENT_CAPACITY: 週あたりの開発ポイント
   LABEL_POLISH_CAPACITY: 週あたりの仕上げポイント
@@ -1735,6 +1734,10 @@ ja:
   LABEL_MARKETING_CAMPAIGN: マーケティングキャンペーン
   LABEL_CAMPAIGN_TYPE: キャンペーンの種類
   LABEL_WORKLOAD: 作業量
+  LABEL_WORKLOAD_TITLE: 作業量
+  LABEL_WORKLOAD_TOO_LOW: 少なすぎ
+  LABEL_WORKLOAD_TOO_HIGH: 多すぎ
+  LABEL_GAUGE_MASTERY: マスター度
   LABEL_WORKLOAD_DISTRIBUTION: 仕事量の配分
   LABEL_RELEASE_DATE: リリース日
   LABEL_MANUFACTURER: メーカー
@@ -2500,6 +2503,7 @@ ja:
     夢がかないます。新しいゲーム機が発売されました!
     クロスプラットフォームのゲームをリリースすることができます。
     さあ、試してみましょう!
+  LABEL_SIMILAR_GAMES: 類似のゲーム
   LABEL_GAME_CREATION: 各ゲージを調整することで、ゲームの各部分の作業量を推定することができます。
   LABEL_GAMEEDITION_RECEIVE_DESCRIPTION_0: |
     パブリッシャーからのオファーを確認できます。パブリッシャーを通じてゲームを発売することは、人気を得て、より大きなゲームを作るための簡単な方法です。

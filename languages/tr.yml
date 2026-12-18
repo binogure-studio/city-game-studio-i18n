@@ -380,10 +380,8 @@ tr:
 
     Şu anda geliştirilen oyunlar ve güncellemeler otomatik olarak iptal edilecektir.
 
-  LABEL_STUDIODIRECTOR_SPECIALIST_TO_USE: >
-    Stüdyo direktörüne uzmanları kullanma yetkisi verin.
-    Bu, stüdyo direktörünün her zaman burada izin verilenler arasında mevcut olan uzmanları kullanmaya çalıştığı anlamına gelir.
-    Yani, bir stüdyo direktörünün muhasebecileri kullanmasına izin verilirse, muhasebeciler mevcut olduğu sürece onları oyunlarına atayacaktır.
+  LABEL_STUDIODIRECTOR_SPECIALIST_TO_USE: |
+    Bu direktörün kullanabileceği uzmanlar. Müsait olduklarında oyunlarına atanırlar
   LABEL_HIDE_STUDIO_NOT_AVAILABLE: Kullanılamayan stüdyoları gizle
   LABEL_IF_POSSIBLE: "(mümkünse)"
   LABEL_PREFER_MANUAL_SELECTION: Kendin seç
@@ -1420,6 +1418,7 @@ tr:
   LABEL_GAME_ENGINE: Oyun motoru
   LABEL_NEW_GAME_ENGINE: Yeni oyun motoru
   LABEL_FEATURE_LIST: Özellikler listesi
+  LABEL_FEATURES_TO_ENABLE: Etkinleştirilecek özellikler
   LABEL_DESIGN_CAPACITY: Haftalık üretilen tasarım puanı
   LABEL_DEVELOPMENT_CAPACITY: Haftalık üretilen geliştirme puanı
   LABEL_POLISH_CAPACITY: Haftalık üretilen cila puanı
@@ -1791,6 +1790,10 @@ tr:
   LABEL_MARKETING_CAMPAIGN: Pazarlama kampanyası
   LABEL_CAMPAIGN_TYPE: Kampanya türü
   LABEL_WORKLOAD: İş yükü
+  LABEL_WORKLOAD_TITLE: İş yükü
+  LABEL_WORKLOAD_TOO_LOW: Çok düşük
+  LABEL_WORKLOAD_TOO_HIGH: Çok yüksek
+  LABEL_GAUGE_MASTERY: Ustalık
   LABEL_WORKLOAD_DISTRIBUTION: İş yükü dağılımı
   LABEL_RELEASE_DATE: Çıkış tarihi
   LABEL_MANUFACTURER: Üretici
@@ -2599,6 +2602,7 @@ tr:
     Platformlar arası bir oyun çıkarabilirsiniz.
     Haydi, deneyin!
 
+  LABEL_SIMILAR_GAMES: Benzer oyunlar
   LABEL_GAME_CREATION: Her göstergeyi ayarlayarak oyununuzun her bölümünün iş yükünü tahmin edin.
   LABEL_GAMEEDITION_RECEIVE_DESCRIPTION_0: >
     Yayıncıların tekliflerine bakabilirsiniz. Bir oyun yayınlamak popüler olmak ve daha büyük oyunlar yayınlamak için kolay bir yoldur.

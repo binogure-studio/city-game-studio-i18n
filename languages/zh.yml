@@ -368,10 +368,8 @@ zh:
 
     当前正在开发的游戏和更新将被自动取消。
 
-  LABEL_STUDIODIRECTOR_SPECIALIST_TO_USE: >
-    授权工作室总监使用专家。
-    这意味着工作室总监总是尽量使用此处允许的专家中可用的专家。
-    因此，如果允许工作室总监使用会计，那么只要有会计可用，工作室总监就会将他们分配到游戏中。
+  LABEL_STUDIODIRECTOR_SPECIALIST_TO_USE: |
+    这位总监可以使用的专家。只要有空闲，就会分配到他的游戏中
   LABEL_HIDE_STUDIO_NOT_AVAILABLE: 隐藏不可用的工作室
   LABEL_IF_POSSIBLE: "（如果可能）"
   LABEL_PREFER_MANUAL_SELECTION: 自己选择
@@ -1337,6 +1335,7 @@ zh:
   LABEL_GAME_ENGINE: 游戏引擎
   LABEL_NEW_GAME_ENGINE: 新游戏引擎
   LABEL_FEATURE_LIST: 功能列表
+  LABEL_FEATURES_TO_ENABLE: 要启用的功能
   LABEL_DESIGN_CAPACITY: 每周产生的设计点数
   LABEL_DEVELOPMENT_CAPACITY: 每周产生的开发点数
   LABEL_POLISH_CAPACITY: 每周产生的后期点数
@@ -1687,6 +1686,10 @@ zh:
   LABEL_MARKETING_CAMPAIGN: 营销活动
   LABEL_CAMPAIGN_TYPE: 活动类型
   LABEL_WORKLOAD: 工作量
+  LABEL_WORKLOAD_TITLE: 工作量
+  LABEL_WORKLOAD_TOO_LOW: 过低
+  LABEL_WORKLOAD_TOO_HIGH: 过高
+  LABEL_GAUGE_MASTERY: 掌握程度
   LABEL_WORKLOAD_DISTRIBUTION: 分解工作量
   LABEL_RELEASE_DATE: 发行日期
   LABEL_MANUFACTURER: 制造商
@@ -2430,6 +2433,7 @@ zh:
     最近的研究表明，发送未经请求的电子邮件可以显著提高您的游戏的曝光度。垃圾邮件是当下新趋势，您可以借此来推广您的游戏！
   LABEL_GAMEPORT_FEATURE: >
     梦想成真了。又一款新的游戏机刚刚上市！您可以发行跨平台游戏了。快来试一试吧！
+  LABEL_SIMILAR_GAMES: 类似游戏
   LABEL_GAME_CREATION: 通过移动每个滑块来调整游戏各部分的工作量。
   LABEL_GAMEEDITION_RECEIVE_DESCRIPTION_0: >
     您可以查看发行商的报价。发行游戏是快速提高知名度以及发行更大型游戏的简单途径。

@@ -381,10 +381,8 @@ cs:
     K jeho deaktivaci zruště přiřazení všech studií k němu.
 
     Jakékoliv hry nebo aktualizace momentoálně ve vývoji budou automaticky zrušeny.
-  LABEL_STUDIODIRECTOR_SPECIALIST_TO_USE: >
-    Povolit ředitelovi studia využívat specialisty.
-    To znamená, že se ředitel studia pokusí vždy využít dostupné specialisty povolených specializací.
-    Pokud například může ředitel studia využívat účetní, bude je přiřazovat ke svým hrám, pokud jsou dostupní.
+  LABEL_STUDIODIRECTOR_SPECIALIST_TO_USE: |
+    Specialisté, které může tento ředitel využívat. Přiřadí je ke svým hrám, kdykoli jsou dostupní
   LABEL_HIDE_STUDIO_NOT_AVAILABLE: Skrýt nedostupná studia
   LABEL_IF_POSSIBLE: "(pokud možno)"
   LABEL_PREFER_MANUAL_SELECTION: Vybrat manuálně
@@ -1385,6 +1383,7 @@ cs:
   LABEL_GAME_ENGINE: Herní engine
   LABEL_NEW_GAME_ENGINE: Nový herní engine
   LABEL_FEATURE_LIST: Seznam funkcí
+  LABEL_FEATURES_TO_ENABLE: Funkce k zapnutí
   LABEL_DESIGN_CAPACITY: Schopnost produkovat body designu
   LABEL_DEVELOPMENT_CAPACITY: Schopnost produkovat body vývoje
   LABEL_POLISH_CAPACITY: Schopnost produkovat body dokončení
@@ -1740,6 +1739,10 @@ cs:
   LABEL_MARKETING_CAMPAIGN: Marketing
   LABEL_CAMPAIGN_TYPE: Typ kampaně
   LABEL_WORKLOAD: Pracovní vytížení
+  LABEL_WORKLOAD_TITLE: Pracovní vytížení
+  LABEL_WORKLOAD_TOO_LOW: Příliš nízké
+  LABEL_WORKLOAD_TOO_HIGH: Příliš vysoké
+  LABEL_GAUGE_MASTERY: Ovládnutí
   LABEL_WORKLOAD_DISTRIBUTION: Distribuce pracovního vytížení
   LABEL_RELEASE_DATE: Datum vydání
   LABEL_MANUFACTURER: Výrobce
@@ -2524,6 +2527,7 @@ cs:
     Můžete nyní vytvářet multiplatformní hry.
     Zkuste to!
 
+  LABEL_SIMILAR_GAMES: Podobné hry
   LABEL_GAME_CREATION: Odhadněte množství potřebné práce pro každou oblast vaší hry.
   LABEL_GAMEEDITION_RECEIVE_DESCRIPTION_0: >
     Můžete se nyní pustit do vydavatelských kontraktů. Vydání her přes vydavatele je relativně snadný způsob, jak získat fanoušky a připravit se na vývoj větších her.

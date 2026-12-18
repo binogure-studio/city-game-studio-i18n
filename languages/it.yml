@@ -369,10 +369,8 @@ it:
     Per disattivarlo, rimuovi tutti gli studi assegnati a lui.
 
     I giochi e gli aggiornamenti in fase di sviluppo saranno automaticamente annullati.
-  LABEL_STUDIODIRECTOR_SPECIALIST_TO_USE: >
-    Autorizza il direttore di studio a utilizzare gli specialisti.
-    Ciò significa che il direttore di studio cerca sempre di utilizzare gli specialisti disponibili tra quelli autorizzati.
-    Quindi, se il direttore di studio è autorizzato a utilizzare i contabili, li assegnerà ai suoi giochi finché ci saranno contabili disponibili.
+  LABEL_STUDIODIRECTOR_SPECIALIST_TO_USE: |
+    Specialisti che questo direttore può utilizzare. Assegnati ai suoi giochi quando sono disponibili
   LABEL_HIDE_STUDIO_NOT_AVAILABLE: Nascondi studi non disponibili
   LABEL_IF_POSSIBLE: "(se possibile)"
   LABEL_PREFER_MANUAL_SELECTION: Scegli tu
@@ -1386,6 +1384,7 @@ it:
   LABEL_GAME_ENGINE: Motore di gioco
   LABEL_NEW_GAME_ENGINE: Nuovo motore di gioco
   LABEL_FEATURE_LIST: Elenco delle funzionalità
+  LABEL_FEATURES_TO_ENABLE: Funzionalità da attivare
   LABEL_DESIGN_CAPACITY: Punti di design prodotti a settimana
   LABEL_DEVELOPMENT_CAPACITY: Punti di sviluppo prodotti a settimana
   LABEL_POLISH_CAPACITY: Punti di rifinitura prodotti a settimana
@@ -1741,6 +1740,10 @@ it:
   LABEL_MARKETING_CAMPAIGN: Campagna marketing
   LABEL_CAMPAIGN_TYPE: Tipo di campagna
   LABEL_WORKLOAD: Carico di lavoro
+  LABEL_WORKLOAD_TITLE: Carico di lavoro
+  LABEL_WORKLOAD_TOO_LOW: Troppo basso
+  LABEL_WORKLOAD_TOO_HIGH: Troppo alto
+  LABEL_GAUGE_MASTERY: Padronanza
   LABEL_WORKLOAD_DISTRIBUTION: Distribuzione del carico di lavoro
   LABEL_RELEASE_DATE: Data di rilascio
   LABEL_MANUFACTURER: Produttore
@@ -2512,6 +2515,7 @@ it:
   LABEL_GAMEPORT_FEATURE: >
     I sogni si avverano. Una nuova console è appena uscita! Ora puoi pubblicare giochi multipiattaforma. Forza, provaci!
 
+  LABEL_SIMILAR_GAMES: Giochi simili
   LABEL_GAME_CREATION: Stabilisci l'importanza e il carico di lavoro di ogni parte del gioco regolando ogni barra.
   LABEL_GAMEEDITION_RECEIVE_DESCRIPTION_0: >
     Ora puoi consultare le offerte dei publisher. Pubblicare un gioco tramite un publisher è un modo semplice per diventare popolare e pubblicare giochi più grandi.

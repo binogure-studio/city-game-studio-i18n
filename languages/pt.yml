@@ -382,10 +382,8 @@ pt:
 
     Os jogos e atualizações em desenvolvimento serão automaticamente cancelados.
 
-  LABEL_STUDIODIRECTOR_SPECIALIST_TO_USE: >
-    Autorizar o diretor do estúdio a utilizar especialistas.
-    Isto significa que o diretor do estúdio tenta sempre utilizar os especialistas que estão disponíveis entre os permitidos aqui.
-    Assim, se um diretor de estúdio estiver autorizado a utilizar contabilistas, atribui-los-á aos seus jogos desde que existam contabilistas disponíveis.
+  LABEL_STUDIODIRECTOR_SPECIALIST_TO_USE: |
+    Especialistas que este diretor pode utilizar. Atribuídos aos seus jogos sempre que estiverem disponíveis
   LABEL_HIDE_STUDIO_NOT_AVAILABLE: Ocultar estúdios indisponíveis
   LABEL_IF_POSSIBLE: "(se possível)"
   LABEL_PREFER_MANUAL_SELECTION: Escolher manualmente
@@ -1402,6 +1400,7 @@ pt:
   LABEL_GAME_ENGINE: Motor de jogo
   LABEL_NEW_GAME_ENGINE: Novo motor de jogo
   LABEL_FEATURE_LIST: Lista de funcionalidades
+  LABEL_FEATURES_TO_ENABLE: Funcionalidades a ativar
   LABEL_DESIGN_CAPACITY: Pontos de conceção produzidos por semana
   LABEL_DEVELOPMENT_CAPACITY: Pontos de desenvolvimento produzidos por semana
   LABEL_POLISH_CAPACITY: Pontos de polimento produzidos por semana
@@ -1755,6 +1754,10 @@ pt:
   LABEL_MARKETING_CAMPAIGN: Campanha de marketing
   LABEL_CAMPAIGN_TYPE: Tipo de campanha
   LABEL_WORKLOAD: Carga de trabalho
+  LABEL_WORKLOAD_TITLE: Carga de trabalho
+  LABEL_WORKLOAD_TOO_LOW: Demasiado baixa
+  LABEL_WORKLOAD_TOO_HIGH: Demasiado elevada
+  LABEL_GAUGE_MASTERY: Domínio
   LABEL_WORKLOAD_DISTRIBUTION: Distribuição da carga de trabalho
   LABEL_RELEASE_DATE: Data de lançamento
   LABEL_MANUFACTURER: Fabricante
@@ -2503,6 +2506,7 @@ pt:
     Um estudo recente mostra que enviar e-mails não solicitados pode aumentar significativamente a visibilidade dos seus jogos. O spam é a nova palavra da moda, e pode usá-lo para promover os seus jogos!
   LABEL_GAMEPORT_FEATURE: >
     Os sonhos tornam-se realidade. Acaba de ser lançada uma nova consola! Pode lançar um jogo multiplataforma. Vamos lá, experimente!
+  LABEL_SIMILAR_GAMES: Jogos semelhantes
   LABEL_GAME_CREATION: Estime a carga de trabalho de cada parte do seu jogo ajustando cada indicador.
   LABEL_GAMEEDITION_RECEIVE_DESCRIPTION_0: >
     Pode ver as ofertas das editoras. Publicar um jogo é uma forma fácil de se tornar popular e de publicar jogos maiores.

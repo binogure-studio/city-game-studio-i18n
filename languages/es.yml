@@ -369,10 +369,8 @@ es:
     Para desactivarlo, retira todos los estudios que le hayas asignado.
 
     Los juegos y actualizaciones en desarrollo serán automáticamente cancelados.
-  LABEL_STUDIODIRECTOR_SPECIALIST_TO_USE: >
-    Autoriza al director de estudio a utilizar especialistas.
-    Esto significa que el director de estudio siempre intenta utilizar los especialistas que están disponibles entre los permitidos aquí.
-    Así, si un director de estudio está autorizado a utilizar contables, los asignará a sus juegos siempre que haya contables disponibles.
+  LABEL_STUDIODIRECTOR_SPECIALIST_TO_USE: |
+    Especialistas que este director puede utilizar. Se asignan a sus juegos siempre que estén disponibles
   LABEL_HIDE_STUDIO_NOT_AVAILABLE: Ocultar estudios no disponibles
   LABEL_IF_POSSIBLE: "(si es posible)"
   LABEL_PREFER_MANUAL_SELECTION: Elige tú mismo
@@ -1383,6 +1381,7 @@ es:
   LABEL_GAME_ENGINE: Motor de juego
   LABEL_NEW_GAME_ENGINE: Nuevo motor de juego
   LABEL_FEATURE_LIST: Lista de características
+  LABEL_FEATURES_TO_ENABLE: Características a activar
   LABEL_DESIGN_CAPACITY: Puntos de diseño producidos por semana
   LABEL_DEVELOPMENT_CAPACITY: Puntos de desarrollo producidos por semana
   LABEL_POLISH_CAPACITY: Puntos de pulido producidos por semana
@@ -1740,6 +1739,10 @@ es:
   LABEL_MARKETING_CAMPAIGN: Campaña de marketing
   LABEL_CAMPAIGN_TYPE: Tipo de campaña
   LABEL_WORKLOAD: Carga de trabajo
+  LABEL_WORKLOAD_TITLE: Carga de trabajo
+  LABEL_WORKLOAD_TOO_LOW: Demasiado baja
+  LABEL_WORKLOAD_TOO_HIGH: Demasiado alta
+  LABEL_GAUGE_MASTERY: Dominio
   LABEL_WORKLOAD_DISTRIBUTION: Distribución de la carga de trabajo
   LABEL_RELEASE_DATE: Fecha de lanzamiento
   LABEL_MANUFACTURER: Fabricante
@@ -2524,6 +2527,7 @@ es:
     Puedes lanzar un juego multiplataforma.
     ¡Vamos, pruébalo!
   
+  LABEL_SIMILAR_GAMES: Juegos similares
   LABEL_GAME_CREATION: Calcula la carga de trabajo de cada parte de tu juego ajustando cada indicador.
   LABEL_GAMEEDITION_RECEIVE_DESCRIPTION_0: >
     Puedes consultar las ofertas de los editores. Publicar un juego es una manera fácil de volverte popular y de publicar juegos más grandes.
